@@ -505,9 +505,34 @@ def _render_chat_page(runs_dir: Path, api_ok: bool) -> None:
         st.rerun()
 
 
+_CLOUD_ENV_KEYS: tuple[str, ...] = (
+    "OPENAI_API_KEY",
+    "GOOGLE_API_KEY",
+    "FORGEAI_PROVIDER",
+    "FORGEAI_GENERATOR_MODEL",
+    "FORGEAI_AGENT_MODEL",
+    "FORGEAI_JUDGE_MODEL",
+    "FORGEAI_EMBEDDING_MODEL",
+)
+
+
+def _bridge_streamlit_secrets() -> None:
+    """Propagate Streamlit Community Cloud `st.secrets` entries into `os.environ` safely."""
+    try:
+        secrets = st.secrets
+        for key in _CLOUD_ENV_KEYS:
+            val = secrets.get(key)
+            if isinstance(val, str) and val.strip() and not os.environ.get(key):
+                os.environ[key] = val.strip()
+    except Exception:
+        # Running locally without `.streamlit/secrets.toml` is expected; ignore cleanly.
+        return
+
+
 def render_app() -> None:
     """Render the thin ForgeAI Streamlit UI."""
     st.set_page_config(page_title="ForgeAI", layout="wide")
+    _bridge_streamlit_secrets()
     runs_dir = _get_runs_dir()
     key_status = ui_helpers.check_api_key_status()
 
