@@ -1,0 +1,24 @@
+Kestrel Cloudware Multi-Factor Authentication (MFA) and Account Unlock Procedures
+This document outlines procedures for managing MFA issues and account lockouts at Kestrel Cloudware, ensuring secure and timely access.
+
+- Hardware Security Key Loss:
+  - Report: Immediately report loss of your Kestrel Cloudware hardware security key to IT Helpdesk.
+  - Verification: Identity verified via video call or manager confirmation.
+  - Resolution: Lost key revoked; new replacement key issued and registered.
+
+- MFA Token Resets (Authenticator App):
+  - Action: Contact IT Helpdesk for authenticator app token resets (e.g., new phone).
+  - Verification: Identity questions; manager approval for critical resets.
+  - Resolution: Secure reset link or QR code provided for re-enrollment.
+
+- Self-Service Portal Lockouts:
+  - Action: Account locks for 30 minutes after 5 failed login attempts on the portal.
+  - Resolution: Wait 30 minutes, or contact IT Helpdesk for immediate unlock.
+  - Verification: IT verifies identity before unlocking.
+
+- Temporary 24-Hour MFA Bypass Codes:
+  - Action: Request a temporary bypass code for urgent access when MFA device is unavailable.
+  - Verification: Strict identity verification required (manager confirmation or video call).
+  - Resolution: Single-use, 24-hour bypass code issued. Expires automatically after 24 hours or first use. For emergency access only.
+
+Protect your Kestrel Cloudware credentials and report suspicious activity to IT Helpdesk immediately.

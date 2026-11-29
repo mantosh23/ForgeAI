@@ -1,0 +1,9 @@
+Northstar Systems Onboarding Information Security Standard
+
+Endpoint Security:
+- All issued laptops enforce AES-256 full-disk encryption and automatic screen lock after 5 minutes of inactivity.
+- Hardware MFA security keys must be registered on Day 1 before accessing source repositories.
+
+Incident Reporting & Offboarding SLAs:
+- Suspected phishing emails, compromised passwords, or lost facility badges must be reported to InfoSec within 1 hour.
+- Upon employee departure or role transfer, production API tokens and SSO sessions are revoked within 30 minutes of ticket filing.

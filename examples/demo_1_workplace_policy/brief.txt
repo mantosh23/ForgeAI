@@ -1,0 +1,1 @@
+Build a grounded workplace and benefits assistant for Northstar Systems employees covering paid time off (PTO) accrual and rollover caps, sick and bereavement leave, parental leave entitlements, home office and broadband stipends, travel expense ceilings, onboarding InfoSec SLAs, employee stock option vesting schedules, and on-site daycare tuition discounts.

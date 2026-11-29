@@ -1,0 +1,30 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python virtual environments, bytecode, and test/lint caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Persistent local LLM/embedding disk cache
+.forgeai_cache/
+
+# Keep committed evidence runs under runs/, while ignoring transient UI upload staging
+runs/*/uploads/
+!runs/.gitkeep
+
+# Operating system metadata
+.DS_Store
+
+# Demo video deliverable kept locally (upload via GitHub Release / README embed / Drive)
+/ForgeAI_Demo.mp4

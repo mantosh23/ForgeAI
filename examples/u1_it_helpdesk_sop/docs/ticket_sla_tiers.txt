@@ -1,0 +1,32 @@
+Kestrel Cloudware IT Helpdesk Service Level Agreement Tiers
+This document outlines the Service Level Agreements (SLAs) for incident tickets submitted to the Kestrel Cloudware IT Helpdesk. These tiers define initial response times, target resolution windows, and escalation paths based on issue severity.
+
+- Priority 1 (P1) - Critical:
+  - Description: Major service outage affecting core business operations or many users.
+  - Initial Response: Within 15 minutes.
+  - Resolution Target: Within 4 business hours.
+  - Escalation Channel: IT Director.
+  - Weekend Coverage: 24/7 on-call support.
+
+- Priority 2 (P2) - High:
+  - Description: Significant impact on a department or critical individual workflow.
+  - Initial Response: Within 1 hour.
+  - Resolution Target: Within 8 business hours (1 business day).
+  - Escalation Channel: IT Manager if unresolved after 4 hours.
+  - Weekend Coverage: On-call for urgent issues; standard response next business day.
+
+- Priority 3 (P3) - Medium:
+  - Description: Moderate impact affecting an individual or small group; workarounds often available.
+  - Initial Response: Within 4 business hours.
+  - Resolution Target: Within 2 business days.
+  - Escalation Channel: Helpdesk Team Lead if unresolved after 1 business day.
+  - Weekend Coverage: No standard weekend coverage; addressed next business day.
+
+- Priority 4 (P4) - Low:
+  - Description: Minor issues, general inquiries, or non-critical bugs.
+  - Initial Response: Within 8 business hours.
+  - Resolution Target: Within 5 business days.
+  - Escalation Channel: None.
+  - Weekend Coverage: No standard weekend coverage; addressed next business day.
+
+All resolution targets are based on Kestrel Cloudware's standard business hours: Monday to Friday, 8:00 AM to 5:00 PM Pacific Time, excluding company holidays. Timely communication will be provided for all active tickets.

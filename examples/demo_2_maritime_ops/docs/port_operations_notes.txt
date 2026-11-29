@@ -1,0 +1,10 @@
+BlueWave Marine Port Logistics and Requisition Rules
+
+Spares Requisition Approval Tiers:
+- Orders up to $5,000 USD total may be approved directly by the Port Coordinator.
+- Orders from $5,001 USD to $25,000 USD require Chief Engineer written sign-off.
+- Orders exceeding $25,000 USD require Fleet Operations Director authorization.
+
+Cold-Weather Operations & Emergency Dispatch:
+- Treat marine diesel tanks with a 2.5% winter flow improver additive by volume whenever port forecast ambient temperature drops below -5 degrees Celsius.
+- Critical spare requisitions (where warehouse stock_qty is below reorder_threshold) trigger Priority Courier Launch dispatch within 4 hours of approval at Rotterdam, Singapore, Busan, and Hamburg.

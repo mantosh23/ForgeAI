@@ -1,0 +1,22 @@
+Kestrel Cloudware Loaner Equipment Policy
+This document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.
+
+- Eligibility for Loaner Laptops:
+  - Available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment.
+  - Not for personal use or extended business travel without prior IT approval.
+
+- Maximum Borrowing Duration:
+  - Standard maximum borrowing period is 2 weeks (10 business days).
+  - Extensions require explicit IT Manager approval. Unapproved extensions may lead to account suspension.
+
+- Damage Reporting Timeline:
+  - Any physical damage or missing components must be reported to the IT Helpdesk within 24 hours of discovery.
+  - Failure to report damage may result in the employee being held accountable for repair or replacement costs.
+
+- Return and Inspection Requirements:
+  - All loaner equipment must be returned directly to the IT Helpdesk by the agreed-upon date.
+  - An IT technician will inspect for physical damage, missing accessories (e.g., power adapter), and functionality.
+  - The employee returning the equipment must be present for inspection or acknowledge the documented condition.
+  - User must remove all personal data prior to return; IT will perform a final data wipe.
+
+This policy ensures Kestrel Cloudware's IT assets are managed responsibly and remain available for critical business needs.

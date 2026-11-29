@@ -1,0 +1,162 @@
+sku,component_name,category,unit_price_usd,pack_size,stock_qty,reorder_point,voltage_rating_v,lead_time_days,bin_location
+CMP-1001,10k Ohm 0.25W Metal Film,Resistors,0.05,100,550,200,50.0,3,Rack-A1
+CMP-1002,1k Ohm 0.25W Metal Film,Resistors,0.05,100,180,200,50.0,3,Rack-A1
+CMP-1003,4.7uF 50V Electrolytic,Capacitors,0.15,10,120,50,50.0,5,Drawer-B2
+CMP-1004,ATmega328P-PU,Microcontrollers,2.50,1,45,15,5.0,7,Shelf-C1
+CMP-1005,LM7805 5V Voltage Regulator,Voltage Regulators,0.35,5,80,25,35.0,4,Rack-A3
+CMP-1006,2.54mm 40-pin Male Header,Connectors,0.10,20,300,100,250.0,2,Bin-D1
+CMP-1007,DHT11 Temperature/Humidity,Sensors,1.80,1,22,10,5.0,6,Drawer-B5
+CMP-1008,IRF540N N-Channel MOSFET,MOSFETs,0.85,5,60,20,100.0,5,Rack-A4
+CMP-1009,16x2 LCD Display Module,Display Modules,4.20,1,15,5,5.0,8,Shelf-C3
+CMP-1010,220 Ohm 0.25W Metal Film,Resistors,0.05,100,400,200,50.0,3,Rack-A1
+CMP-1011,0.1uF 50V Ceramic,Capacitors,0.05,50,750,200,50.0,4,Drawer-B1
+CMP-1012,ESP32-WROOM-32D,Microcontrollers,3.80,1,30,10,3.3,9,Shelf-C2
+CMP-1013,AMS1117-3.3 3.3V Regulator,Voltage Regulators,0.25,10,150,50,15.0,4,Rack-A3
+CMP-1014,JST-XH 2-pin Connector,Connectors,0.08,50,600,150,100.0,2,Bin-D2
+CMP-1015,HC-SR04 Ultrasonic Sensor,Sensors,1.50,1,18,8,5.0,6,Drawer-B5
+CMP-1016,2N7000 N-Channel MOSFET,MOSFETs,0.18,25,200,50,60.0,5,Rack-A4
+CMP-1017,"OLED 0.96"" I2C Display",Display Modules,6.50,1,4,5,3.3,8,Shelf-C3
+CMP-1018,330 Ohm 0.25W Metal Film,Resistors,0.05,100,190,200,50.0,3,Rack-A1
+CMP-1019,10uF 25V Electrolytic,Capacitors,0.18,10,90,50,25.0,5,Drawer-B2
+CMP-1020,STM32F103C8T6,Microcontrollers,3.10,1,28,10,3.3,10,Shelf-C1
+CMP-1021,L7812 12V Voltage Regulator,Voltage Regulators,0.40,5,70,25,35.0,4,Rack-A3
+CMP-1022,USB Type-B Female Connector,Connectors,0.25,10,110,50,30.0,3,Bin-D3
+CMP-1023,DS18B20 Temperature Sensor,Sensors,2.10,1,12,8,5.0,7,Drawer-B5
+CMP-1024,BSS138 N-Channel MOSFET,MOSFETs,0.12,50,300,100,50.0,5,Rack-A4
+CMP-1025,7-Segment LED Display (Red),Display Modules,0.75,5,40,15,5.0,6,Shelf-C4
+CMP-1026,4.7k Ohm 0.25W Metal Film,Resistors,0.05,100,50,200,50.0,3,Rack-A1
+CMP-1027,100uF 16V Electrolytic,Capacitors,0.20,10,60,50,16.0,5,Drawer-B2
+CMP-1028,ATtiny85-20PU,Microcontrollers,1.20,1,10,5,5.0,7,Shelf-C1
+CMP-1029,MCP1700-3302E/TO 3.3V LDO,Voltage Regulators,0.45,10,40,20,6.0,4,Rack-A3
+CMP-1030,DC Power Jack 2.1mm,Connectors,0.30,20,180,80,24.0,3,Bin-D3
+RES-1001,10k Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,1500,500,50.0,3,Rack-A1-01
+RES-1002,1k Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,800,500,50.0,3,Rack-A1-02
+RES-1003,4.7k Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,450,500,50.0,3,Rack-A1-03
+RES-1004,220 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,1200,500,50.0,3,Rack-A1-04
+RES-1005,330 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,300,500,50.0,3,Rack-A1-05
+RES-1006,100 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,700,500,50.0,3,Rack-A1-06
+RES-1007,1M Ohm 1/4W Metal Film Resistor,Resistors,0.05,50,200,100,50.0,4,Rack-A1-07
+RES-1008,47 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,600,500,50.0,3,Rack-A1-08
+CAP-1009,0.1uF Ceramic Capacitor 50V,Capacitors,0.05,50,2000,1000,50.0,4,Rack-A2-01
+CAP-1010,10uF Electrolytic Capacitor 25V,Capacitors,0.15,25,300,150,25.0,5,Rack-A2-02
+CAP-1011,100uF Electrolytic Capacitor 16V,Capacitors,0.20,25,100,150,16.0,5,Rack-A2-03
+CAP-1012,1uF Ceramic Capacitor 50V,Capacitors,0.08,50,500,200,50.0,4,Rack-A2-04
+CAP-1013,22pF Ceramic Capacitor 50V,Capacitors,0.05,50,800,300,50.0,4,Rack-A2-05
+CAP-1014,470uF Electrolytic Capacitor 35V,Capacitors,0.35,10,80,50,35.0,6,Rack-A2-06
+MCU-1015,ATmega328P Microcontroller (TQFP),Microcontrollers,2.50,5,20,10,5.0,7,Drawer-B1-01
+MCU-1016,ESP32-WROOM-32 Module,Microcontrollers,3.80,1,15,8,3.3,8,Drawer-B1-02
+MCU-1017,STM32F103C8T6 Microcontroller (LQFP),Microcontrollers,1.80,5,12,10,3.3,7,Drawer-B1-03
+REG-1018,LM7805 5V Voltage Regulator TO-220,Voltage Regulators,0.45,10,150,50,35.0,5,Drawer-B2-01
+REG-1019,AMS1117-3.3 3.3V SOT-223 Regulator,Voltage Regulators,0.30,25,80,100,15.0,5,Drawer-B2-02
+REG-1020,LM317 Adjustable Voltage Regulator,Voltage Regulators,0.60,10,40,20,40.0,6,Drawer-B2-03
+CON-1021,Male Header 2.54mm 40-pin,Connectors,0.10,10,500,200,250.0,3,Drawer-C1-01
+CON-1022,Female Header 2.54mm 40-pin,Connectors,0.12,10,450,200,250.0,3,Drawer-C1-02
+CON-1023,Micro USB Type B Connector (SMD),Connectors,0.25,20,100,50,30.0,6,Drawer-C1-03
+CON-1024,DC Power Jack 2.1mm,Connectors,0.30,10,70,30,24.0,5,Drawer-C1-04
+SEN-1025,DHT11 Temperature/Humidity Sensor,Sensors,1.20,1,25,10,5.0,7,Drawer-D1-01
+SEN-1026,HC-SR04 Ultrasonic Sensor,Sensors,1.50,1,18,8,5.0,7,Drawer-D1-02
+SEN-1027,PIR Motion Sensor HC-SR501,Sensors,1.80,1,10,5,12.0,8,Drawer-D1-03
+MOS-1028,IRF520N N-Channel MOSFET TO-220,MOSFETs,0.75,5,60,20,100.0,6,Drawer-E1-01
+MOS-1029,2N7000 N-Channel MOSFET TO-92,MOSFETs,0.20,25,120,50,60.0,5,Drawer-E1-02
+DSP-1030,0.96 inch OLED Display Module I2C,Display Modules,4.50,1,8,5,5.0,9,Shelf-F1-01
+RES-1031,5.6k Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,950,500,50.0,3,Rack-A1-09
+RES-1032,2.2k Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,400,500,50.0,3,Rack-A1-10
+RES-1033,100k Ohm 1/4W Metal Film Resistor,Resistors,0.05,50,250,150,50.0,4,Rack-A1-11
+CAP-1034,4.7uF Ceramic Capacitor 50V,Capacitors,0.10,50,600,250,50.0,4,Rack-A2-07
+CAP-1035,220uF Electrolytic Capacitor 25V,Capacitors,0.25,20,90,70,25.0,5,Rack-A2-08
+CAP-1036,1000uF Electrolytic Capacitor 16V,Capacitors,0.40,10,30,20,16.0,6,Rack-A2-09
+CAP-1037,10nF Ceramic Capacitor 50V,Capacitors,0.05,100,1500,800,50.0,3,Rack-A2-10
+MCU-1038,ESP8266 ESP-01 Module,Microcontrollers,1.50,2,25,10,3.3,7,Drawer-B1-04
+MCU-1039,PIC16F877A Microcontroller (DIP),Microcontrollers,2.10,3,8,5,5.0,8,Drawer-B1-05
+REG-1040,LM1117-ADJ Adjustable SOT-223 Regulator,Voltage Regulators,0.35,25,110,75,15.0,5,Drawer-B2-04
+REG-1041,LM7905 -5V Voltage Regulator TO-220,Voltage Regulators,0.50,10,35,20,35.0,6,Drawer-B2-05
+CON-1042,JST-XH 2.54mm 2-pin Connector,Connectors,0.08,50,300,150,100.0,4,Drawer-C1-05
+CON-1043,RJ45 Ethernet Jack (Through-hole),Connectors,0.60,5,40,20,125.0,6,Drawer-C1-06
+CON-1044,USB Type A Female Connector,Connectors,0.40,10,60,30,30.0,5,Drawer-C1-07
+CON-1045,Screw Terminal Block 5mm 2-pin,Connectors,0.15,25,180,100,300.0,4,Drawer-C1-08
+SEN-1046,DS18B20 Digital Temperature Sensor,Sensors,0.90,1,15,8,5.0,7,Drawer-D1-04
+SEN-1047,BMP280 Barometric Pressure Sensor Module,Sensors,3.20,1,7,5,3.3,9,Drawer-D1-05
+MOS-1048,IRFZ44N N-Channel MOSFET TO-220,MOSFETs,0.85,5,45,25,55.0,6,Drawer-E1-03
+MOS-1049,AO3400 N-Channel MOSFET SOT-23,MOSFETs,0.18,50,200,100,30.0,5,Drawer-E1-04
+DSP-1050,16x2 LCD Display Module (Blue Backlight),Display Modules,5.50,1,12,6,5.0,8,Shelf-F1-02
+DSP-1051,TM1637 4-Digit 7-Segment Display Module,Display Modules,2.80,1,9,5,5.0,7,Shelf-F1-03
+RES-1052,470 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,650,500,50.0,3,Rack-A1-12
+RES-1053,10 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,350,500,50.0,3,Rack-A1-13
+CAP-1054,33pF Ceramic Capacitor 50V,Capacitors,0.05,50,750,300,50.0,4,Rack-A2-11
+CAP-1055,47uF Electrolytic Capacitor 25V,Capacitors,0.18,25,130,100,25.0,5,Rack-A2-12
+MCU-1056,ATtiny85 Microcontroller (DIP),Microcontrollers,1.10,5,18,10,5.0,7,Drawer-B1-06
+REG-1057,LM2596 DC-DC Buck Converter Module,Voltage Regulators,1.20,1,10,5,40.0,8,Drawer-B2-06
+CON-1058,Dupont Jumper Wires Male-Female 20cm,Connectors,2.50,1,20,10,50.0,3,Drawer-C1-09
+SEN-1059,LDR Photoresistor GL5528,Sensors,0.10,50,400,200,150.0,4,Drawer-D1-06
+MOS-1060,TIP120 NPN Darlington Transistor,MOSFETs,0.60,10,70,30,60.0,6,Drawer-E1-05
+RES-1061,0 Ohm Jumper Resistor 1/4W,Resistors,0.05,100,1800,500,50.0,3,Rack-A1-14
+RES-1062,680 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,500,500,50.0,3,Rack-A1-15
+RES-1063,1.5k Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,480,500,50.0,3,Rack-A1-16
+CAP-1064,1nF Ceramic Capacitor 50V,Capacitors,0.05,100,1100,500,50.0,4,Rack-A2-13
+CAP-1065,2.2uF Electrolytic Capacitor 50V,Capacitors,0.12,25,200,100,50.0,5,Rack-A2-14
+MCU-1066,NodeMCU ESP32 Development Board,Microcontrollers,6.50,1,7,5,5.0,9,Drawer-B1-07
+REG-1067,MCP1700-3302E 3.3V LDO SOT-23,Voltage Regulators,0.40,25,90,50,6.0,5,Drawer-B2-07
+CON-1068,Terminal Block 3.5mm 2-pin,Connectors,0.18,20,150,80,150.0,4,Drawer-C1-10
+SEN-1069,MQ-2 Smoke/Gas Sensor Module,Sensors,2.00,1,10,5,5.0,8,Drawer-D1-07
+MOS-1070,FQP30N06 N-Channel MOSFET TO-220,MOSFETs,0.95,5,30,15,60.0,7,Drawer-E1-06
+DSP-1071,MAX7219 8x8 LED Matrix Module,Display Modules,7.00,1,6,5,5.0,10,Shelf-F1-04
+RES-1072,22 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,700,500,50.0,3,Rack-A1-17
+RES-1073,3.3k Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,420,500,50.0,3,Rack-A1-18
+CAP-1074,100nF Ceramic Capacitor 50V,Capacitors,0.05,50,1800,1000,50.0,4,Rack-A2-15
+CAP-1075,1000uF Electrolytic Capacitor 25V,Capacitors,0.45,10,25,20,25.0,6,Rack-A2-16
+MCU-1076,Raspberry Pi Pico RP2040,Microcontrollers,4.00,1,10,5,3.3,8,Drawer-B1-08
+REG-1077,LM7812 12V Voltage Regulator TO-220,Voltage Regulators,0.55,10,60,30,35.0,5,Drawer-B2-08
+CON-1078,2.54mm 6-pin JST-SM Connector,Connectors,0.20,20,100,50,250.0,4,Drawer-C1-11
+SEN-1079,GY-521 MPU-6050 Accelerometer Gyro,Sensors,3.50,1,8,5,5.0,9,Drawer-D1-08
+MOS-1080,S8050 NPN Transistor TO-92,MOSFETs,0.08,50,300,150,25.0,4,Drawer-E1-07
+DSP-1081,SSD1306 128x64 OLED Display (SPI),Display Modules,4.80,1,7,5,3.3,9,Shelf-F1-05
+RES-1082,47k Ohm 1/4W Metal Film Resistor,Resistors,0.05,50,280,150,50.0,4,Rack-A1-19
+RES-1083,560 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,600,500,50.0,3,Rack-A1-20
+CAP-1084,22uF Electrolytic Capacitor 50V,Capacitors,0.15,25,110,80,50.0,5,Rack-A2-17
+CAP-1085,470nF Ceramic Capacitor 50V,Capacitors,0.06,50,900,400,50.0,4,Rack-A2-18
+MCU-1086,Arduino Nano V3.0 ATmega328P,Microcontrollers,3.00,1,15,8,5.0,7,Drawer-B1-09
+REG-1087,LM7809 9V Voltage Regulator TO-220,Voltage Regulators,0.50,10,40,25,35.0,5,Drawer-B2-09
+CON-1088,Breadboard 400-point,Connectors,1.50,1,25,10,30.0,3,Drawer-C1-12
+SEN-1089,KY-026 Flame Sensor Module,Sensors,1.30,1,12,6,5.0,7,Drawer-D1-09
+MOS-1090,BC547 NPN Transistor TO-92,MOSFETs,0.07,50,400,200,45.0,4,Drawer-E1-08
+DSP-1091,7-Segment Display Common Cathode 0.56 inch,Display Modules,0.80,5,50,20,5.0,6,Shelf-F1-06
+RES-1092,2.7k Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,460,500,50.0,3,Rack-A1-21
+RES-1093,8.2k Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,750,500,50.0,3,Rack-A1-22
+CAP-1094,68pF Ceramic Capacitor 50V,Capacitors,0.05,50,850,300,50.0,4,Rack-A2-19
+CAP-1095,330uF Electrolytic Capacitor 35V,Capacitors,0.30,10,60,40,35.0,6,Rack-A2-20
+MCU-1096,ESP32-S2-WROOM Module,Microcontrollers,3.50,1,10,7,3.3,8,Drawer-B1-10
+REG-1097,LM2576-5.0 5V Step-Down Regulator,Voltage Regulators,0.90,5,20,10,40.0,7,Drawer-B2-10
+CON-1098,D-Sub 9-pin Male Connector,Connectors,0.70,5,30,15,250.0,6,Drawer-C1-13
+SEN-1099,Hall Effect Sensor A3144,Sensors,0.40,25,150,75,24.0,5,Drawer-D1-10
+MOS-1100,PN2222A NPN Transistor TO-92,MOSFETs,0.09,50,350,180,40.0,4,Drawer-E1-09
+DSP-1101,WS2812B RGB LED (5050 SMD),Display Modules,0.15,50,200,100,5.0,5,Shelf-F1-07
+RES-1102,120 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,550,500,50.0,3,Rack-A1-23
+RES-1103,390 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,410,500,50.0,3,Rack-A1-24
+CAP-1104,15pF Ceramic Capacitor 50V,Capacitors,0.05,50,900,300,50.0,4,Rack-A2-21
+CAP-1105,680uF Electrolytic Capacitor 50V,Capacitors,0.50,10,20,15,50.0,7,Rack-A2-22
+MCU-1106,STM32F401 Black Pill Development Board,Microcontrollers,5.00,1,8,5,3.3,9,Drawer-B1-11
+REG-1107,AP2112K-3.3 3.3V LDO SOT-23,Voltage Regulators,0.25,50,180,100,6.0,4,Drawer-B2-11
+CON-1108,2.54mm 8-pin JST-SM Connector,Connectors,0.25,20,80,40,250.0,5,Drawer-C1-14
+SEN-1109,RCWL-0516 Microwave Radar Sensor,Sensors,1.80,1,9,5,5.0,8,Drawer-D1-11
+MOS-1110,SS8050 NPN Transistor TO-92,MOSFETs,0.08,50,320,160,25.0,4,Drawer-E1-10
+DSP-1111,NeoPixel Ring 12x WS2812B,Display Modules,6.00,1,5,5,5.0,10,Shelf-F1-08
+RES-1112,180 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,620,500,50.0,3,Rack-A1-25
+RES-1113,6.8k Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,490,500,50.0,3,Rack-A1-26
+CAP-1114,1206 SMD 0.1uF Ceramic Capacitor 50V,Capacitors,0.05,200,1500,1000,50.0,4,Rack-A2-23
+CAP-1115,100uF Electrolytic Capacitor 35V,Capacitors,0.22,20,80,60,35.0,5,Rack-A2-24
+MCU-1116,Wemos D1 Mini ESP8266 Dev Board,Microcontrollers,2.80,1,12,7,5.0,7,Drawer-B1-12
+REG-1117,LM7912 -12V Voltage Regulator TO-220,Voltage Regulators,0.60,10,30,15,35.0,6,Drawer-B2-12
+CON-1118,Push Button Switch 6x6mm,Connectors,0.05,50,400,200,12.0,3,Drawer-C1-15
+SEN-1119,KY-037 Sound Detection Sensor,Sensors,1.10,1,10,5,5.0,7,Drawer-D1-12
+MOS-1120,BC557 PNP Transistor TO-92,MOSFETs,0.07,50,380,190,45.0,4,Drawer-E1-11
+DSP-1121,TFT 1.8 inch SPI Display Module,Display Modules,8.50,1,4,5,5.0,10,Shelf-F1-09
+RES-1122,51 Ohm 1/4W Metal Film Resistor,Resistors,0.05,100,680,500,50.0,3,Rack-A1-27
+RES-1123,1M Ohm 1/2W Carbon Film Resistor,Resistors,0.05,25,100,50,250.0,5,Rack-A1-28
+CAP-1124,2.2nF Ceramic Capacitor 50V,Capacitors,0.05,100,1000,500,50.0,4,Rack-A2-25
+CAP-1125,1uF Tantalum Capacitor 16V,Capacitors,0.30,20,70,40,16.0,6,Rack-A2-26
+MCU-1126,Arduino Mega 2560 R3,Microcontrollers,12.00,1,3,5,5.0,10,Drawer-B1-13
+REG-1127,MP1584EN DC-DC Buck Converter Module,Voltage Regulators,0.80,1,15,8,28.0,7,Drawer-B2-13
+CON-1128,Toggle Switch SPDT,Connectors,0.60,5,40,20,125.0,5,Drawer-C1-16
+SEN-1129,Photoelectric Sensor E18-D80NK,Sensors,4.00,1,6,5,5.0,9,Drawer-D1-13
+MOS-1130,IRF540N N-Channel MOSFET TO-220,MOSFETs,1.10,5,25,12,100.0,7,Drawer-E1-12
+DSP-1131,Dot Matrix LED Display 8x8 Red,Display Modules,1.50,5,30,15,5.0,6,Shelf-F1-10
