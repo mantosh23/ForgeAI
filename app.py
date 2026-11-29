@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import os
 import time
+from collections.abc import Mapping
 from pathlib import Path
 from typing import Any
 
@@ -516,14 +517,35 @@ _CLOUD_ENV_KEYS: tuple[str, ...] = (
 )
 
 
+def _walk_secrets_dict(obj: Any, out: dict[str, str]) -> None:
+    if isinstance(obj, Mapping):
+        for raw_k, raw_v in obj.items():
+            if isinstance(raw_v, Mapping):
+                _walk_secrets_dict(raw_v, out)
+            elif isinstance(raw_v, str) and raw_v.strip():
+                k_up = str(raw_k).strip().upper()
+                v_clean = raw_v.strip()
+                out[k_up] = v_clean
+                if k_up == "GEMINI_API_KEY" and "GOOGLE_API_KEY" not in out:
+                    out["GOOGLE_API_KEY"] = v_clean
+                if v_clean.startswith("sk-") and "OPENAI_API_KEY" not in out:
+                    out["OPENAI_API_KEY"] = v_clean
+                elif v_clean.startswith("AIza") and "GOOGLE_API_KEY" not in out:
+                    out["GOOGLE_API_KEY"] = v_clean
+
+
 def _bridge_streamlit_secrets() -> None:
     """Propagate Streamlit Community Cloud `st.secrets` entries into `os.environ` safely."""
     try:
-        secrets = st.secrets
+        if hasattr(st.secrets, "load_if_toml_exists"):
+            st.secrets.load_if_toml_exists()
+        raw_dict = st.secrets.to_dict() if hasattr(st.secrets, "to_dict") else dict(st.secrets)
+        flattened: dict[str, str] = {}
+        _walk_secrets_dict(raw_dict, flattened)
         for key in _CLOUD_ENV_KEYS:
-            val = secrets.get(key)
-            if isinstance(val, str) and val.strip() and not os.environ.get(key):
-                os.environ[key] = val.strip()
+            val = flattened.get(key)
+            if val and not os.environ.get(key):
+                os.environ[key] = val
     except Exception:
         # Running locally without `.streamlit/secrets.toml` is expected; ignore cleanly.
         return
