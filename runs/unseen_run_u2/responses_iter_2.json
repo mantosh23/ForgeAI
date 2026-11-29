@@ -1,0 +1,990 @@
+[
+  {
+    "iteration": 2,
+    "case_id": "ans-001",
+    "response": {
+      "answer": "The MetroGrid SmartFare Card serves as your key to convenient travel by allowing you to tap on and off at stations, with fares being automatically calculated based on the zones traveled.",
+      "sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the primary function of the MetroGrid SmartFare Card?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.74104,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE\nEffective: January 1, 2024\nWelcome to MetroGrid! Your guide to seamless travel across our extensive network.\nThis document outlines fare structures, pass options, and important rider policies.\n1. MetroGrid SmartFare Card\n   The MetroGrid SmartFare Card is your key to convenient travel. Tap on and off\n   at stations. Fares are automatically calculated based on zones traveled.\n2. Zone Fare Structure & Daily Caps"
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.740595,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.721357,
+            "content": "- Disabled: 50% discount on all fares. Requires MetroGrid Disability Pass.\n4. Commuter Flex Pass\n   The Commuter Flex Pass offers unlimited rides within your selected zone\n   for a calendar month. It provides significant savings for regular commuters.\n   See Zone Fare Table on Page 1 for pricing.\n5. Bicycle Carriage Rules\n   Bicycles are permitted on MetroGrid trains during off-peak hours only:\n   - Weekdays: 9 AM - 4 PM and 7 PM - close.\n   - Weekends & Holidays: All operating hours."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.685211,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n3. Rider Eligibility Tiers\n   - Standard Adult: Ages 18-64. Full fares apply.\n   - Senior (65+): 50% discount on Single Ride and Day Cap fares.\n     Requires valid ID. Monthly Pass USD is 50% of standard.\n   - Youth (6-17): 50% discount on Single Ride and Day Cap fares.\n     Requires valid ID. Monthly Pass USD is 50% of standard.\n   - Child (0-5): Free with paying adult. Limit 2 children per adult."
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c0",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.676131,
+            "content": "# MetroGrid Customer Service Addendum: Refund & Dispute Policy Updates\n\n## Section 1: GridPass Token & Fare Adjustments\n\nThis addendum clarifies recent updates to our refund and dispute processes."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p1#c0",
+          "fare_and_pass_guide.pdf#p3#c0",
+          "fare_and_pass_guide.pdf#p2#c1",
+          "fare_and_pass_guide.pdf#p2#c0",
+          "refund_and_dispute_addendum.md#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The MetroGrid SmartFare Card serves as your key to convenient travel by allowing you to tap on and off at stations, with fares being automatically calculated based on the zones traveled.\",\n  \"sources\": [\n    \"fare_and_pass_guide.pdf\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 954.33,
+        "tokens": 1699
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "ans-002",
+    "response": {
+      "answer": "If your MetroGrid SmartFare Card is registered and lost or stolen, it can be replaced for a 5.00 USD replacement fee, and the remaining balance can be transferred to a new card.",
+      "sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the fee for replacing a lost MetroGrid SmartFare Card if it is registered?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.788538,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c2",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.731016,
+            "content": "### 1.2 Lost GridPass Tokens\n-   Registered GridPass Tokens can be replaced. A $5.00 fee applies.\n-   Unregistered tokens are not eligible for replacement or balance transfer.\n-   Report lost tokens immediately via our online portal or customer service line.\n\n## Section 2: Monthly Unlimited Pass Refund Policy\n\n### 2.1 General Refund Conditions\n-   Single ride and daily cap purchases are final and non-refundable.\n-   All refund requests are subject to a $10.00 administrative fee."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.69421,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE\nEffective: January 1, 2024\nWelcome to MetroGrid! Your guide to seamless travel across our extensive network.\nThis document outlines fare structures, pass options, and important rider policies.\n1. MetroGrid SmartFare Card\n   The MetroGrid SmartFare Card is your key to convenient travel. Tap on and off\n   at stations. Fares are automatically calculated based on zones traveled.\n2. Zone Fare Structure & Daily Caps"
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.689021,
+            "content": "- Commuter Flex Pass (Monthly Unlimited Pass) refunds are eligible within\n     7 calendar days of purchase if fewer than 3 rides have been tapped.\n     A 10.00 USD processing fee applies to all refunds.\n   - Refunds are processed back to the original payment method.\n   - All refund requests must be submitted in writing to MetroGrid Customer Service.\nThank you for riding MetroGrid!"
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.682684,
+            "content": "- Disabled: 50% discount on all fares. Requires MetroGrid Disability Pass.\n4. Commuter Flex Pass\n   The Commuter Flex Pass offers unlimited rides within your selected zone\n   for a calendar month. It provides significant savings for regular commuters.\n   See Zone Fare Table on Page 1 for pricing.\n5. Bicycle Carriage Rules\n   Bicycles are permitted on MetroGrid trains during off-peak hours only:\n   - Weekdays: 9 AM - 4 PM and 7 PM - close.\n   - Weekends & Holidays: All operating hours."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p3#c0",
+          "refund_and_dispute_addendum.md#c2",
+          "fare_and_pass_guide.pdf#p1#c0",
+          "fare_and_pass_guide.pdf#p3#c1",
+          "fare_and_pass_guide.pdf#p2#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"If your MetroGrid SmartFare Card is registered and lost or stolen, it can be replaced for a 5.00 USD replacement fee, and the remaining balance can be transferred to a new card.\",\n  \"sources\": [\n    \"fare_and_pass_guide.pdf\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1456.41,
+        "tokens": 1730
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "ans-004",
+    "response": {
+      "answer": "The MetroGrid transit system is comprised of 3 zones.",
+      "sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "How many zones comprise the MetroGrid transit system?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.751974,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE\nEffective: January 1, 2024\nWelcome to MetroGrid! Your guide to seamless travel across our extensive network.\nThis document outlines fare structures, pass options, and important rider policies.\n1. MetroGrid SmartFare Card\n   The MetroGrid SmartFare Card is your key to convenient travel. Tap on and off\n   at stations. Fares are automatically calculated based on zones traveled.\n2. Zone Fare Structure & Daily Caps"
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.747196,
+            "content": "- Disabled: 50% discount on all fares. Requires MetroGrid Disability Pass.\n4. Commuter Flex Pass\n   The Commuter Flex Pass offers unlimited rides within your selected zone\n   for a calendar month. It provides significant savings for regular commuters.\n   See Zone Fare Table on Page 1 for pricing.\n5. Bicycle Carriage Rules\n   Bicycles are permitted on MetroGrid trains during off-peak hours only:\n   - Weekdays: 9 AM - 4 PM and 7 PM - close.\n   - Weekends & Holidays: All operating hours."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.712919,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.709401,
+            "content": "2. Zone Fare Structure & Daily Caps\n   Our system is divided into 3 zones. Fares are calculated per zone.\n   An Inter-Zone Transfer occurs when crossing between zones.\n   ZONE FARE TABLE (USD)\n   Zone | Single Ride USD | Day Cap USD | Monthly Pass USD | Peak Surcharge\n   -----------------------------------------------------------------------\n   1    | 2.50            | 7.50        | 75.00            | 0.50\n   2    | 3.00            | 9.00        | 90.00            | 0.75"
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.707968,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n3. Rider Eligibility Tiers\n   - Standard Adult: Ages 18-64. Full fares apply.\n   - Senior (65+): 50% discount on Single Ride and Day Cap fares.\n     Requires valid ID. Monthly Pass USD is 50% of standard.\n   - Youth (6-17): 50% discount on Single Ride and Day Cap fares.\n     Requires valid ID. Monthly Pass USD is 50% of standard.\n   - Child (0-5): Free with paying adult. Limit 2 children per adult."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p1#c0",
+          "fare_and_pass_guide.pdf#p2#c1",
+          "fare_and_pass_guide.pdf#p3#c0",
+          "fare_and_pass_guide.pdf#p1#c1",
+          "fare_and_pass_guide.pdf#p2#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The MetroGrid transit system is comprised of 3 zones.\",\n  \"sources\": [\n    \"fare_and_pass_guide.pdf\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1147.11,
+        "tokens": 1774
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "ans-005",
+    "response": {
+      "answer": "The daily cap for travel within Zone 1 is $7.50 USD [source: fare_and_pass_guide.pdf].",
+      "sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the daily cap in USD for travel within Zone 1?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.76198,
+            "content": "2. Zone Fare Structure & Daily Caps\n   Our system is divided into 3 zones. Fares are calculated per zone.\n   An Inter-Zone Transfer occurs when crossing between zones.\n   ZONE FARE TABLE (USD)\n   Zone | Single Ride USD | Day Cap USD | Monthly Pass USD | Peak Surcharge\n   -----------------------------------------------------------------------\n   1    | 2.50            | 7.50        | 75.00            | 0.50\n   2    | 3.00            | 9.00        | 90.00            | 0.75"
+          },
+          {
+            "chunk_id": "station_kiosk_notes.txt#c1",
+            "source": "station_kiosk_notes.txt",
+            "score": 0.709582,
+            "content": "Fares and Zones:\n-   We have 3 zones. A 'cross-boundary hop' adds a buck to the ride.\n-   Daily caps are in place, so riders won't pay more than X amount per day.\n    (Refer to the main fare chart for exact daily cap figures per zone).\n-   Peak hours (6-9 AM, 4-7 PM weekdays) have a small extra charge."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c2",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.69691,
+            "content": "3    | 3.50            | 10.50       | 105.00           | 1.00\n   Inter-Zone Transfer: Add 1.00 per zone crossed.\n   Peak Surcharge applies during 6 AM - 9 AM and 4 PM - 7 PM on weekdays."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.660475,
+            "content": "- Disabled: 50% discount on all fares. Requires MetroGrid Disability Pass.\n4. Commuter Flex Pass\n   The Commuter Flex Pass offers unlimited rides within your selected zone\n   for a calendar month. It provides significant savings for regular commuters.\n   See Zone Fare Table on Page 1 for pricing.\n5. Bicycle Carriage Rules\n   Bicycles are permitted on MetroGrid trains during off-peak hours only:\n   - Weekdays: 9 AM - 4 PM and 7 PM - close.\n   - Weekends & Holidays: All operating hours."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.658408,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE\nEffective: January 1, 2024\nWelcome to MetroGrid! Your guide to seamless travel across our extensive network.\nThis document outlines fare structures, pass options, and important rider policies.\n1. MetroGrid SmartFare Card\n   The MetroGrid SmartFare Card is your key to convenient travel. Tap on and off\n   at stations. Fares are automatically calculated based on zones traveled.\n2. Zone Fare Structure & Daily Caps"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p1#c1",
+          "station_kiosk_notes.txt#c1",
+          "fare_and_pass_guide.pdf#p1#c2",
+          "fare_and_pass_guide.pdf#p2#c1",
+          "fare_and_pass_guide.pdf#p1#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The daily cap for travel within Zone 1 is $7.50 USD [source: fare_and_pass_guide.pdf].\",\n  \"sources\": [\n    \"fare_and_pass_guide.pdf\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2353.07,
+        "tokens": 1702
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "ans-007",
+    "response": {
+      "answer": "Riders can dispute incorrect charges on their GridPass Token within 30 days of the transaction.",
+      "sources": [
+        "refund_and_dispute_addendum.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "Within how many days can riders dispute incorrect charges on their GridPass Token?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c1",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.852085,
+            "content": "### 1.1 Fare Disputes\n-   Riders can dispute incorrect charges on their GridPass Token within 30 days of the transaction.\n-   Proof of travel (e.g., bank statement showing charge, approximate time/station) is required.\n-   Disputes related to 'rail zone hop' charges will be reviewed based on tap-on/tap-off data."
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c2",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.766041,
+            "content": "### 1.2 Lost GridPass Tokens\n-   Registered GridPass Tokens can be replaced. A $5.00 fee applies.\n-   Unregistered tokens are not eligible for replacement or balance transfer.\n-   Report lost tokens immediately via our online portal or customer service line.\n\n## Section 2: Monthly Unlimited Pass Refund Policy\n\n### 2.1 General Refund Conditions\n-   Single ride and daily cap purchases are final and non-refundable.\n-   All refund requests are subject to a $10.00 administrative fee."
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c0",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.762833,
+            "content": "# MetroGrid Customer Service Addendum: Refund & Dispute Policy Updates\n\n## Section 1: GridPass Token & Fare Adjustments\n\nThis addendum clarifies recent updates to our refund and dispute processes."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.716959,
+            "content": "- Commuter Flex Pass (Monthly Unlimited Pass) refunds are eligible within\n     7 calendar days of purchase if fewer than 3 rides have been tapped.\n     A 10.00 USD processing fee applies to all refunds.\n   - Refunds are processed back to the original payment method.\n   - All refund requests must be submitted in writing to MetroGrid Customer Service.\nThank you for riding MetroGrid!"
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c3",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.706549,
+            "content": "### 2.2 Monthly Unlimited Pass Specifics\n-   **Update Note: Monthly Unlimited Pass refunds are only eligible within 5 calendar days of purchase and only when 0 rides have been recorded.**\n-   This supersedes any previous documentation regarding monthly pass refund eligibility.\n-   Refunds will be processed to the original payment method within 7-10 business days.\n-   No partial refunds for partially used Monthly Unlimited Passes."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "refund_and_dispute_addendum.md#c1",
+          "refund_and_dispute_addendum.md#c2",
+          "refund_and_dispute_addendum.md#c0",
+          "fare_and_pass_guide.pdf#p3#c1",
+          "refund_and_dispute_addendum.md#c3"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"Riders can dispute incorrect charges on their GridPass Token within 30 days of the transaction.\",\n  \"sources\": [\n    \"refund_and_dispute_addendum.md\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 15461.03,
+        "tokens": 1573
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "ans-009",
+    "response": {
+      "answer": "An Inter-Zone Transfer requires adding 1.00 per zone crossed.",
+      "sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the charge for an Inter-Zone Transfer in the MetroGrid system?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c2",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.746407,
+            "content": "3    | 3.50            | 10.50       | 105.00           | 1.00\n   Inter-Zone Transfer: Add 1.00 per zone crossed.\n   Peak Surcharge applies during 6 AM - 9 AM and 4 PM - 7 PM on weekdays."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.714964,
+            "content": "2. Zone Fare Structure & Daily Caps\n   Our system is divided into 3 zones. Fares are calculated per zone.\n   An Inter-Zone Transfer occurs when crossing between zones.\n   ZONE FARE TABLE (USD)\n   Zone | Single Ride USD | Day Cap USD | Monthly Pass USD | Peak Surcharge\n   -----------------------------------------------------------------------\n   1    | 2.50            | 7.50        | 75.00            | 0.50\n   2    | 3.00            | 9.00        | 90.00            | 0.75"
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.713331,
+            "content": "- Disabled: 50% discount on all fares. Requires MetroGrid Disability Pass.\n4. Commuter Flex Pass\n   The Commuter Flex Pass offers unlimited rides within your selected zone\n   for a calendar month. It provides significant savings for regular commuters.\n   See Zone Fare Table on Page 1 for pricing.\n5. Bicycle Carriage Rules\n   Bicycles are permitted on MetroGrid trains during off-peak hours only:\n   - Weekdays: 9 AM - 4 PM and 7 PM - close.\n   - Weekends & Holidays: All operating hours."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.700574,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE\nEffective: January 1, 2024\nWelcome to MetroGrid! Your guide to seamless travel across our extensive network.\nThis document outlines fare structures, pass options, and important rider policies.\n1. MetroGrid SmartFare Card\n   The MetroGrid SmartFare Card is your key to convenient travel. Tap on and off\n   at stations. Fares are automatically calculated based on zones traveled.\n2. Zone Fare Structure & Daily Caps"
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.685863,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p1#c2",
+          "fare_and_pass_guide.pdf#p1#c1",
+          "fare_and_pass_guide.pdf#p2#c1",
+          "fare_and_pass_guide.pdf#p1#c0",
+          "fare_and_pass_guide.pdf#p3#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"An Inter-Zone Transfer requires adding 1.00 per zone crossed.\",\n  \"sources\": [\n    \"fare_and_pass_guide.pdf\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 15043.75,
+        "tokens": 1717
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "ans-010",
+    "response": {
+      "answer": "Peak surcharges apply during 6 AM - 9 AM and 4 PM - 7 PM on weekdays.",
+      "sources": [
+        "fare_and_pass_guide.pdf#p1#c2",
+        "station_kiosk_notes.txt#c1"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "When do peak surcharges apply on weekdays?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c2",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.72274,
+            "content": "3    | 3.50            | 10.50       | 105.00           | 1.00\n   Inter-Zone Transfer: Add 1.00 per zone crossed.\n   Peak Surcharge applies during 6 AM - 9 AM and 4 PM - 7 PM on weekdays."
+          },
+          {
+            "chunk_id": "station_kiosk_notes.txt#c1",
+            "source": "station_kiosk_notes.txt",
+            "score": 0.701307,
+            "content": "Fares and Zones:\n-   We have 3 zones. A 'cross-boundary hop' adds a buck to the ride.\n-   Daily caps are in place, so riders won't pay more than X amount per day.\n    (Refer to the main fare chart for exact daily cap figures per zone).\n-   Peak hours (6-9 AM, 4-7 PM weekdays) have a small extra charge."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.66784,
+            "content": "2. Zone Fare Structure & Daily Caps\n   Our system is divided into 3 zones. Fares are calculated per zone.\n   An Inter-Zone Transfer occurs when crossing between zones.\n   ZONE FARE TABLE (USD)\n   Zone | Single Ride USD | Day Cap USD | Monthly Pass USD | Peak Surcharge\n   -----------------------------------------------------------------------\n   1    | 2.50            | 7.50        | 75.00            | 0.50\n   2    | 3.00            | 9.00        | 90.00            | 0.75"
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.644382,
+            "content": "- Disabled: 50% discount on all fares. Requires MetroGrid Disability Pass.\n4. Commuter Flex Pass\n   The Commuter Flex Pass offers unlimited rides within your selected zone\n   for a calendar month. It provides significant savings for regular commuters.\n   See Zone Fare Table on Page 1 for pricing.\n5. Bicycle Carriage Rules\n   Bicycles are permitted on MetroGrid trains during off-peak hours only:\n   - Weekdays: 9 AM - 4 PM and 7 PM - close.\n   - Weekends & Holidays: All operating hours."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c2",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.630214,
+            "content": "- Weekends & Holidays: All operating hours.\n   - Limit one bicycle per rider.\n   - Bicycles must be stored in designated areas and not obstruct aisles.\n   - Folding bicycles are permitted at all times, provided they are folded.\n   - MetroGrid reserves the right to deny bicycle boarding during crowded\nconditions."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p1#c2",
+          "station_kiosk_notes.txt#c1",
+          "fare_and_pass_guide.pdf#p1#c1",
+          "fare_and_pass_guide.pdf#p2#c1",
+          "fare_and_pass_guide.pdf#p2#c2"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"Peak surcharges apply during 6 AM - 9 AM and 4 PM - 7 PM on weekdays.\",\n  \"sources\": [\n    \"fare_and_pass_guide.pdf#p1#c2\",\n    \"station_kiosk_notes.txt#c1\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 14875.85,
+        "tokens": 1672
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "ans-011",
+    "response": {
+      "answer": "All refund requests are subject to a $10.00 administrative fee (or processing fee).",
+      "sources": [
+        "fare_and_pass_guide.pdf",
+        "refund_and_dispute_addendum.md",
+        "station_kiosk_notes.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What administrative fee is applied to all MetroGrid refund requests?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.745226,
+            "content": "- Commuter Flex Pass (Monthly Unlimited Pass) refunds are eligible within\n     7 calendar days of purchase if fewer than 3 rides have been tapped.\n     A 10.00 USD processing fee applies to all refunds.\n   - Refunds are processed back to the original payment method.\n   - All refund requests must be submitted in writing to MetroGrid Customer Service.\nThank you for riding MetroGrid!"
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c0",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.732373,
+            "content": "# MetroGrid Customer Service Addendum: Refund & Dispute Policy Updates\n\n## Section 1: GridPass Token & Fare Adjustments\n\nThis addendum clarifies recent updates to our refund and dispute processes."
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c2",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.714211,
+            "content": "### 1.2 Lost GridPass Tokens\n-   Registered GridPass Tokens can be replaced. A $5.00 fee applies.\n-   Unregistered tokens are not eligible for replacement or balance transfer.\n-   Report lost tokens immediately via our online portal or customer service line.\n\n## Section 2: Monthly Unlimited Pass Refund Policy\n\n### 2.1 General Refund Conditions\n-   Single ride and daily cap purchases are final and non-refundable.\n-   All refund requests are subject to a $10.00 administrative fee."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.693618,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          },
+          {
+            "chunk_id": "station_kiosk_notes.txt#c2",
+            "source": "station_kiosk_notes.txt",
+            "score": 0.662498,
+            "content": "30-Day Commuter Badge Refunds:\n*   This is a tricky one. Refunds are only possible if they ask within 7 days of buying it.\n*   AND they must have used it LESS than 3 times.\n*   There's a $10 processing fee. No exceptions.\n*   NOTE: Make sure they understand this BEFORE purchase. It's a firm policy."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p3#c1",
+          "refund_and_dispute_addendum.md#c0",
+          "refund_and_dispute_addendum.md#c2",
+          "fare_and_pass_guide.pdf#p3#c0",
+          "station_kiosk_notes.txt#c2"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"All refund requests are subject to a $10.00 administrative fee (or processing fee).\",\n  \"sources\": [\n    \"fare_and_pass_guide.pdf\",\n    \"refund_and_dispute_addendum.md\",\n    \"station_kiosk_notes.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 13836.01,
+        "tokens": 1614
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "ans-012",
+    "response": {
+      "answer": "Monthly Unlimited Pass refunds (also referred to as 30-Day Commuter Badge / Commuter Flex Pass) are only eligible within 5 calendar days of purchase and only when 0 rides have been recorded (superseding previous documentation allowing up to 7 days and fewer than 3 rides) [source: station_kiosk_notes.txt, fare_and_pass_guide.pdf, refund_and_dispute_addendum.md]. All refund requests are subject to a $10.00 administrative/processing fee [source: station_kiosk_notes.txt, fare_and_pass_guide.pdf, refund_and_dispute_addendum.md]. Refunds are processed back to the original payment method [source: fare_and_pass_guide.pdf, refund_and_dispute_addendum.md], and requests must be submitted in writing to MetroGrid Customer Service [source: fare_and_pass_guide.pdf].",
+      "sources": [
+        "station_kiosk_notes.txt",
+        "fare_and_pass_guide.pdf",
+        "refund_and_dispute_addendum.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What are the conditions for a refund of a 30-Day Commuter Badge?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "station_kiosk_notes.txt#c2",
+            "source": "station_kiosk_notes.txt",
+            "score": 0.81436,
+            "content": "30-Day Commuter Badge Refunds:\n*   This is a tricky one. Refunds are only possible if they ask within 7 days of buying it.\n*   AND they must have used it LESS than 3 times.\n*   There's a $10 processing fee. No exceptions.\n*   NOTE: Make sure they understand this BEFORE purchase. It's a firm policy."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.741485,
+            "content": "- Commuter Flex Pass (Monthly Unlimited Pass) refunds are eligible within\n     7 calendar days of purchase if fewer than 3 rides have been tapped.\n     A 10.00 USD processing fee applies to all refunds.\n   - Refunds are processed back to the original payment method.\n   - All refund requests must be submitted in writing to MetroGrid Customer Service.\nThank you for riding MetroGrid!"
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c3",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.725583,
+            "content": "### 2.2 Monthly Unlimited Pass Specifics\n-   **Update Note: Monthly Unlimited Pass refunds are only eligible within 5 calendar days of purchase and only when 0 rides have been recorded.**\n-   This supersedes any previous documentation regarding monthly pass refund eligibility.\n-   Refunds will be processed to the original payment method within 7-10 business days.\n-   No partial refunds for partially used Monthly Unlimited Passes."
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c2",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.703757,
+            "content": "### 1.2 Lost GridPass Tokens\n-   Registered GridPass Tokens can be replaced. A $5.00 fee applies.\n-   Unregistered tokens are not eligible for replacement or balance transfer.\n-   Report lost tokens immediately via our online portal or customer service line.\n\n## Section 2: Monthly Unlimited Pass Refund Policy\n\n### 2.1 General Refund Conditions\n-   Single ride and daily cap purchases are final and non-refundable.\n-   All refund requests are subject to a $10.00 administrative fee."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.672071,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "station_kiosk_notes.txt#c2",
+          "fare_and_pass_guide.pdf#p3#c1",
+          "refund_and_dispute_addendum.md#c3",
+          "refund_and_dispute_addendum.md#c2",
+          "fare_and_pass_guide.pdf#p3#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"Monthly Unlimited Pass refunds (also referred to as 30-Day Commuter Badge / Commuter Flex Pass) are only eligible within 5 calendar days of purchase and only when 0 rides have been recorded (superseding previous documentation allowing up to 7 days and fewer than 3 rides) [source: station_kiosk_notes.txt, fare_and_pass_guide.pdf, refund_and_dispute_addendum.md]. All refund requests are subject to a $10.00 administrative/processing fee [source: station_kiosk_notes.txt, fare_and_pass_guide.pdf, refund_and_dispute_addendum.md]. Refunds are processed back to the original payment method [source: fare_and_pass_guide.pdf, refund_and_dispute_addendum.md], and requests must be submitted in writing to MetroGrid Customer Service [source: fare_and_pass_guide.pdf].\",\n  \"sources\": [\n    \"station_kiosk_notes.txt\",\n    \"fare_and_pass_guide.pdf\",\n    \"refund_and_dispute_addendum.md\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2285.9,
+        "tokens": 1855
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "oos-001",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What specific details, rules, or values apply to MetroGrid Airport Lounge Discounts?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.738947,
+            "content": "- Disabled: 50% discount on all fares. Requires MetroGrid Disability Pass.\n4. Commuter Flex Pass\n   The Commuter Flex Pass offers unlimited rides within your selected zone\n   for a calendar month. It provides significant savings for regular commuters.\n   See Zone Fare Table on Page 1 for pricing.\n5. Bicycle Carriage Rules\n   Bicycles are permitted on MetroGrid trains during off-peak hours only:\n   - Weekdays: 9 AM - 4 PM and 7 PM - close.\n   - Weekends & Holidays: All operating hours."
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c0",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.70542,
+            "content": "# MetroGrid Customer Service Addendum: Refund & Dispute Policy Updates\n\n## Section 1: GridPass Token & Fare Adjustments\n\nThis addendum clarifies recent updates to our refund and dispute processes."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.700861,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n3. Rider Eligibility Tiers\n   - Standard Adult: Ages 18-64. Full fares apply.\n   - Senior (65+): 50% discount on Single Ride and Day Cap fares.\n     Requires valid ID. Monthly Pass USD is 50% of standard.\n   - Youth (6-17): 50% discount on Single Ride and Day Cap fares.\n     Requires valid ID. Monthly Pass USD is 50% of standard.\n   - Child (0-5): Free with paying adult. Limit 2 children per adult."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.695388,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE\nEffective: January 1, 2024\nWelcome to MetroGrid! Your guide to seamless travel across our extensive network.\nThis document outlines fare structures, pass options, and important rider policies.\n1. MetroGrid SmartFare Card\n   The MetroGrid SmartFare Card is your key to convenient travel. Tap on and off\n   at stations. Fares are automatically calculated based on zones traveled.\n2. Zone Fare Structure & Daily Caps"
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.684347,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p2#c1",
+          "refund_and_dispute_addendum.md#c0",
+          "fare_and_pass_guide.pdf#p2#c0",
+          "fare_and_pass_guide.pdf#p1#c0",
+          "fare_and_pass_guide.pdf#p3#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"I cannot answer this based on the provided documents.\",\n  \"sources\": [],\n  \"refused\": true\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1776.17,
+        "tokens": 1661
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "oos-002",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "Which airport lounges are partnered with MetroGrid for pass holder benefits?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.665512,
+            "content": "- Disabled: 50% discount on all fares. Requires MetroGrid Disability Pass.\n4. Commuter Flex Pass\n   The Commuter Flex Pass offers unlimited rides within your selected zone\n   for a calendar month. It provides significant savings for regular commuters.\n   See Zone Fare Table on Page 1 for pricing.\n5. Bicycle Carriage Rules\n   Bicycles are permitted on MetroGrid trains during off-peak hours only:\n   - Weekdays: 9 AM - 4 PM and 7 PM - close.\n   - Weekends & Holidays: All operating hours."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.658453,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE\nEffective: January 1, 2024\nWelcome to MetroGrid! Your guide to seamless travel across our extensive network.\nThis document outlines fare structures, pass options, and important rider policies.\n1. MetroGrid SmartFare Card\n   The MetroGrid SmartFare Card is your key to convenient travel. Tap on and off\n   at stations. Fares are automatically calculated based on zones traveled.\n2. Zone Fare Structure & Daily Caps"
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c0",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.652264,
+            "content": "# MetroGrid Customer Service Addendum: Refund & Dispute Policy Updates\n\n## Section 1: GridPass Token & Fare Adjustments\n\nThis addendum clarifies recent updates to our refund and dispute processes."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.647294,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.636933,
+            "content": "- Commuter Flex Pass (Monthly Unlimited Pass) refunds are eligible within\n     7 calendar days of purchase if fewer than 3 rides have been tapped.\n     A 10.00 USD processing fee applies to all refunds.\n   - Refunds are processed back to the original payment method.\n   - All refund requests must be submitted in writing to MetroGrid Customer Service.\nThank you for riding MetroGrid!"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p2#c1",
+          "fare_and_pass_guide.pdf#p1#c0",
+          "refund_and_dispute_addendum.md#c0",
+          "fare_and_pass_guide.pdf#p3#c0",
+          "fare_and_pass_guide.pdf#p3#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"I cannot answer this based on the provided documents.\",\n  \"sources\": [],\n  \"refused\": true\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1639.12,
+        "tokens": 1603
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "oos-003",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is MetroGrid's policy regarding passengers traveling with pets on buses or trains?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.744818,
+            "content": "- Disabled: 50% discount on all fares. Requires MetroGrid Disability Pass.\n4. Commuter Flex Pass\n   The Commuter Flex Pass offers unlimited rides within your selected zone\n   for a calendar month. It provides significant savings for regular commuters.\n   See Zone Fare Table on Page 1 for pricing.\n5. Bicycle Carriage Rules\n   Bicycles are permitted on MetroGrid trains during off-peak hours only:\n   - Weekdays: 9 AM - 4 PM and 7 PM - close.\n   - Weekends & Holidays: All operating hours."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c2",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.732374,
+            "content": "- Weekends & Holidays: All operating hours.\n   - Limit one bicycle per rider.\n   - Bicycles must be stored in designated areas and not obstruct aisles.\n   - Folding bicycles are permitted at all times, provided they are folded.\n   - MetroGrid reserves the right to deny bicycle boarding during crowded\nconditions."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.709221,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE\nEffective: January 1, 2024\nWelcome to MetroGrid! Your guide to seamless travel across our extensive network.\nThis document outlines fare structures, pass options, and important rider policies.\n1. MetroGrid SmartFare Card\n   The MetroGrid SmartFare Card is your key to convenient travel. Tap on and off\n   at stations. Fares are automatically calculated based on zones traveled.\n2. Zone Fare Structure & Daily Caps"
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.700805,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c0",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.68841,
+            "content": "# MetroGrid Customer Service Addendum: Refund & Dispute Policy Updates\n\n## Section 1: GridPass Token & Fare Adjustments\n\nThis addendum clarifies recent updates to our refund and dispute processes."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p2#c1",
+          "fare_and_pass_guide.pdf#p2#c2",
+          "fare_and_pass_guide.pdf#p1#c0",
+          "fare_and_pass_guide.pdf#p3#c0",
+          "refund_and_dispute_addendum.md#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"I cannot answer this based on the provided documents.\",\n  \"sources\": [],\n  \"refused\": true\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1556.07,
+        "tokens": 1589
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "oos-005",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "Where can I find real-time updates on MetroGrid train and bus delays or service changes?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.711724,
+            "content": "- Disabled: 50% discount on all fares. Requires MetroGrid Disability Pass.\n4. Commuter Flex Pass\n   The Commuter Flex Pass offers unlimited rides within your selected zone\n   for a calendar month. It provides significant savings for regular commuters.\n   See Zone Fare Table on Page 1 for pricing.\n5. Bicycle Carriage Rules\n   Bicycles are permitted on MetroGrid trains during off-peak hours only:\n   - Weekdays: 9 AM - 4 PM and 7 PM - close.\n   - Weekends & Holidays: All operating hours."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.701194,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE\nEffective: January 1, 2024\nWelcome to MetroGrid! Your guide to seamless travel across our extensive network.\nThis document outlines fare structures, pass options, and important rider policies.\n1. MetroGrid SmartFare Card\n   The MetroGrid SmartFare Card is your key to convenient travel. Tap on and off\n   at stations. Fares are automatically calculated based on zones traveled.\n2. Zone Fare Structure & Daily Caps"
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c0",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.693379,
+            "content": "# MetroGrid Customer Service Addendum: Refund & Dispute Policy Updates\n\n## Section 1: GridPass Token & Fare Adjustments\n\nThis addendum clarifies recent updates to our refund and dispute processes."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.684526,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c2",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.668608,
+            "content": "- Weekends & Holidays: All operating hours.\n   - Limit one bicycle per rider.\n   - Bicycles must be stored in designated areas and not obstruct aisles.\n   - Folding bicycles are permitted at all times, provided they are folded.\n   - MetroGrid reserves the right to deny bicycle boarding during crowded\nconditions."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p2#c1",
+          "fare_and_pass_guide.pdf#p1#c0",
+          "refund_and_dispute_addendum.md#c0",
+          "fare_and_pass_guide.pdf#p3#c0",
+          "fare_and_pass_guide.pdf#p2#c2"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\"answer\": \"I cannot answer this based on the provided documents.\", \"sources\": [], \"refused\": true}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1306.78,
+        "tokens": 1583
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "edge-001",
+    "response": {
+      "answer": "The effective date of the MetroGrid Fare & Pass Guide is January 1, 2024 [source: fare_and_pass_guide.pdf]. The primary purpose of the MetroGrid Customer Service Addendum is to clarify recent updates to refund and dispute processes [source: refund_and_dispute_addendum.md].",
+      "sources": [
+        "fare_and_pass_guide.pdf",
+        "refund_and_dispute_addendum.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the effective date of the MetroGrid Fare & Pass Guide, and what is the primary purpose of the MetroGrid Customer Service Addendum?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.791972,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE\nEffective: January 1, 2024\nWelcome to MetroGrid! Your guide to seamless travel across our extensive network.\nThis document outlines fare structures, pass options, and important rider policies.\n1. MetroGrid SmartFare Card\n   The MetroGrid SmartFare Card is your key to convenient travel. Tap on and off\n   at stations. Fares are automatically calculated based on zones traveled.\n2. Zone Fare Structure & Daily Caps"
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c0",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.776951,
+            "content": "# MetroGrid Customer Service Addendum: Refund & Dispute Policy Updates\n\n## Section 1: GridPass Token & Fare Adjustments\n\nThis addendum clarifies recent updates to our refund and dispute processes."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.767726,
+            "content": "- Disabled: 50% discount on all fares. Requires MetroGrid Disability Pass.\n4. Commuter Flex Pass\n   The Commuter Flex Pass offers unlimited rides within your selected zone\n   for a calendar month. It provides significant savings for regular commuters.\n   See Zone Fare Table on Page 1 for pricing.\n5. Bicycle Carriage Rules\n   Bicycles are permitted on MetroGrid trains during off-peak hours only:\n   - Weekdays: 9 AM - 4 PM and 7 PM - close.\n   - Weekends & Holidays: All operating hours."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.761488,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p2#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.729838,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n3. Rider Eligibility Tiers\n   - Standard Adult: Ages 18-64. Full fares apply.\n   - Senior (65+): 50% discount on Single Ride and Day Cap fares.\n     Requires valid ID. Monthly Pass USD is 50% of standard.\n   - Youth (6-17): 50% discount on Single Ride and Day Cap fares.\n     Requires valid ID. Monthly Pass USD is 50% of standard.\n   - Child (0-5): Free with paying adult. Limit 2 children per adult."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p1#c0",
+          "refund_and_dispute_addendum.md#c0",
+          "fare_and_pass_guide.pdf#p2#c1",
+          "fare_and_pass_guide.pdf#p3#c0",
+          "fare_and_pass_guide.pdf#p2#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The effective date of the MetroGrid Fare & Pass Guide is January 1, 2024 [source: fare_and_pass_guide.pdf]. The primary purpose of the MetroGrid Customer Service Addendum is to clarify recent updates to refund and dispute processes [source: refund_and_dispute_addendum.md].\",\n  \"sources\": [\n    \"fare_and_pass_guide.pdf\",\n    \"refund_and_dispute_addendum.md\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1373.29,
+        "tokens": 1766
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "edge-003",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the consequence if a MetroGrid rider does not tap off their SmartFare card?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.733527,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.719024,
+            "content": "- Commuter Flex Pass (Monthly Unlimited Pass) refunds are eligible within\n     7 calendar days of purchase if fewer than 3 rides have been tapped.\n     A 10.00 USD processing fee applies to all refunds.\n   - Refunds are processed back to the original payment method.\n   - All refund requests must be submitted in writing to MetroGrid Customer Service.\nThank you for riding MetroGrid!"
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c2",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.702811,
+            "content": "### 1.2 Lost GridPass Tokens\n-   Registered GridPass Tokens can be replaced. A $5.00 fee applies.\n-   Unregistered tokens are not eligible for replacement or balance transfer.\n-   Report lost tokens immediately via our online portal or customer service line.\n\n## Section 2: Monthly Unlimited Pass Refund Policy\n\n### 2.1 General Refund Conditions\n-   Single ride and daily cap purchases are final and non-refundable.\n-   All refund requests are subject to a $10.00 administrative fee."
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c0",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.701268,
+            "content": "# MetroGrid Customer Service Addendum: Refund & Dispute Policy Updates\n\n## Section 1: GridPass Token & Fare Adjustments\n\nThis addendum clarifies recent updates to our refund and dispute processes."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.695858,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE\nEffective: January 1, 2024\nWelcome to MetroGrid! Your guide to seamless travel across our extensive network.\nThis document outlines fare structures, pass options, and important rider policies.\n1. MetroGrid SmartFare Card\n   The MetroGrid SmartFare Card is your key to convenient travel. Tap on and off\n   at stations. Fares are automatically calculated based on zones traveled.\n2. Zone Fare Structure & Daily Caps"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p3#c0",
+          "fare_and_pass_guide.pdf#p3#c1",
+          "refund_and_dispute_addendum.md#c2",
+          "refund_and_dispute_addendum.md#c0",
+          "fare_and_pass_guide.pdf#p1#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\n  \"answer\": \"I cannot answer this based on the provided documents.\",\n  \"sources\": [],\n  \"refused\": true\n}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1372.88,
+        "tokens": 1593
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "case_id": "edge-004",
+    "response": {
+      "answer": "A lost MetroGrid SmartFare Card can be replaced if it is a registered card; you must report it immediately to customer service, and the remaining balance will be transferred to a new card for a 5.00 USD replacement fee. If the card is unregistered, it cannot be replaced or refunded.",
+      "sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "Under what conditions can a lost MetroGrid SmartFare Card be replaced, and what happens if it is unregistered?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.782113,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE (Cont.)\n6. Lost MetroGrid SmartFare Card Replacement\n   If your MetroGrid SmartFare Card is lost or stolen, report it immediately\n   to customer service. Registered cards can be replaced with the remaining\n   balance transferred to a new card for a 5.00 USD replacement fee.\n   Unregistered cards cannot be replaced or refunded.\n7. Pass Refund Policy\n   - Single Ride and Day Cap fares are non-refundable once purchased."
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c2",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.735422,
+            "content": "### 1.2 Lost GridPass Tokens\n-   Registered GridPass Tokens can be replaced. A $5.00 fee applies.\n-   Unregistered tokens are not eligible for replacement or balance transfer.\n-   Report lost tokens immediately via our online portal or customer service line.\n\n## Section 2: Monthly Unlimited Pass Refund Policy\n\n### 2.1 General Refund Conditions\n-   Single ride and daily cap purchases are final and non-refundable.\n-   All refund requests are subject to a $10.00 administrative fee."
+          },
+          {
+            "chunk_id": "refund_and_dispute_addendum.md#c0",
+            "source": "refund_and_dispute_addendum.md",
+            "score": 0.690588,
+            "content": "# MetroGrid Customer Service Addendum: Refund & Dispute Policy Updates\n\n## Section 1: GridPass Token & Fare Adjustments\n\nThis addendum clarifies recent updates to our refund and dispute processes."
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p3#c1",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.685231,
+            "content": "- Commuter Flex Pass (Monthly Unlimited Pass) refunds are eligible within\n     7 calendar days of purchase if fewer than 3 rides have been tapped.\n     A 10.00 USD processing fee applies to all refunds.\n   - Refunds are processed back to the original payment method.\n   - All refund requests must be submitted in writing to MetroGrid Customer Service.\nThank you for riding MetroGrid!"
+          },
+          {
+            "chunk_id": "fare_and_pass_guide.pdf#p1#c0",
+            "source": "fare_and_pass_guide.pdf",
+            "score": 0.683833,
+            "content": "METROGRID REGIONAL TRANSIT - FARE & PASS GUIDE\nEffective: January 1, 2024\nWelcome to MetroGrid! Your guide to seamless travel across our extensive network.\nThis document outlines fare structures, pass options, and important rider policies.\n1. MetroGrid SmartFare Card\n   The MetroGrid SmartFare Card is your key to convenient travel. Tap on and off\n   at stations. Fares are automatically calculated based on zones traveled.\n2. Zone Fare Structure & Daily Caps"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "fare_and_pass_guide.pdf#p3#c0",
+          "refund_and_dispute_addendum.md#c2",
+          "refund_and_dispute_addendum.md#c0",
+          "fare_and_pass_guide.pdf#p3#c1",
+          "fare_and_pass_guide.pdf#p1#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"A lost MetroGrid SmartFare Card can be replaced if it is a registered card; you must report it immediately to customer service, and the remaining balance will be transferred to a new card for a 5.00 USD replacement fee. If the card is unregistered, it cannot be replaced or refunded.\",\n  \"sources\": [\n    \"fare_and_pass_guide.pdf\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1390.25,
+        "tokens": 1669
+      }
+    }
+  }
+]

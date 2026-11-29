@@ -1,0 +1,95 @@
+{
+  "similarity_threshold": 0.74,
+  "topics": [
+    {
+      "topic": "SKU and Bin Location Lookups",
+      "query": "SKU lookup OR bin location OR component location",
+      "top_score": 0.7244,
+      "retrieved_sources": [
+        "components_catalog.csv"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location",
+      "explanation": "The retrieved context explicitly lists 'sku' and 'bin_location' as columns in the `components_catalog.csv` and provides specific values for these fields in each row, directly supporting the ability to perform lookups for both.",
+      "status": "partial"
+    },
+    {
+      "topic": "Identify Components Below Reorder Point",
+      "query": "reorder point OR low stock OR inventory threshold",
+      "top_score": 0.7456,
+      "retrieved_sources": [
+        "lab_assembly_procedure.md",
+        "components_catalog.csv"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "When a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed.",
+      "explanation": "The context defines what it means for a component to be below its reorder point and provides examples of components with their respective `stock_qty` and `reorder_point` values, allowing for identification of such components.",
+      "status": "supported"
+    },
+    {
+      "topic": "Calculate Multi-SKU Kit Costs",
+      "query": "multi-SKU kit cost OR kit cost calculation OR Bill-of-Materials cost OR BOM cost",
+      "top_score": 0.6932,
+      "retrieved_sources": [
+        "lab_assembly_procedure.md",
+        "components_catalog.csv"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "## 5. Kit Bill-of-Materials (BOM) Verification...*   **Component Count:** Cross-reference each component SKU and required quantity against the physical inventory pulled for the kit....unit_price_usd=1.80 | pack_size=1...a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity.",
+      "explanation": "The context provides unit prices and pack sizes for individual SKUs, mentions Kit Bill-of-Materials (BOM) and component counts for kits, and includes a kitting buffer fee. This information is sufficient to calculate multi-SKU kit costs.",
+      "status": "partial"
+    },
+    {
+      "topic": "Calculate Replenishment Order Costs",
+      "query": "replenishment order cost OR order cost calculation OR pack count cost",
+      "top_score": 0.7664,
+      "retrieved_sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "llm_verdict": "partial",
+      "quoted_evidence": "When a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs",
+      "explanation": "The retrieved context provides detailed instructions for calculating the *quantity* of items and the *number of packs* to order, including buffer fees and waste allowances applied to quantities. However, it does not contain any information regarding the monetary *costs* associated with these replenishment orders, such as unit prices or total order costs.",
+      "status": "partial"
+    },
+    {
+      "topic": "ESD Protocols",
+      "query": "ESD protocol OR electrostatic discharge procedure OR ESD guidelines",
+      "top_score": 0.7624,
+      "retrieved_sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Prior to any component handling or assembly, ensure proper Electrostatic Discharge (ESD) precautions are observed: *   **ESD Mat:** Verify mat is clean, undamaged, and properly grounded to the common point ground. *   **Wrist Strap:** Ensure wrist strap is securely fastened to the operator's wrist and connected to the ESD mat's common point ground. Test continuity daily.",
+      "explanation": "The retrieved context explicitly details several ESD protocols, including requirements for ESD mats, wrist straps, footwear, tools, and packaging, directly addressing the requested topic.",
+      "status": "supported"
+    },
+    {
+      "topic": "Reflow Soldering Protocols",
+      "query": "reflow soldering protocol OR reflow procedure OR soldering guidelines",
+      "top_score": 0.8027,
+      "retrieved_sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "For surface-mount device (SMD) assembly, adhere to the following reflow profile guidelines: Preheat/Soak Zone: Maintain a temperature range of 150°C to 200°C for 60-120 seconds. Reflow Zone (Peak Temperature): Achieve a peak temperature of 235°C to 245°C for 20-40 seconds above 217°C (liquidus). Cooling Zone: Rapid cooling is preferred, typically a ramp-down rate of 2-4°C/second.",
+      "explanation": "The retrieved context explicitly details reflow soldering protocols, including specific temperature and time ranges for the preheat/soak, reflow, and cooling zones, which are direct guidelines for the process.",
+      "status": "supported"
+    },
+    {
+      "topic": "Buffer Allowances in Cost Calculations",
+      "query": "buffer allowance cost OR buffer allowance calculation",
+      "top_score": 0.7488,
+      "retrieved_sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs",
+      "explanation": "The retrieved context explicitly defines and quantifies 'buffer allowances' (6% lab bench kitting buffer fee, 5% bench calibration waste allowance) and states they 'must be added to the total quantity' and applied to the 'final calculated quantity', directly addressing their role in calculations.",
+      "status": "supported"
+    }
+  ],
+  "supported_count": 4,
+  "partial_count": 3,
+  "ungrounded_count": 0,
+  "all_ungrounded": false
+}

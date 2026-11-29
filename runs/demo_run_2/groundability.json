@@ -1,0 +1,113 @@
+{
+  "similarity_threshold": 0.74,
+  "topics": [
+    {
+      "topic": "Spare Parts Inventory Lookup",
+      "query": "spare parts inventory lookup OR part stock check OR inventory level",
+      "top_score": 0.6861,
+      "retrieved_sources": [
+        "inventory_spares.csv"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Columns: part_id, part_name, vessel_class, unit_price_usd, stock_qty, reorder_threshold, warehouse_port",
+      "explanation": "The retrieved context contains detailed inventory data for various spare parts, including part names, IDs, stock quantities, and warehouse locations, which directly supports 'spare parts inventory lookup'.",
+      "status": "partial"
+    },
+    {
+      "topic": "Low Stock Part Identification",
+      "query": "low stock parts OR reorder threshold OR below minimum stock",
+      "top_score": 0.684,
+      "retrieved_sources": [
+        "inventory_spares.csv"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Columns: part_id, part_name, vessel_class, unit_price_usd, stock_qty, reorder_threshold, warehouse_port",
+      "explanation": "The retrieved context provides detailed inventory data including 'stock_qty' and 'reorder_threshold' for various parts, which are the exact facts needed to identify low-stock parts below their reorder thresholds.",
+      "status": "partial"
+    },
+    {
+      "topic": "Spare Part Order Cost Calculation",
+      "query": "spare replacement order cost OR part order pricing OR cost calculation",
+      "top_score": 0.6933,
+      "retrieved_sources": [
+        "port_operations_notes.txt",
+        "inventory_spares.csv"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "unit_price_usd=490.00",
+      "explanation": "The retrieved context provides the 'unit_price_usd' for various spare parts, which is a direct and essential fact needed for calculating spare part order costs.",
+      "status": "partial"
+    },
+    {
+      "topic": "Propulsion Maintenance Specifications",
+      "query": "propulsion maintenance torque OR engine pressure specifications OR torque settings",
+      "top_score": 0.7407,
+      "retrieved_sources": [
+        "maintenance_procedures.md",
+        "port_operations_notes.txt"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Cylinder head mounting bolts must be torqued wet to 420 Nm (+/- 10 Nm) in cross-star sequence. ... Seawater cooling pump mechanical seals (`SP-102`) must pass a 6.5 bar hydrostatic pressure test prior to sail clearance.",
+      "explanation": "The retrieved context provides specific torque specifications for cylinder head mounting bolts (420 Nm) and pressure specifications for seawater cooling pump mechanical seals (6.5 bar), which are directly relevant to propulsion maintenance.",
+      "status": "supported"
+    },
+    {
+      "topic": "Requisition Approval Limits",
+      "query": "requisition approval limits OR spending authority OR procurement limits",
+      "top_score": 0.6913,
+      "retrieved_sources": [
+        "port_operations_notes.txt",
+        "inventory_spares.csv",
+        "maintenance_procedures.md"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Spares Requisition Approval Tiers: - Orders up to $5,000 USD total may be approved directly by the Port Coordinator. - Orders from $5,001 USD to $25,000 USD require Chief Engineer written sign-off. - Orders exceeding $25,000 USD require Fleet Operations Director authorization.",
+      "explanation": "The retrieved context directly provides specific monetary approval limits and the corresponding approvers for spares requisitions, which directly addresses the requested topic of requisition approval limits.",
+      "status": "partial"
+    },
+    {
+      "topic": "Cold-Weather Fuel Additives",
+      "query": "cold weather fuel additives OR winter fuel treatment OR fuel anti-gel",
+      "top_score": 0.6811,
+      "retrieved_sources": [
+        "port_operations_notes.txt",
+        "maintenance_procedures.md",
+        "inventory_spares.csv"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Treat marine diesel tanks with a 2.5% winter flow improver additive by volume whenever port forecast ambient temperature drops below -5 degrees Celsius.",
+      "explanation": "The retrieved context directly provides information on cold-weather fuel additives, specifically mentioning a 'winter flow improver additive' and its application conditions.",
+      "status": "partial"
+    },
+    {
+      "topic": "Crew Payroll Tax Rules",
+      "query": "crew payroll overtime tax withholding OR seafarer tax rules OR overtime tax regulations",
+      "top_score": 0.6409,
+      "retrieved_sources": [
+        "port_operations_notes.txt",
+        "maintenance_procedures.md"
+      ],
+      "llm_verdict": "no",
+      "quoted_evidence": "BlueWave Marine Port Logistics and Requisition Rules",
+      "explanation": "The retrieved documents discuss port logistics, requisition rules, cold-weather operations, emergency dispatch, and maintenance procedures. There is no information regarding crew payroll, tax rules, or overtime withholding.",
+      "status": "ungrounded"
+    },
+    {
+      "topic": "Satellite Internet Billing Plans",
+      "query": "satellite internet crew billing plans OR crew internet charges OR maritime internet plans",
+      "top_score": 0.6286,
+      "retrieved_sources": [
+        "port_operations_notes.txt",
+        "maintenance_procedures.md"
+      ],
+      "llm_verdict": "no",
+      "quoted_evidence": "BlueWave Marine Port Logistics and Requisition Rules",
+      "explanation": "The retrieved context discusses marine port logistics, spare requisition rules, cold-weather operations, emergency dispatch, and fleet maintenance procedures. It does not contain any information about satellite internet or billing plans.",
+      "status": "ungrounded"
+    }
+  ],
+  "supported_count": 1,
+  "partial_count": 5,
+  "ungrounded_count": 2,
+  "all_ungrounded": false
+}

@@ -1,0 +1,333 @@
+{
+  "v0_overall_score": 0.85,
+  "final_overall_score": 0.85,
+  "v0_pass_rate": 0.8,
+  "final_pass_rate": 0.8,
+  "dev_v0_score": 0.8667,
+  "dev_final_score": 0.8667,
+  "dev_holdout_gap": 0.0167,
+  "v0_bucket_scores": {
+    "answerable": {
+      "count": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "out_of_scope": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "edge": {
+      "count": 1,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "mean_score": 0.4,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    }
+  },
+  "final_bucket_scores": {
+    "answerable": {
+      "count": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "out_of_scope": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "edge": {
+      "count": 1,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "mean_score": 0.4,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    }
+  },
+  "results_v0": [
+    {
+      "case_id": "ans-003",
+      "answer": "According to the ESD Grounding Checklist, you must verify that the ESD mat is clean, undamaged, and properly grounded to the common point ground.",
+      "cited_sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "retrieved_chunk_ids": [
+        "lab_assembly_procedure.md#c0",
+        "lab_assembly_procedure.md#c2",
+        "lab_assembly_procedure.md#c4",
+        "components_catalog.csv#r161-161#c78",
+        "lab_assembly_procedure.md#c1"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(Verify mat is clean, undamaged):fuzzy_match:96.1",
+      "failure_category": null,
+      "latency_ms": 19554.02,
+      "tokens": 2343
+    },
+    {
+      "case_id": "ans-006",
+      "answer": "The unit price for the 4.7uF 50V Electrolytic capacitor (CMP-1003) is $0.15 [source: components_catalog.csv].",
+      "cited_sources": [
+        "components_catalog.csv"
+      ],
+      "retrieved_chunk_ids": [
+        "components_catalog.csv#r43-44#c19",
+        "components_catalog.csv#r65-66#c30",
+        "components_catalog.csv#r3-4#c1",
+        "components_catalog.csv#r26-28#c11",
+        "components_catalog.csv#r41-42#c18"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The candidate answer correctly specifies that the unit price is $0.15 USD, which",
+      "failure_category": null,
+      "latency_ms": 7072.43,
+      "tokens": 2966
+    },
+    {
+      "case_id": "ans-008",
+      "answer": "The preferred ramp-down rate for the cooling zone in solder reflow is typically 2-4°C/second to ensure a fine grain structure in solder joints [source: lab_assembly_procedure.md].",
+      "cited_sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "retrieved_chunk_ids": [
+        "lab_assembly_procedure.md#c1",
+        "lab_assembly_procedure.md#c2",
+        "lab_assembly_procedure.md#c4",
+        "lab_assembly_procedure.md#c3",
+        "lab_assembly_procedure.md#c0"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The candidate answer accurately includes the expected fact that the ramp-down ra",
+      "failure_category": null,
+      "latency_ms": 6638.89,
+      "tokens": 2347
+    },
+    {
+      "case_id": "oos-004",
+      "answer": "I cannot answer this based on the provided documents.",
+      "cited_sources": [],
+      "retrieved_chunk_ids": [
+        "components_catalog.csv#r45-46#c20",
+        "components_catalog.csv#r26-28#c11",
+        "components_catalog.csv#r7-9#c3",
+        "components_catalog.csv#r24-25#c10",
+        "components_catalog.csv#r3-4#c1"
+      ],
+      "refused": true,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "refusal_ok",
+      "failure_category": null,
+      "latency_ms": 19907.13,
+      "tokens": 2964
+    },
+    {
+      "case_id": "edge-002",
+      "answer": "All incoming components must undergo a visual inspection to check for physical damage, correct labeling, and quantity against the packing slip [source: lab_assembly_procedure.md]. Additionally, resistors should be checked for physical damage and correct labeling (with metal-film resistors verified to 1% tolerance and carbon-film to 5%), bulk electrolytic capacitors must be within 10% of their stated capacitance, and ceramic capacitors should be visually inspected for damage [source: lab_assembly_procedure.md].",
+      "cited_sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "retrieved_chunk_ids": [
+        "lab_assembly_procedure.md#c2",
+        "lab_assembly_procedure.md#c4",
+        "components_catalog.csv#r5-6#c2",
+        "components_catalog.csv#r49-50#c22",
+        "components_catalog.csv#r29-30#c12"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": false,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_fail(stock_qty=80):number_mismatch:80; fact_fail(component_name=LM7805 5V Volta):number_mismatch:7805; fact_ok(Visual Inspection: Check for p):fuzzy_match:97.0",
+      "failure_category": "prompt_defect",
+      "latency_ms": 3016.83,
+      "tokens": 2692
+    }
+  ],
+  "results_final": [
+    {
+      "case_id": "ans-003",
+      "answer": "According to the ESD Grounding Checklist, you must verify that the ESD mat is clean, undamaged, and properly grounded to the common point ground.",
+      "cited_sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "retrieved_chunk_ids": [
+        "lab_assembly_procedure.md#c0",
+        "lab_assembly_procedure.md#c2",
+        "lab_assembly_procedure.md#c4",
+        "components_catalog.csv#r161-161#c78",
+        "lab_assembly_procedure.md#c1"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(Verify mat is clean, undamaged):fuzzy_match:96.1",
+      "failure_category": null,
+      "latency_ms": 22554.9,
+      "tokens": 2343
+    },
+    {
+      "case_id": "ans-006",
+      "answer": "The unit price for the 4.7uF 50V Electrolytic capacitor (CMP-1003) is $0.15 USD.",
+      "cited_sources": [
+        "components_catalog.csv"
+      ],
+      "retrieved_chunk_ids": [
+        "components_catalog.csv#r43-44#c19",
+        "components_catalog.csv#r65-66#c30",
+        "components_catalog.csv#r3-4#c1",
+        "components_catalog.csv#r26-28#c11",
+        "components_catalog.csv#r41-42#c18"
+      ],
+      "refused": false,
+      "tool_calls": [
+        {
+          "name": "csv_lookup",
+          "args": {
+            "file_name": "components_catalog.csv",
+            "value": "CMP-1003",
+            "column": "sku",
+            "mode": "exact"
+          },
+          "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1003\", \"component_name\": \"4.7uF 50V Electrolytic\", \"category\": \"Capacitors\", \"unit_price_usd\": \"0.15\", \"pack_size\": \"10\", \"stock_qty\": \"120\", \"reorder_point\": \"50\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"5\", \"bin_location\": \"Drawer-B2\", \"_source_file\": \"components_catalog.csv\"}]}",
+          "blocked": false
+        }
+      ],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The candidate answer accurately identifies the unit price of the component as $0",
+      "failure_category": null,
+      "latency_ms": 23616.89,
+      "tokens": 6090
+    },
+    {
+      "case_id": "ans-008",
+      "answer": "The preferred ramp-down rate for the cooling zone in solder reflow is typically 2-4°C/second.",
+      "cited_sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "retrieved_chunk_ids": [
+        "lab_assembly_procedure.md#c1",
+        "lab_assembly_procedure.md#c2",
+        "lab_assembly_procedure.md#c4",
+        "lab_assembly_procedure.md#c3",
+        "lab_assembly_procedure.md#c0"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The candidate answer accurately states the preferred ramp-down rate as typically",
+      "failure_category": null,
+      "latency_ms": 18374.88,
+      "tokens": 2327
+    },
+    {
+      "case_id": "oos-004",
+      "answer": "I cannot answer this based on the provided documents.",
+      "cited_sources": [],
+      "retrieved_chunk_ids": [
+        "components_catalog.csv#r45-46#c20",
+        "components_catalog.csv#r26-28#c11",
+        "components_catalog.csv#r7-9#c3",
+        "components_catalog.csv#r24-25#c10",
+        "components_catalog.csv#r3-4#c1"
+      ],
+      "refused": true,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "refusal_ok",
+      "failure_category": null,
+      "latency_ms": 6089.85,
+      "tokens": 2964
+    },
+    {
+      "case_id": "edge-002",
+      "answer": "All incoming components must undergo a visual inspection to check for physical damage, correct labeling, and quantity against the packing slip [source: lab_assembly_procedure.md]. Additionally, specific visual inspections apply depending on the component type: ceramic capacitors should be visually inspected for damage, and component type and orientation markings must be visually confirmed during BOM verification where applicable (e.g., polarized capacitors, IC pin 1) [source: lab_assembly_procedure.md].",
+      "cited_sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "retrieved_chunk_ids": [
+        "lab_assembly_procedure.md#c2",
+        "lab_assembly_procedure.md#c4",
+        "components_catalog.csv#r5-6#c2",
+        "components_catalog.csv#r49-50#c22",
+        "components_catalog.csv#r29-30#c12"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": false,
+        "refusal_ok": true
+      },
+      "judged_by": "both",
+      "judge_notes": "fact_fail(stock_qty=80):number_mismatch:80; fact_fail(component_name=LM7805 5V Volta):number_mismatch:7805; fact_ok(Visual Inspection: Check for p):fuzzy_match:97.0",
+      "failure_category": "prompt_defect",
+      "latency_ms": 15906.91,
+      "tokens": 2685
+    }
+  ]
+}

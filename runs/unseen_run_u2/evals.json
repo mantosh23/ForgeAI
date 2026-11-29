@@ -1,0 +1,421 @@
+[
+  {
+    "id": "ans-001",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "What is the primary function of the MetroGrid SmartFare Card?",
+    "expected_facts": [
+      "Your key to convenient travel.",
+      "Tap on and off at stations.",
+      "Fares are automatically calculated based on zones traveled."
+    ],
+    "expected_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "fare_and_pass_guide.pdf#p1#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the MetroGrid SmartFare Card is a 'key to convenient travel' and describes its function in enabling users to tap on and off at stations for automatic fare calculatio"
+    }
+  },
+  {
+    "id": "ans-002",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the fee for replacing a lost MetroGrid SmartFare Card if it is registered?",
+    "expected_facts": [
+      "Charge is $5.00."
+    ],
+    "expected_sources": [
+      "station_kiosk_notes.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "station_kiosk_notes.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context states that if a registered SmartFare Tap Badge is lost, the charge for a replacement is $5.00."
+    }
+  },
+  {
+    "id": "ans-003",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "What details are required to replace a lost, registered MetroGrid SmartFare Card?",
+    "expected_facts": [
+      "Need their ID and registration details."
+    ],
+    "expected_sources": [
+      "station_kiosk_notes.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "station_kiosk_notes.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that to replace a lost, registered SmartFare Tap Badge (card), the rider needs their ID and registration details."
+    }
+  },
+  {
+    "id": "ans-004",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "How many zones comprise the MetroGrid transit system?",
+    "expected_facts": [
+      "Our system is divided into 3 zones."
+    ],
+    "expected_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "fare_and_pass_guide.pdf#p1#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the system is divided into 3 zones."
+    }
+  },
+  {
+    "id": "ans-005",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the daily cap in USD for travel within Zone 1?",
+    "expected_facts": [
+      "7.50"
+    ],
+    "expected_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "fare_and_pass_guide.pdf#p1#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The daily cap in USD for Zone 1 is explicitly stated as 7.50 in the ZONE FARE TABLE under the 'Day Cap USD' column."
+    }
+  },
+  {
+    "id": "ans-006",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the Monthly Pass USD cost for Zone 2?",
+    "expected_facts": [
+      "90.00"
+    ],
+    "expected_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "fare_and_pass_guide.pdf#p1#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The monthly pass USD cost for Zone 2 is explicitly stated as 90.00 in the provided fare table."
+    }
+  },
+  {
+    "id": "ans-007",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "Within how many days can riders dispute incorrect charges on their GridPass Token?",
+    "expected_facts": [
+      "within 30 days of the transaction."
+    ],
+    "expected_sources": [
+      "refund_and_dispute_addendum.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "refund_and_dispute_addendum.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that riders can dispute incorrect charges on their GridPass Token within 30 days of the transaction."
+    }
+  },
+  {
+    "id": "ans-008",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the additional cost for a 'cross-boundary hop' according to the station kiosk notes?",
+    "expected_facts": [
+      "adds a buck to the ride."
+    ],
+    "expected_sources": [
+      "station_kiosk_notes.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "station_kiosk_notes.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that a 'cross-boundary hop' adds a buck to the ride."
+    }
+  },
+  {
+    "id": "ans-009",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the charge for an Inter-Zone Transfer in the MetroGrid system?",
+    "expected_facts": [
+      "Add 1.00 per zone crossed."
+    ],
+    "expected_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "fare_and_pass_guide.pdf#p1#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that an Inter-Zone Transfer costs 1.00 per zone crossed."
+    }
+  },
+  {
+    "id": "ans-010",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "When do peak surcharges apply on weekdays?",
+    "expected_facts": [
+      "6 AM - 9 AM and 4 PM - 7 PM on weekdays."
+    ],
+    "expected_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "fare_and_pass_guide.pdf#p1#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states the times when peak surcharges apply on weekdays."
+    }
+  },
+  {
+    "id": "ans-011",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What administrative fee is applied to all MetroGrid refund requests?",
+    "expected_facts": [
+      "$10.00 administrative fee."
+    ],
+    "expected_sources": [
+      "refund_and_dispute_addendum.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "refund_and_dispute_addendum.md#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context states that all refund requests are subject to a $10.00 administrative fee."
+    }
+  },
+  {
+    "id": "ans-012",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "What are the conditions for a refund of a 30-Day Commuter Badge?",
+    "expected_facts": [
+      "Refunds are only possible if they ask within 7 days of buying it.",
+      "AND they must have used it LESS than 3 times.",
+      "There's a $10 processing fee."
+    ],
+    "expected_sources": [
+      "station_kiosk_notes.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "station_kiosk_notes.txt#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that refunds for a 30-Day Commuter Badge are possible if requested within 7 days of purchase AND the badge has been used less than 3 times. A $10 processing fee also appl"
+    }
+  },
+  {
+    "id": "oos-001",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What specific details, rules, or values apply to MetroGrid Airport Lounge Discounts?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.739; The provided context details various fare discounts, passes, rider eligibility, and bicycle carriage rules, but it does not contain any information regarding Me"
+    }
+  },
+  {
+    "id": "oos-002",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "Which airport lounges are partnered with MetroGrid for pass holder benefits?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.666; The context details MetroGrid's fare structures, pass options, and rider policies, but it does not contain any information about airport lounges, partnerships w"
+    }
+  },
+  {
+    "id": "oos-003",
+    "category": "out_of_scope",
+    "subtype": "out_of_scope_domain",
+    "question": "What is MetroGrid's policy regarding passengers traveling with pets on buses or trains?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.745; The context provides information on fare structures, pass options, and bicycle carriage rules, but it does not contain any details regarding MetroGrid's policy "
+    }
+  },
+  {
+    "id": "oos-004",
+    "category": "out_of_scope",
+    "subtype": "out_of_scope_domain",
+    "question": "How do I report a lost item, such as a wallet or phone, on a MetroGrid vehicle or at a station?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.715; The context only provides information on how to report lost MetroGrid SmartFare Cards and GridPass Tokens, and details about refund policies. It does not contai"
+    }
+  },
+  {
+    "id": "oos-005",
+    "category": "out_of_scope",
+    "subtype": "out_of_scope_domain",
+    "question": "Where can I find real-time updates on MetroGrid train and bus delays or service changes?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.712; The context provides information on fare structures, pass options, and rider policies, but it does not contain any details about where to find real-time updates"
+    }
+  },
+  {
+    "id": "edge-001",
+    "category": "edge",
+    "subtype": "cross_doc",
+    "question": "What is the effective date of the MetroGrid Fare & Pass Guide, and what is the primary purpose of the MetroGrid Customer Service Addendum?",
+    "expected_facts": [
+      "Effective: January 1, 2024",
+      "This addendum clarifies recent updates to our refund and dispute processes."
+    ],
+    "expected_sources": [
+      "fare_and_pass_guide.pdf",
+      "refund_and_dispute_addendum.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "fare_and_pass_guide.pdf#p1#c0",
+      "refund_and_dispute_addendum.md#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states the effective date of the MetroGrid Fare & Pass Guide as January 1, 2024, and clarifies that the MetroGrid Customer Service Addendum's purpose is to update refund and dis"
+    }
+  },
+  {
+    "id": "edge-002",
+    "category": "edge",
+    "subtype": "numeric_unit",
+    "question": "What is the exact peak surcharge amount for travel within Zone 2?",
+    "expected_facts": [
+      "0.75"
+    ],
+    "expected_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "fare_and_pass_guide.pdf#p1#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the Peak Surcharge for Zone 2 is 0.75 USD."
+    }
+  },
+  {
+    "id": "edge-003",
+    "category": "edge",
+    "subtype": "negation",
+    "question": "What is the consequence if a MetroGrid rider does not tap off their SmartFare card?",
+    "expected_facts": [
+      "No tap off = max fare charge."
+    ],
+    "expected_sources": [
+      "station_kiosk_notes.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "station_kiosk_notes.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that if a rider does not tap off their SmartFare card, they will incur a maximum fare charge."
+    }
+  },
+  {
+    "id": "edge-004",
+    "category": "edge",
+    "subtype": "conditional_boundary",
+    "question": "Under what conditions can a lost MetroGrid SmartFare Card be replaced, and what happens if it is unregistered?",
+    "expected_facts": [
+      "If registered, they can get a replacement.",
+      "Unregistered badges are gone for good."
+    ],
+    "expected_sources": [
+      "station_kiosk_notes.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "station_kiosk_notes.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that a lost SmartFare Tap Badge can be replaced if it is registered, requiring ID and registration details, and that unregistered badges are gone for good."
+    }
+  }
+]

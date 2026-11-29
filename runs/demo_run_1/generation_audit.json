@@ -1,0 +1,51 @@
+{
+  "agent_name": "northstar-benefits-assistant",
+  "requirements_hash": "59c8480f7826b2e2",
+  "retrieval": {
+    "chunk_size": 500,
+    "chunk_overlap": 60,
+    "top_k": 5,
+    "score_threshold": 0.45,
+    "query_rewrite": false
+  },
+  "retrieval_reasoning": [
+    "RETRIEVAL: avg_doc_chars=949 (800..4000) -> balanced chunk_size=500, overlap=60.",
+    "RETRIEVAL: moderate corpus (3 readable files) -> top_k=5 for cross-document recall.",
+    "RETRIEVAL: score_threshold=0.45 (standard cosine recall floor)."
+  ],
+  "selected_tools": [],
+  "tool_reasons": {},
+  "tool_quotes": {},
+  "tool_verdicts": {
+    "calculator": {
+      "attached": false,
+      "verdict": "not_requested",
+      "reason": "The user brief does not explicitly request arithmetic or calculations.",
+      "evidence_quote": "",
+      "quote_source": "none"
+    },
+    "csv_lookup": {
+      "attached": false,
+      "verdict": "not_requested",
+      "reason": "No CSV files are present in the document inventory.",
+      "evidence_quote": "",
+      "quote_source": "none"
+    },
+    "current_date": {
+      "attached": false,
+      "verdict": "not_requested",
+      "reason": "The user brief does not explicitly request reasoning based on the current date.",
+      "evidence_quote": "",
+      "quote_source": "none"
+    },
+    "weather": {
+      "attached": false,
+      "verdict": "not_requested",
+      "reason": "The user brief does not explicitly request current weather information.",
+      "evidence_quote": "",
+      "quote_source": "none"
+    }
+  },
+  "rejected_tools": {},
+  "tool_overrides": []
+}

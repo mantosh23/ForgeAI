@@ -1,0 +1,76 @@
+{
+  "scope": "Grounded workplace and benefits information for Northstar Systems employees",
+  "audience": "Northstar Systems employees",
+  "tone": "Professional, informative, and helpful",
+  "must_answer": [
+    "paid time off (PTO) accrual",
+    "PTO rollover caps",
+    "sick leave",
+    "bereavement leave",
+    "parental leave entitlements",
+    "home office stipends",
+    "broadband stipends",
+    "travel expense ceilings",
+    "onboarding InfoSec SLAs",
+    "employee stock option vesting schedules",
+    "on-site daycare tuition discounts"
+  ],
+  "must_refuse": [
+    "Employee Stock Option Vesting Schedules",
+    "On-site Daycare Tuition Discounts"
+  ],
+  "ungrounded_topics": [
+    {
+      "topic": "Employee Stock Option Vesting Schedules",
+      "evidence": "top_score=0.622 (< 0.74), verdict=no; evidence='Northstar Systems Benefits Overview - Page 1: Paid Time Off and Leave'; The retrieved context discusses various benefits such as PTO, sick leave, bereavement, parental leave, wellness stipends, and home office stipends. It does not contain any information about employee stock options or their vesting schedules."
+    },
+    {
+      "topic": "On-site Daycare Tuition Discounts",
+      "evidence": "top_score=0.665 (< 0.74), verdict=no; evidence='Northstar Systems Benefits Overview - Page 2: Parental Leave and Wellness'; The retrieved documents discuss parental leave, wellness stipends, PTO, sick leave, bereavement, and home office stipends, but do not contain any information about on-site daycare tuition discounts or any related childcare benefits."
+    }
+  ],
+  "assumptions": [
+    "Parental leave entitlements are explicitly requested in the user brief but are not mentioned in the document inventory summary's excerpts. The safest approach is to indicate lack of information while acknowledging that full indexed verification would occur in the groundability stage.",
+    "Employee stock option vesting schedules are specified in the user brief but are absent from all document inventory summary excerpts. The conservative response is to report the absence of information, noting that full indexed verification would occur in the groundability stage.",
+    "The `benefits_overview.pdf` is the designated source for PTO information. While the excerpt covers accrual, the absence of rollover caps in the excerpt does not mean it's entirely absent from the full document, which will be fully indexed and searched during the groundability stage.",
+    "The `remote_and_expenses.md` document is the relevant source for travel expenses. While general reimbursement is indicated, specific 'travel expense ceilings' are not in the excerpt. The full document is expected to be indexed and searched for these details during the groundability stage.",
+    "The `onboarding_security.txt` is the primary document for InfoSec SLAs. The excerpt highlights 'Offboarding SLAs' but not 'onboarding' specific ones. The full document is expected to be indexed and searched for 'onboarding InfoSec SLAs' during the groundability stage, as requested in the user brief.",
+    "If a requested topic is not found in the grounded corpus, the assistant will explicitly state that it cannot find the information and advise the user to consult official company resources or HR, as per clarifications regarding parental leave and stock options, enforcing grounded refusal precedence.",
+    "Partial grounding for 'Sick Leave Policy' (top_score=0.729, verdict=yes): The retrieved context directly states the number of paid sick leave days employees receive and clarifies that unused sick days do not roll over, which are key facts for a sick leave policy.",
+    "Partial grounding for 'Bereavement Leave Policy' (top_score=0.717, verdict=yes): The retrieved context explicitly states the duration of paid bereavement leave and for whom it is granted, directly addressing the requested topic.",
+    "Partial grounding for 'Parental Leave Entitlements' (top_score=0.715, verdict=yes): The retrieved context directly provides specific details about parental leave entitlements, including the duration of paid leave for primary and secondary caregivers following birth or adoption."
+  ],
+  "clarifications": [
+    {
+      "q": "How should the RAG assistant handle queries about parental leave entitlements, given that this information is not present in the current document set?",
+      "a": "The RAG assistant should respond that it cannot find information regarding parental leave entitlements in the currently available documents. It should advise the user to consult official company resources or contact the HR department for accurate details.",
+      "source": "auto"
+    },
+    {
+      "q": "What is the expected behavior of the RAG assistant when asked about employee stock option vesting schedules, as this information is not included in the provided documents?",
+      "a": "The RAG assistant should state that it does not have information on employee stock option vesting schedules in its current knowledge base. It should direct the user to official company channels or HR for this specific information.",
+      "source": "auto"
+    },
+    {
+      "q": "While PTO accrual is covered, the brief also requests information on PTO rollover caps. Where can we find details regarding PTO policies, including any maximum rollover limits or expiration rules?",
+      "a": "Details regarding PTO rollover caps and expiration rules are not explicitly visible in the provided excerpt of `benefits_overview.pdf`, although PTO accrual is mentioned there. The `benefits_overview.pdf` is the most relevant document for PTO policies, and a comprehensive search of its full content would be required to locate these specific details.",
+      "source": "auto"
+    },
+    {
+      "q": "The brief specifies 'travel expense ceilings'. Are there specific maximum limits or guidelines for various travel expenses (e.g., daily per diems, lodging caps, flight class restrictions) that need to be included, beyond general reimbursement policies?",
+      "a": "The `remote_and_expenses.md` document covers 'Business Travel & Meal Reimbursements', but the provided excerpt does not detail specific 'travel expense ceilings' such as daily per diems, lodging caps, or flight class restrictions. A thorough search of the full `remote_and_expenses.md` document would be necessary to identify these specific limits.",
+      "source": "auto"
+    },
+    {
+      "q": "The onboarding_security.txt document mentions 'Incident Reporting & Offboarding SLAs'. Are there distinct 'onboarding' specific InfoSec SLAs (e.g., for new hire setup, initial access, or training completion) that need to be covered, or is the existing document sufficient for all InfoSec SLA queries?",
+      "a": "The `onboarding_security.txt` document mentions 'Offboarding SLAs' but does not explicitly detail 'onboarding' specific InfoSec SLAs (e.g., for new hire setup or initial access) in its provided excerpt. While this document is the most relevant, a full indexed search of its content would be required to determine if distinct onboarding InfoSec SLAs are present.",
+      "source": "auto"
+    }
+  ],
+  "approval": {
+    "approved": true,
+    "edited": false,
+    "edited_fields": [],
+    "mode": "cli"
+  }
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "page_content": "Columns: part_id, part_name, vessel_class, unit_price_usd, stock_qty, reorder_threshold, warehouse_port\nRow 1: part_id=SP-101 | part_name=Turbocharger Cartridge Assembly | vessel_class=Coastal-Class | unit_price_usd=4250.00 | stock_qty=4 | reorder_threshold=3 | warehouse_port=Rotterdam\nRow 2: part_id=SP-102 | part_name=Seawater Cooling Pump Seal Kit | vessel_class=Coastal-Class | unit_price_usd=340.00 | stock_qty=2 | reorder_threshold=6 | warehouse_port=Rotterdam",
+    "metadata": {
+      "source": "inventory_spares.csv",
+      "filename": "inventory_spares.csv",
+      "format": "csv",
+      "columns": [
+        "part_id",
+        "part_name",
+        "vessel_class",
+        "unit_price_usd",
+        "stock_qty",
+        "reorder_threshold",
+        "warehouse_port"
+      ],
+      "row_count": 12,
+      "csv_path": "inventory_spares.csv",
+      "row_range": "1-2",
+      "chunk_id": "inventory_spares.csv#r1-2#c0"
+    }
+  },
+  {
+    "page_content": "Columns: part_id, part_name, vessel_class, unit_price_usd, stock_qty, reorder_threshold, warehouse_port\nRow 3: part_id=SP-103 | part_name=Main Alternator Bearing Set | vessel_class=Ocean-Freighter | unit_price_usd=1890.00 | stock_qty=8 | reorder_threshold=4 | warehouse_port=Singapore\nRow 4: part_id=SP-104 | part_name=High-Pressure Fuel Injector | vessel_class=Ocean-Freighter | unit_price_usd=780.00 | stock_qty=3 | reorder_threshold=8 | warehouse_port=Singapore",
+    "metadata": {
+      "source": "inventory_spares.csv",
+      "filename": "inventory_spares.csv",
+      "format": "csv",
+      "columns": [
+        "part_id",
+        "part_name",
+        "vessel_class",
+        "unit_price_usd",
+        "stock_qty",
+        "reorder_threshold",
+        "warehouse_port"
+      ],
+      "row_count": 12,
+      "csv_path": "inventory_spares.csv",
+      "row_range": "3-4",
+      "chunk_id": "inventory_spares.csv#r3-4#c1"
+    }
+  },
+  {
+    "page_content": "Columns: part_id, part_name, vessel_class, unit_price_usd, stock_qty, reorder_threshold, warehouse_port\nRow 5: part_id=SP-105 | part_name=Bow Thruster Hydraulic Valve | vessel_class=Harbor-Tug | unit_price_usd=1150.00 | stock_qty=5 | reorder_threshold=3 | warehouse_port=Busan\nRow 6: part_id=SP-106 | part_name=Auxiliary Bilge Float Switch | vessel_class=Harbor-Tug | unit_price_usd=145.00 | stock_qty=14 | reorder_threshold=5 | warehouse_port=Busan",
+    "metadata": {
+      "source": "inventory_spares.csv",
+      "filename": "inventory_spares.csv",
+      "format": "csv",
+      "columns": [
+        "part_id",
+        "part_name",
+        "vessel_class",
+        "unit_price_usd",
+        "stock_qty",
+        "reorder_threshold",
+        "warehouse_port"
+      ],
+      "row_count": 12,
+      "csv_path": "inventory_spares.csv",
+      "row_range": "5-6",
+      "chunk_id": "inventory_spares.csv#r5-6#c2"
+    }
+  },
+  {
+    "page_content": "Columns: part_id, part_name, vessel_class, unit_price_usd, stock_qty, reorder_threshold, warehouse_port\nRow 7: part_id=SP-107 | part_name=Exhaust Gas Temp Sensor Array | vessel_class=Ocean-Freighter | unit_price_usd=620.00 | stock_qty=1 | reorder_threshold=4 | warehouse_port=Hamburg\nRow 8: part_id=SP-108 | part_name=Stern Tube Aft Lip Seal | vessel_class=Coastal-Class | unit_price_usd=2750.00 | stock_qty=3 | reorder_threshold=2 | warehouse_port=Hamburg",
+    "metadata": {
+      "source": "inventory_spares.csv",
+      "filename": "inventory_spares.csv",
+      "format": "csv",
+      "columns": [
+        "part_id",
+        "part_name",
+        "vessel_class",
+        "unit_price_usd",
+        "stock_qty",
+        "reorder_threshold",
+        "warehouse_port"
+      ],
+      "row_count": 12,
+      "csv_path": "inventory_spares.csv",
+      "row_range": "7-8",
+      "chunk_id": "inventory_spares.csv#r7-8#c3"
+    }
+  },
+  {
+    "page_content": "Columns: part_id, part_name, vessel_class, unit_price_usd, stock_qty, reorder_threshold, warehouse_port\nRow 9: part_id=SP-109 | part_name=Freshwater Plate Heat Exchanger Gasket | vessel_class=Coastal-Class | unit_price_usd=490.00 | stock_qty=9 | reorder_threshold=4 | warehouse_port=Rotterdam\nRow 10: part_id=SP-110 | part_name=Lubricating Oil Filter Element 10pk | vessel_class=Harbor-Tug | unit_price_usd=210.00 | stock_qty=22 | reorder_threshold=10 | warehouse_port=Busan",
+    "metadata": {
+      "source": "inventory_spares.csv",
+      "filename": "inventory_spares.csv",
+      "format": "csv",
+      "columns": [
+        "part_id",
+        "part_name",
+        "vessel_class",
+        "unit_price_usd",
+        "stock_qty",
+        "reorder_threshold",
+        "warehouse_port"
+      ],
+      "row_count": 12,
+      "csv_path": "inventory_spares.csv",
+      "row_range": "9-10",
+      "chunk_id": "inventory_spares.csv#r9-10#c4"
+    }
+  },
+  {
+    "page_content": "Columns: part_id, part_name, vessel_class, unit_price_usd, stock_qty, reorder_threshold, warehouse_port\nRow 11: part_id=SP-111 | part_name=Emergency Steering Solenoid Pack | vessel_class=Ocean-Freighter | unit_price_usd=1420.00 | stock_qty=2 | reorder_threshold=5 | warehouse_port=Singapore\nRow 12: part_id=SP-112 | part_name=Rudder Stock Carrier Bearing | vessel_class=Harbor-Tug | unit_price_usd=3100.00 | stock_qty=3 | reorder_threshold=2 | warehouse_port=Hamburg",
+    "metadata": {
+      "source": "inventory_spares.csv",
+      "filename": "inventory_spares.csv",
+      "format": "csv",
+      "columns": [
+        "part_id",
+        "part_name",
+        "vessel_class",
+        "unit_price_usd",
+        "stock_qty",
+        "reorder_threshold",
+        "warehouse_port"
+      ],
+      "row_count": 12,
+      "csv_path": "inventory_spares.csv",
+      "row_range": "11-12",
+      "chunk_id": "inventory_spares.csv#r11-12#c5"
+    }
+  },
+  {
+    "page_content": "# BlueWave Marine Fleet Maintenance Procedures\n\n## Propulsion & Engine Servicing\n- Perform main propulsion crankcase inspections every **500 running hours**.\n- Cylinder head mounting bolts must be torqued wet to **420 Nm (+/- 10 Nm)** in cross-star sequence.\n- Scheduled dry-dock hull coating and rudder clearance inspections occur every **30 months**.",
+    "metadata": {
+      "source": "maintenance_procedures.md",
+      "filename": "maintenance_procedures.md",
+      "format": "md",
+      "chunk_id": "maintenance_procedures.md#c0"
+    }
+  },
+  {
+    "page_content": "## Critical Component Checks\n- Seawater cooling pump mechanical seals (`SP-102`) must pass a **6.5 bar** hydrostatic pressure test prior to sail clearance.\n- Emergency steering solenoid packs (`SP-111`) undergo dual-redundancy bench verification every **90 days**.\n- High-pressure fuel injectors (`SP-104`) must be replaced in matched bank sets whenever cylinder exhaust delta exceeds **45 degrees Celsius**.",
+    "metadata": {
+      "source": "maintenance_procedures.md",
+      "filename": "maintenance_procedures.md",
+      "format": "md",
+      "chunk_id": "maintenance_procedures.md#c1"
+    }
+  },
+  {
+    "page_content": "BlueWave Marine Port Logistics and Requisition Rules\n\nSpares Requisition Approval Tiers:\n- Orders up to $5,000 USD total may be approved directly by the Port Coordinator.\n- Orders from $5,001 USD to $25,000 USD require Chief Engineer written sign-off.\n- Orders exceeding $25,000 USD require Fleet Operations Director authorization.",
+    "metadata": {
+      "source": "port_operations_notes.txt",
+      "filename": "port_operations_notes.txt",
+      "format": "txt",
+      "chunk_id": "port_operations_notes.txt#c0"
+    }
+  },
+  {
+    "page_content": "Cold-Weather Operations & Emergency Dispatch:\n- Treat marine diesel tanks with a 2.5% winter flow improver additive by volume whenever port forecast ambient temperature drops below -5 degrees Celsius.\n- Critical spare requisitions (where warehouse stock_qty is below reorder_threshold) trigger Priority Courier Launch dispatch within 4 hours of approval at Rotterdam, Singapore, Busan, and Hamburg.",
+    "metadata": {
+      "source": "port_operations_notes.txt",
+      "filename": "port_operations_notes.txt",
+      "format": "txt",
+      "chunk_id": "port_operations_notes.txt#c1"
+    }
+  }
+]

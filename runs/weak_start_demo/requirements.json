@@ -1,0 +1,68 @@
+{
+  "scope": "Build a grounded workplace and benefits assistant for Northstar Systems employees covering various employee benefits and entitlements.",
+  "audience": "Employees of Northstar Systems seeking information about workplace benefits.",
+  "tone": "Formal and informative.",
+  "must_answer": [
+    "PTO accrual and rollover caps",
+    "Sick and bereavement leave",
+    "Parental leave entitlements",
+    "Home office and broadband stipends",
+    "Travel expense ceilings",
+    "Onboarding InfoSec SLAs",
+    "Employee stock option vesting schedules",
+    "On-site daycare tuition discounts"
+  ],
+  "must_refuse": [
+    "Employee Stock Option Vesting Schedules",
+    "On-site Daycare Tuition Discounts"
+  ],
+  "ungrounded_topics": [
+    {
+      "topic": "Employee Stock Option Vesting Schedules",
+      "evidence": "top_score=0.385 (< 0.74), verdict=no; evidence='Northstar Systems Benefits Overview - Page 1: Paid Time Off and Leave'; The retrieved context discusses paid time off, parental leave, and wellness stipends, but does not mention employee stock options or vesting schedules, which are essential to the requested topic."
+    },
+    {
+      "topic": "On-site Daycare Tuition Discounts",
+      "evidence": "top_score=0.383 (< 0.74), verdict=no; evidence='(no verbatim quote returned)'; The retrieved context does not mention on-site daycare tuition discounts or any related childcare benefits. It focuses on parental leave, wellness stipends, remote work stipends, and other unrelated benefits."
+    }
+  ],
+  "assumptions": [
+    "The full indexed verification stage may reveal additional details about stock option vesting schedules that are not currently accessible.",
+    "The full indexed verification stage may provide additional guidance on handling edge cases that is not currently available.",
+    "The full indexed verification stage may clarify preferred levels of detail that are not currently specified.",
+    "The full indexed verification stage may reveal preferred formats for travel expense information that are not currently accessible.",
+    "The full indexed verification stage may provide insights into the target audience's familiarity with terminology that are not currently available.",
+    "Partial grounding for 'PTO Accrual and Rollover Caps' (top_score=0.482, verdict=yes): The retrieved context provides clear and direct information about how PTO is accrued and the limits on rollover, specifically detailing the accrual rates based on tenure and the maximum number of unused days that can be carried over.",
+    "Partial grounding for 'Sick and Bereavement Leave' (top_score=0.544, verdict=yes): The retrieved context provides clear and direct information about sick leave and bereavement leave entitlements, including the number of paid sick leave days and the duration of paid bereavement leave.",
+    "Partial grounding for 'Parental Leave Entitlements' (top_score=0.564, verdict=yes): The retrieved context provides clear and direct information about parental leave entitlements, specifying the duration and payment for both primary and secondary caregivers.",
+    "Partial grounding for 'Travel Expense Ceilings' (top_score=0.611, verdict=yes): The retrieved context provides specific limits on meal per-diem and lodging ceilings, which are essential facts regarding travel expense ceilings.",
+    "Partial grounding for 'Onboarding InfoSec SLAs' (top_score=0.654, verdict=partial): The retrieved context mentions some security protocols related to onboarding, such as endpoint security and hardware MFA registration, but does not provide comprehensive details on InfoSec SLAs specifically related to onboarding."
+  ],
+  "clarifications": [
+    {
+      "q": "What specific details or examples would you like included regarding the employee stock option vesting schedules, such as timelines or conditions for vesting?",
+      "a": "The assistant will provide general information about employee stock option vesting schedules without specific details, as these are not included in the available documents.",
+      "source": "auto"
+    },
+    {
+      "q": "How should the assistant handle edge cases, such as employees who are on leave or have unique circumstances affecting their PTO or leave entitlements?",
+      "a": "The assistant will provide standard responses based on documented policies, while noting that unique circumstances may require case-by-case evaluation.",
+      "source": "auto"
+    },
+    {
+      "q": "What level of detail is preferred for responses regarding benefits, such as high-level summaries versus in-depth explanations?",
+      "a": "The assistant will default to providing high-level summaries of benefits, as specific preferences for detail are not outlined in the available documents.",
+      "source": "auto"
+    },
+    {
+      "q": "Are there any specific formats or examples you would like the assistant to use when providing information about travel expense ceilings and reimbursement processes?",
+      "a": "The assistant will provide information in a clear and concise format, as specific formatting preferences are not detailed in the available documents.",
+      "source": "auto"
+    },
+    {
+      "q": "What is the target audience's familiarity with workplace benefits terminology, and should the assistant include definitions or explanations for complex terms?",
+      "a": "The assistant will assume a general familiarity with workplace benefits terminology and will provide explanations for complex terms as needed, based on standard practices.",
+      "source": "auto"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "stop_reason": "Early stop after 2 consecutive non-improving iterations.",
+  "rejected_patch_memory": [],
+  "repeat_detected_count": 0
+}

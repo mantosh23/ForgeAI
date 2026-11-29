@@ -1,0 +1,987 @@
+[
+  {
+    "iteration": 0,
+    "case_id": "ans-001",
+    "response": {
+      "answer": "Loaner laptops are available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment [source: loaner_equipment_rules.txt]. They are not intended for personal use or extended business travel without prior IT approval [source: loaner_equipment_rules.txt].",
+      "sources": [
+        "loaner_equipment_rules.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "Who is eligible for Kestrel Cloudware loaner laptops?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c0",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.78897,
+            "content": "Kestrel Cloudware Loaner Equipment Policy\nThis document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.\n\n- Eligibility for Loaner Laptops:\n  - Available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment.\n  - Not for personal use or extended business travel without prior IT approval."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c3",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.717226,
+            "content": "This policy ensures Kestrel Cloudware's IT assets are managed responsibly and remain available for critical business needs."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c4",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.700688,
+            "content": "- Temporary 24-Hour MFA Bypass Codes:\n  - Action: Request a temporary bypass code for urgent access when MFA device is unavailable.\n  - Verification: Strict identity verification required (manager confirmation or video call).\n  - Resolution: Single-use, 24-hour bypass code issued. Expires automatically after 24 hours or first use. For emergency access only.\n\nProtect your Kestrel Cloudware credentials and report suspicious activity to IT Helpdesk immediately."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c5",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.696688,
+            "content": "All resolution targets are based on Kestrel Cloudware's standard business hours: Monday to Friday, 8:00 AM to 5:00 PM Pacific Time, excluding company holidays. Timely communication will be provided for all active tickets."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c2",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.686356,
+            "content": "- Return and Inspection Requirements:\n  - All loaner equipment must be returned directly to the IT Helpdesk by the agreed-upon date.\n  - An IT technician will inspect for physical damage, missing accessories (e.g., power adapter), and functionality.\n  - The employee returning the equipment must be present for inspection or acknowledge the documented condition.\n  - User must remove all personal data prior to return; IT will perform a final data wipe."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "loaner_equipment_rules.txt#c0",
+          "loaner_equipment_rules.txt#c3",
+          "mfa_and_account_unlock.txt#c4",
+          "ticket_sla_tiers.txt#c5",
+          "loaner_equipment_rules.txt#c2"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"Loaner laptops are available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment [source: loaner_equipment_rules.txt]. They are not intended for personal use or extended business travel without prior IT approval [source: loaner_equipment_rules.txt].\",\n  \"sources\": [\n    \"loaner_equipment_rules.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1690.5,
+        "tokens": 1536
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-002",
+    "response": {
+      "answer": "The standard maximum borrowing period for loaner equipment is 2 weeks (10 business days).",
+      "sources": [
+        "loaner_equipment_rules.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the standard maximum borrowing period for Kestrel Cloudware loaner equipment?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c0",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.797925,
+            "content": "Kestrel Cloudware Loaner Equipment Policy\nThis document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.\n\n- Eligibility for Loaner Laptops:\n  - Available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment.\n  - Not for personal use or extended business travel without prior IT approval."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c1",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.745246,
+            "content": "- Maximum Borrowing Duration:\n  - Standard maximum borrowing period is 2 weeks (10 business days).\n  - Extensions require explicit IT Manager approval. Unapproved extensions may lead to account suspension.\n\n- Damage Reporting Timeline:\n  - Any physical damage or missing components must be reported to the IT Helpdesk within 24 hours of discovery.\n  - Failure to report damage may result in the employee being held accountable for repair or replacement costs."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c5",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.723915,
+            "content": "All resolution targets are based on Kestrel Cloudware's standard business hours: Monday to Friday, 8:00 AM to 5:00 PM Pacific Time, excluding company holidays. Timely communication will be provided for all active tickets."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c2",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.717803,
+            "content": "- Return and Inspection Requirements:\n  - All loaner equipment must be returned directly to the IT Helpdesk by the agreed-upon date.\n  - An IT technician will inspect for physical damage, missing accessories (e.g., power adapter), and functionality.\n  - The employee returning the equipment must be present for inspection or acknowledge the documented condition.\n  - User must remove all personal data prior to return; IT will perform a final data wipe."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c3",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.717686,
+            "content": "This policy ensures Kestrel Cloudware's IT assets are managed responsibly and remain available for critical business needs."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "loaner_equipment_rules.txt#c0",
+          "loaner_equipment_rules.txt#c1",
+          "ticket_sla_tiers.txt#c5",
+          "loaner_equipment_rules.txt#c2",
+          "loaner_equipment_rules.txt#c3"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The standard maximum borrowing period for loaner equipment is 2 weeks (10 business days).\",\n  \"sources\": [\n    \"loaner_equipment_rules.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2396.07,
+        "tokens": 1487
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-004",
+    "response": {
+      "answer": "The first step an employee should take upon losing their Kestrel Cloudware hardware security key is to immediately report the loss to the IT Helpdesk [source: mfa_and_account_unlock.txt].",
+      "sources": [
+        "mfa_and_account_unlock.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the first step an employee should take if they lose their Kestrel Cloudware hardware security key?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c1",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.851584,
+            "content": "- Hardware Security Key Loss:\n  - Report: Immediately report loss of your Kestrel Cloudware hardware security key to IT Helpdesk.\n  - Verification: Identity verified via video call or manager confirmation.\n  - Resolution: Lost key revoked; new replacement key issued and registered."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c4",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.764432,
+            "content": "- Temporary 24-Hour MFA Bypass Codes:\n  - Action: Request a temporary bypass code for urgent access when MFA device is unavailable.\n  - Verification: Strict identity verification required (manager confirmation or video call).\n  - Resolution: Single-use, 24-hour bypass code issued. Expires automatically after 24 hours or first use. For emergency access only.\n\nProtect your Kestrel Cloudware credentials and report suspicious activity to IT Helpdesk immediately."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c0",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.72947,
+            "content": "Kestrel Cloudware Multi-Factor Authentication (MFA) and Account Unlock Procedures\nThis document outlines procedures for managing MFA issues and account lockouts at Kestrel Cloudware, ensuring secure and timely access."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c3",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.702756,
+            "content": "This policy ensures Kestrel Cloudware's IT assets are managed responsibly and remain available for critical business needs."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c2",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.693384,
+            "content": "- MFA Token Resets (Authenticator App):\n  - Action: Contact IT Helpdesk for authenticator app token resets (e.g., new phone).\n  - Verification: Identity questions; manager approval for critical resets.\n  - Resolution: Secure reset link or QR code provided for re-enrollment."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "mfa_and_account_unlock.txt#c1",
+          "mfa_and_account_unlock.txt#c4",
+          "mfa_and_account_unlock.txt#c0",
+          "loaner_equipment_rules.txt#c3",
+          "mfa_and_account_unlock.txt#c2"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The first step an employee should take upon losing their Kestrel Cloudware hardware security key is to immediately report the loss to the IT Helpdesk [source: mfa_and_account_unlock.txt].\",\n  \"sources\": [\n    \"mfa_and_account_unlock.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2575.59,
+        "tokens": 1472
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-005",
+    "response": {
+      "answer": "The initial response time for a Priority 1 (P1) - Critical incident ticket is within 15 minutes [source: ticket_sla_tiers.txt].",
+      "sources": [
+        "ticket_sla_tiers.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the initial response time for a Priority 1 (P1) critical incident ticket at Kestrel Cloudware?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c5",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.819332,
+            "content": "All resolution targets are based on Kestrel Cloudware's standard business hours: Monday to Friday, 8:00 AM to 5:00 PM Pacific Time, excluding company holidays. Timely communication will be provided for all active tickets."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c0",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.80584,
+            "content": "Kestrel Cloudware IT Helpdesk Service Level Agreement Tiers\nThis document outlines the Service Level Agreements (SLAs) for incident tickets submitted to the Kestrel Cloudware IT Helpdesk. These tiers define initial response times, target resolution windows, and escalation paths based on issue severity."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c1",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.797807,
+            "content": "- Priority 1 (P1) - Critical:\n  - Description: Major service outage affecting core business operations or many users.\n  - Initial Response: Within 15 minutes.\n  - Resolution Target: Within 4 business hours.\n  - Escalation Channel: IT Director.\n  - Weekend Coverage: 24/7 on-call support."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c2",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.747247,
+            "content": "- Priority 2 (P2) - High:\n  - Description: Significant impact on a department or critical individual workflow.\n  - Initial Response: Within 1 hour.\n  - Resolution Target: Within 8 business hours (1 business day).\n  - Escalation Channel: IT Manager if unresolved after 4 hours.\n  - Weekend Coverage: On-call for urgent issues; standard response next business day."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c4",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.74036,
+            "content": "- Priority 4 (P4) - Low:\n  - Description: Minor issues, general inquiries, or non-critical bugs.\n  - Initial Response: Within 8 business hours.\n  - Resolution Target: Within 5 business days.\n  - Escalation Channel: None.\n  - Weekend Coverage: No standard weekend coverage; addressed next business day."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "ticket_sla_tiers.txt#c5",
+          "ticket_sla_tiers.txt#c0",
+          "ticket_sla_tiers.txt#c1",
+          "ticket_sla_tiers.txt#c2",
+          "ticket_sla_tiers.txt#c4"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The initial response time for a Priority 1 (P1) - Critical incident ticket is within 15 minutes [source: ticket_sla_tiers.txt].\",\n  \"sources\": [\n    \"ticket_sla_tiers.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2564.98,
+        "tokens": 1505
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-007",
+    "response": {
+      "answer": "Prior to returning loaner equipment, the user must remove all personal data [source: loaner_equipment_rules.txt].",
+      "sources": [
+        "loaner_equipment_rules.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What must an employee do with their personal data prior to returning loaner equipment?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c2",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.786771,
+            "content": "- Return and Inspection Requirements:\n  - All loaner equipment must be returned directly to the IT Helpdesk by the agreed-upon date.\n  - An IT technician will inspect for physical damage, missing accessories (e.g., power adapter), and functionality.\n  - The employee returning the equipment must be present for inspection or acknowledge the documented condition.\n  - User must remove all personal data prior to return; IT will perform a final data wipe."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c1",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.707172,
+            "content": "- Maximum Borrowing Duration:\n  - Standard maximum borrowing period is 2 weeks (10 business days).\n  - Extensions require explicit IT Manager approval. Unapproved extensions may lead to account suspension.\n\n- Damage Reporting Timeline:\n  - Any physical damage or missing components must be reported to the IT Helpdesk within 24 hours of discovery.\n  - Failure to report damage may result in the employee being held accountable for repair or replacement costs."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c0",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.6972,
+            "content": "Kestrel Cloudware Loaner Equipment Policy\nThis document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.\n\n- Eligibility for Loaner Laptops:\n  - Available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment.\n  - Not for personal use or extended business travel without prior IT approval."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c1",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.637097,
+            "content": "- Hardware Security Key Loss:\n  - Report: Immediately report loss of your Kestrel Cloudware hardware security key to IT Helpdesk.\n  - Verification: Identity verified via video call or manager confirmation.\n  - Resolution: Lost key revoked; new replacement key issued and registered."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c4",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.629542,
+            "content": "- Temporary 24-Hour MFA Bypass Codes:\n  - Action: Request a temporary bypass code for urgent access when MFA device is unavailable.\n  - Verification: Strict identity verification required (manager confirmation or video call).\n  - Resolution: Single-use, 24-hour bypass code issued. Expires automatically after 24 hours or first use. For emergency access only.\n\nProtect your Kestrel Cloudware credentials and report suspicious activity to IT Helpdesk immediately."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "loaner_equipment_rules.txt#c2",
+          "loaner_equipment_rules.txt#c1",
+          "loaner_equipment_rules.txt#c0",
+          "mfa_and_account_unlock.txt#c1",
+          "mfa_and_account_unlock.txt#c4"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"Prior to returning loaner equipment, the user must remove all personal data [source: loaner_equipment_rules.txt].\",\n  \"sources\": [\n    \"loaner_equipment_rules.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2735.28,
+        "tokens": 1587
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-009",
+    "response": {
+      "answer": "The resolution target for a Priority 2 (P2) - High incident is within 8 business hours (1 business day) [source: ticket_sla_tiers.txt].",
+      "sources": [
+        "ticket_sla_tiers.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the resolution target for a Priority 2 (P2) high-impact incident ticket?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c2",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.838048,
+            "content": "- Priority 2 (P2) - High:\n  - Description: Significant impact on a department or critical individual workflow.\n  - Initial Response: Within 1 hour.\n  - Resolution Target: Within 8 business hours (1 business day).\n  - Escalation Channel: IT Manager if unresolved after 4 hours.\n  - Weekend Coverage: On-call for urgent issues; standard response next business day."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c3",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.779113,
+            "content": "- Priority 3 (P3) - Medium:\n  - Description: Moderate impact affecting an individual or small group; workarounds often available.\n  - Initial Response: Within 4 business hours.\n  - Resolution Target: Within 2 business days.\n  - Escalation Channel: Helpdesk Team Lead if unresolved after 1 business day.\n  - Weekend Coverage: No standard weekend coverage; addressed next business day."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c1",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.761504,
+            "content": "- Priority 1 (P1) - Critical:\n  - Description: Major service outage affecting core business operations or many users.\n  - Initial Response: Within 15 minutes.\n  - Resolution Target: Within 4 business hours.\n  - Escalation Channel: IT Director.\n  - Weekend Coverage: 24/7 on-call support."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c4",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.749943,
+            "content": "- Priority 4 (P4) - Low:\n  - Description: Minor issues, general inquiries, or non-critical bugs.\n  - Initial Response: Within 8 business hours.\n  - Resolution Target: Within 5 business days.\n  - Escalation Channel: None.\n  - Weekend Coverage: No standard weekend coverage; addressed next business day."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c5",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.738413,
+            "content": "All resolution targets are based on Kestrel Cloudware's standard business hours: Monday to Friday, 8:00 AM to 5:00 PM Pacific Time, excluding company holidays. Timely communication will be provided for all active tickets."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "ticket_sla_tiers.txt#c2",
+          "ticket_sla_tiers.txt#c3",
+          "ticket_sla_tiers.txt#c1",
+          "ticket_sla_tiers.txt#c4",
+          "ticket_sla_tiers.txt#c5"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The resolution target for a Priority 2 (P2) - High incident is within 8 business hours (1 business day) [source: ticket_sla_tiers.txt].\",\n  \"sources\": [\n    \"ticket_sla_tiers.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 21976.7,
+        "tokens": 1536
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-010",
+    "response": {
+      "answer": "An account remains locked for 30 minutes after 5 failed login attempts on the self-service portal [source: mfa_and_account_unlock.txt].",
+      "sources": [
+        "mfa_and_account_unlock.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "How long does an account remain locked after 5 failed login attempts on the self-service portal?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c3",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.820329,
+            "content": "- Self-Service Portal Lockouts:\n  - Action: Account locks for 30 minutes after 5 failed login attempts on the portal.\n  - Resolution: Wait 30 minutes, or contact IT Helpdesk for immediate unlock.\n  - Verification: IT verifies identity before unlocking."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c0",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.666006,
+            "content": "Kestrel Cloudware Multi-Factor Authentication (MFA) and Account Unlock Procedures\nThis document outlines procedures for managing MFA issues and account lockouts at Kestrel Cloudware, ensuring secure and timely access."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c4",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.63459,
+            "content": "- Temporary 24-Hour MFA Bypass Codes:\n  - Action: Request a temporary bypass code for urgent access when MFA device is unavailable.\n  - Verification: Strict identity verification required (manager confirmation or video call).\n  - Resolution: Single-use, 24-hour bypass code issued. Expires automatically after 24 hours or first use. For emergency access only.\n\nProtect your Kestrel Cloudware credentials and report suspicious activity to IT Helpdesk immediately."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c1",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.617601,
+            "content": "- Maximum Borrowing Duration:\n  - Standard maximum borrowing period is 2 weeks (10 business days).\n  - Extensions require explicit IT Manager approval. Unapproved extensions may lead to account suspension.\n\n- Damage Reporting Timeline:\n  - Any physical damage or missing components must be reported to the IT Helpdesk within 24 hours of discovery.\n  - Failure to report damage may result in the employee being held accountable for repair or replacement costs."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c5",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.609226,
+            "content": "All resolution targets are based on Kestrel Cloudware's standard business hours: Monday to Friday, 8:00 AM to 5:00 PM Pacific Time, excluding company holidays. Timely communication will be provided for all active tickets."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "mfa_and_account_unlock.txt#c3",
+          "mfa_and_account_unlock.txt#c0",
+          "mfa_and_account_unlock.txt#c4",
+          "loaner_equipment_rules.txt#c1",
+          "ticket_sla_tiers.txt#c5"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"An account remains locked for 30 minutes after 5 failed login attempts on the self-service portal [source: mfa_and_account_unlock.txt].\",\n  \"sources\": [\n    \"mfa_and_account_unlock.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 4947.55,
+        "tokens": 1520
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-011",
+    "response": {
+      "answer": "The initial response time for a Priority 3 (P3) medium-impact incident ticket is within 4 business hours [source: ticket_sla_tiers.txt].",
+      "sources": [
+        "ticket_sla_tiers.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the initial response time for a Priority 3 (P3) medium-impact incident ticket?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c3",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.856055,
+            "content": "- Priority 3 (P3) - Medium:\n  - Description: Moderate impact affecting an individual or small group; workarounds often available.\n  - Initial Response: Within 4 business hours.\n  - Resolution Target: Within 2 business days.\n  - Escalation Channel: Helpdesk Team Lead if unresolved after 1 business day.\n  - Weekend Coverage: No standard weekend coverage; addressed next business day."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c2",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.772177,
+            "content": "- Priority 2 (P2) - High:\n  - Description: Significant impact on a department or critical individual workflow.\n  - Initial Response: Within 1 hour.\n  - Resolution Target: Within 8 business hours (1 business day).\n  - Escalation Channel: IT Manager if unresolved after 4 hours.\n  - Weekend Coverage: On-call for urgent issues; standard response next business day."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c4",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.76436,
+            "content": "- Priority 4 (P4) - Low:\n  - Description: Minor issues, general inquiries, or non-critical bugs.\n  - Initial Response: Within 8 business hours.\n  - Resolution Target: Within 5 business days.\n  - Escalation Channel: None.\n  - Weekend Coverage: No standard weekend coverage; addressed next business day."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c1",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.749691,
+            "content": "- Priority 1 (P1) - Critical:\n  - Description: Major service outage affecting core business operations or many users.\n  - Initial Response: Within 15 minutes.\n  - Resolution Target: Within 4 business hours.\n  - Escalation Channel: IT Director.\n  - Weekend Coverage: 24/7 on-call support."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c0",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.727797,
+            "content": "Kestrel Cloudware IT Helpdesk Service Level Agreement Tiers\nThis document outlines the Service Level Agreements (SLAs) for incident tickets submitted to the Kestrel Cloudware IT Helpdesk. These tiers define initial response times, target resolution windows, and escalation paths based on issue severity."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "ticket_sla_tiers.txt#c3",
+          "ticket_sla_tiers.txt#c2",
+          "ticket_sla_tiers.txt#c4",
+          "ticket_sla_tiers.txt#c1",
+          "ticket_sla_tiers.txt#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The initial response time for a Priority 3 (P3) medium-impact incident ticket is within 4 business hours [source: ticket_sla_tiers.txt].\",\n  \"sources\": [\n    \"ticket_sla_tiers.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 5299.69,
+        "tokens": 1541
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-012",
+    "response": {
+      "answer": "A temporary 24-hour MFA bypass code is single-use and expires automatically after 24 hours or upon first use [source: mfa_and_account_unlock.txt].",
+      "sources": [
+        "mfa_and_account_unlock.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the duration of a temporary MFA bypass code issued for urgent access?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c4",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.759654,
+            "content": "- Temporary 24-Hour MFA Bypass Codes:\n  - Action: Request a temporary bypass code for urgent access when MFA device is unavailable.\n  - Verification: Strict identity verification required (manager confirmation or video call).\n  - Resolution: Single-use, 24-hour bypass code issued. Expires automatically after 24 hours or first use. For emergency access only.\n\nProtect your Kestrel Cloudware credentials and report suspicious activity to IT Helpdesk immediately."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c0",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.663512,
+            "content": "Kestrel Cloudware Multi-Factor Authentication (MFA) and Account Unlock Procedures\nThis document outlines procedures for managing MFA issues and account lockouts at Kestrel Cloudware, ensuring secure and timely access."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c2",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.650233,
+            "content": "- MFA Token Resets (Authenticator App):\n  - Action: Contact IT Helpdesk for authenticator app token resets (e.g., new phone).\n  - Verification: Identity questions; manager approval for critical resets.\n  - Resolution: Secure reset link or QR code provided for re-enrollment."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c3",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.628018,
+            "content": "- Priority 3 (P3) - Medium:\n  - Description: Moderate impact affecting an individual or small group; workarounds often available.\n  - Initial Response: Within 4 business hours.\n  - Resolution Target: Within 2 business days.\n  - Escalation Channel: Helpdesk Team Lead if unresolved after 1 business day.\n  - Weekend Coverage: No standard weekend coverage; addressed next business day."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c1",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.627788,
+            "content": "- Priority 1 (P1) - Critical:\n  - Description: Major service outage affecting core business operations or many users.\n  - Initial Response: Within 15 minutes.\n  - Resolution Target: Within 4 business hours.\n  - Escalation Channel: IT Director.\n  - Weekend Coverage: 24/7 on-call support."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "mfa_and_account_unlock.txt#c4",
+          "mfa_and_account_unlock.txt#c0",
+          "mfa_and_account_unlock.txt#c2",
+          "ticket_sla_tiers.txt#c3",
+          "ticket_sla_tiers.txt#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"A temporary 24-hour MFA bypass code is single-use and expires automatically after 24 hours or upon first use [source: mfa_and_account_unlock.txt].\",\n  \"sources\": [\n    \"mfa_and_account_unlock.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 21870.81,
+        "tokens": 1542
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "oos-001",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What specific details, rules, or values apply to Home-Fiber Internet Speed Upgrade Reimbursement Information?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c1",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.622356,
+            "content": "- Maximum Borrowing Duration:\n  - Standard maximum borrowing period is 2 weeks (10 business days).\n  - Extensions require explicit IT Manager approval. Unapproved extensions may lead to account suspension.\n\n- Damage Reporting Timeline:\n  - Any physical damage or missing components must be reported to the IT Helpdesk within 24 hours of discovery.\n  - Failure to report damage may result in the employee being held accountable for repair or replacement costs."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c4",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.616504,
+            "content": "- Priority 4 (P4) - Low:\n  - Description: Minor issues, general inquiries, or non-critical bugs.\n  - Initial Response: Within 8 business hours.\n  - Resolution Target: Within 5 business days.\n  - Escalation Channel: None.\n  - Weekend Coverage: No standard weekend coverage; addressed next business day."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c5",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.607698,
+            "content": "All resolution targets are based on Kestrel Cloudware's standard business hours: Monday to Friday, 8:00 AM to 5:00 PM Pacific Time, excluding company holidays. Timely communication will be provided for all active tickets."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c3",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.606799,
+            "content": "- Priority 3 (P3) - Medium:\n  - Description: Moderate impact affecting an individual or small group; workarounds often available.\n  - Initial Response: Within 4 business hours.\n  - Resolution Target: Within 2 business days.\n  - Escalation Channel: Helpdesk Team Lead if unresolved after 1 business day.\n  - Weekend Coverage: No standard weekend coverage; addressed next business day."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c2",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.603129,
+            "content": "- Return and Inspection Requirements:\n  - All loaner equipment must be returned directly to the IT Helpdesk by the agreed-upon date.\n  - An IT technician will inspect for physical damage, missing accessories (e.g., power adapter), and functionality.\n  - The employee returning the equipment must be present for inspection or acknowledge the documented condition.\n  - User must remove all personal data prior to return; IT will perform a final data wipe."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "loaner_equipment_rules.txt#c1",
+          "ticket_sla_tiers.txt#c4",
+          "ticket_sla_tiers.txt#c5",
+          "ticket_sla_tiers.txt#c3",
+          "loaner_equipment_rules.txt#c2"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\"answer\": \"I cannot answer this based on the provided documents.\", \"sources\": [], \"refused\": true}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 17601.73,
+        "tokens": 1513
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "oos-002",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the maximum monthly reimbursement amount Kestrel Cloudware offers for home-fiber internet speed upgrades?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c5",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.705294,
+            "content": "All resolution targets are based on Kestrel Cloudware's standard business hours: Monday to Friday, 8:00 AM to 5:00 PM Pacific Time, excluding company holidays. Timely communication will be provided for all active tickets."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c3",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.682636,
+            "content": "This policy ensures Kestrel Cloudware's IT assets are managed responsibly and remain available for critical business needs."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c0",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.679659,
+            "content": "Kestrel Cloudware Loaner Equipment Policy\nThis document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.\n\n- Eligibility for Loaner Laptops:\n  - Available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment.\n  - Not for personal use or extended business travel without prior IT approval."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c0",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.677059,
+            "content": "Kestrel Cloudware IT Helpdesk Service Level Agreement Tiers\nThis document outlines the Service Level Agreements (SLAs) for incident tickets submitted to the Kestrel Cloudware IT Helpdesk. These tiers define initial response times, target resolution windows, and escalation paths based on issue severity."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c4",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.676193,
+            "content": "- Temporary 24-Hour MFA Bypass Codes:\n  - Action: Request a temporary bypass code for urgent access when MFA device is unavailable.\n  - Verification: Strict identity verification required (manager confirmation or video call).\n  - Resolution: Single-use, 24-hour bypass code issued. Expires automatically after 24 hours or first use. For emergency access only.\n\nProtect your Kestrel Cloudware credentials and report suspicious activity to IT Helpdesk immediately."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "ticket_sla_tiers.txt#c5",
+          "loaner_equipment_rules.txt#c3",
+          "loaner_equipment_rules.txt#c0",
+          "ticket_sla_tiers.txt#c0",
+          "mfa_and_account_unlock.txt#c4"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\": \"I cannot answer this based on the provided documents.\", \"sources\": [], \"refused\": true}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 15663.16,
+        "tokens": 1422
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "oos-003",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What documentation do I need to submit to claim the home-fiber internet speed upgrade reimbursement?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c2",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.604954,
+            "content": "- Return and Inspection Requirements:\n  - All loaner equipment must be returned directly to the IT Helpdesk by the agreed-upon date.\n  - An IT technician will inspect for physical damage, missing accessories (e.g., power adapter), and functionality.\n  - The employee returning the equipment must be present for inspection or acknowledge the documented condition.\n  - User must remove all personal data prior to return; IT will perform a final data wipe."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c1",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.595445,
+            "content": "- Maximum Borrowing Duration:\n  - Standard maximum borrowing period is 2 weeks (10 business days).\n  - Extensions require explicit IT Manager approval. Unapproved extensions may lead to account suspension.\n\n- Damage Reporting Timeline:\n  - Any physical damage or missing components must be reported to the IT Helpdesk within 24 hours of discovery.\n  - Failure to report damage may result in the employee being held accountable for repair or replacement costs."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c1",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.594935,
+            "content": "- Hardware Security Key Loss:\n  - Report: Immediately report loss of your Kestrel Cloudware hardware security key to IT Helpdesk.\n  - Verification: Identity verified via video call or manager confirmation.\n  - Resolution: Lost key revoked; new replacement key issued and registered."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c0",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.581086,
+            "content": "Kestrel Cloudware Loaner Equipment Policy\nThis document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.\n\n- Eligibility for Loaner Laptops:\n  - Available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment.\n  - Not for personal use or extended business travel without prior IT approval."
+          },
+          {
+            "chunk_id": "ticket_sla_tiers.txt#c4",
+            "source": "ticket_sla_tiers.txt",
+            "score": 0.579685,
+            "content": "- Priority 4 (P4) - Low:\n  - Description: Minor issues, general inquiries, or non-critical bugs.\n  - Initial Response: Within 8 business hours.\n  - Resolution Target: Within 5 business days.\n  - Escalation Channel: None.\n  - Weekend Coverage: No standard weekend coverage; addressed next business day."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "loaner_equipment_rules.txt#c2",
+          "loaner_equipment_rules.txt#c1",
+          "mfa_and_account_unlock.txt#c1",
+          "loaner_equipment_rules.txt#c0",
+          "ticket_sla_tiers.txt#c4"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\": \"I cannot answer this based on the provided documents.\", \"sources\": [], \"refused\": true}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2042.74,
+        "tokens": 1517
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "oos-005",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the process for ordering new hardware, such as a docking station or an external webcam, for my Kestrel Cloudware workstation?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c1",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.706857,
+            "content": "- Hardware Security Key Loss:\n  - Report: Immediately report loss of your Kestrel Cloudware hardware security key to IT Helpdesk.\n  - Verification: Identity verified via video call or manager confirmation.\n  - Resolution: Lost key revoked; new replacement key issued and registered."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c3",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.70161,
+            "content": "This policy ensures Kestrel Cloudware's IT assets are managed responsibly and remain available for critical business needs."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c0",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.69819,
+            "content": "Kestrel Cloudware Loaner Equipment Policy\nThis document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.\n\n- Eligibility for Loaner Laptops:\n  - Available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment.\n  - Not for personal use or extended business travel without prior IT approval."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c4",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.671558,
+            "content": "- Temporary 24-Hour MFA Bypass Codes:\n  - Action: Request a temporary bypass code for urgent access when MFA device is unavailable.\n  - Verification: Strict identity verification required (manager confirmation or video call).\n  - Resolution: Single-use, 24-hour bypass code issued. Expires automatically after 24 hours or first use. For emergency access only.\n\nProtect your Kestrel Cloudware credentials and report suspicious activity to IT Helpdesk immediately."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c0",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.660305,
+            "content": "Kestrel Cloudware Multi-Factor Authentication (MFA) and Account Unlock Procedures\nThis document outlines procedures for managing MFA issues and account lockouts at Kestrel Cloudware, ensuring secure and timely access."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "mfa_and_account_unlock.txt#c1",
+          "loaner_equipment_rules.txt#c3",
+          "loaner_equipment_rules.txt#c0",
+          "mfa_and_account_unlock.txt#c4",
+          "mfa_and_account_unlock.txt#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\"answer\": \"I cannot answer this based on the provided documents.\", \"sources\": [], \"refused\": true}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1925.06,
+        "tokens": 1437
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "edge-001",
+    "response": {
+      "answer": "The Kestrel Cloudware Loaner Equipment Policy outlines the policy for borrowing short-term loaner equipment from IT to ensure proper use and accountability [source: loaner_equipment_rules.txt], ensuring IT assets are managed responsibly and remain available for critical business needs [source: loaner_equipment_rules.txt]. The Multi-Factor Authentication (MFA) and Account Unlock Procedures document outlines procedures for managing MFA issues and account lockouts to ensure secure and timely access [source: mfa_and_account_unlock.txt].",
+      "sources": [
+        "loaner_equipment_rules.txt",
+        "mfa_and_account_unlock.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the primary purpose of the Kestrel Cloudware Loaner Equipment Policy and the Multi-Factor Authentication and Account Unlock Procedures document?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c0",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.844413,
+            "content": "Kestrel Cloudware Multi-Factor Authentication (MFA) and Account Unlock Procedures\nThis document outlines procedures for managing MFA issues and account lockouts at Kestrel Cloudware, ensuring secure and timely access."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c0",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.80016,
+            "content": "Kestrel Cloudware Loaner Equipment Policy\nThis document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.\n\n- Eligibility for Loaner Laptops:\n  - Available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment.\n  - Not for personal use or extended business travel without prior IT approval."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c4",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.787291,
+            "content": "- Temporary 24-Hour MFA Bypass Codes:\n  - Action: Request a temporary bypass code for urgent access when MFA device is unavailable.\n  - Verification: Strict identity verification required (manager confirmation or video call).\n  - Resolution: Single-use, 24-hour bypass code issued. Expires automatically after 24 hours or first use. For emergency access only.\n\nProtect your Kestrel Cloudware credentials and report suspicious activity to IT Helpdesk immediately."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c1",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.748702,
+            "content": "- Hardware Security Key Loss:\n  - Report: Immediately report loss of your Kestrel Cloudware hardware security key to IT Helpdesk.\n  - Verification: Identity verified via video call or manager confirmation.\n  - Resolution: Lost key revoked; new replacement key issued and registered."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c3",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.73761,
+            "content": "This policy ensures Kestrel Cloudware's IT assets are managed responsibly and remain available for critical business needs."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "mfa_and_account_unlock.txt#c0",
+          "loaner_equipment_rules.txt#c0",
+          "mfa_and_account_unlock.txt#c4",
+          "mfa_and_account_unlock.txt#c1",
+          "loaner_equipment_rules.txt#c3"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The Kestrel Cloudware Loaner Equipment Policy outlines the policy for borrowing short-term loaner equipment from IT to ensure proper use and accountability [source: loaner_equipment_rules.txt], ensuring IT assets are managed responsibly and remain available for critical business needs [source: loaner_equipment_rules.txt]. The Multi-Factor Authentication (MFA) and Account Unlock Procedures document outlines procedures for managing MFA issues and account lockouts to ensure secure and timely access [source: mfa_and_account_unlock.txt].\",\n  \"sources\": [\n    \"loaner_equipment_rules.txt\",\n    \"mfa_and_account_unlock.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 18290.14,
+        "tokens": 1574
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "edge-003",
+    "response": {
+      "answer": "Kestrel Cloudware loaner laptops are strictly prohibited for personal use or extended business travel without prior IT approval.",
+      "sources": [
+        "loaner_equipment_rules.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "Under what circumstances is the use of Kestrel Cloudware loaner laptops strictly prohibited?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c0",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.801632,
+            "content": "Kestrel Cloudware Loaner Equipment Policy\nThis document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.\n\n- Eligibility for Loaner Laptops:\n  - Available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment.\n  - Not for personal use or extended business travel without prior IT approval."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c4",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.738186,
+            "content": "- Temporary 24-Hour MFA Bypass Codes:\n  - Action: Request a temporary bypass code for urgent access when MFA device is unavailable.\n  - Verification: Strict identity verification required (manager confirmation or video call).\n  - Resolution: Single-use, 24-hour bypass code issued. Expires automatically after 24 hours or first use. For emergency access only.\n\nProtect your Kestrel Cloudware credentials and report suspicious activity to IT Helpdesk immediately."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c3",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.737155,
+            "content": "This policy ensures Kestrel Cloudware's IT assets are managed responsibly and remain available for critical business needs."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c1",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.725713,
+            "content": "- Maximum Borrowing Duration:\n  - Standard maximum borrowing period is 2 weeks (10 business days).\n  - Extensions require explicit IT Manager approval. Unapproved extensions may lead to account suspension.\n\n- Damage Reporting Timeline:\n  - Any physical damage or missing components must be reported to the IT Helpdesk within 24 hours of discovery.\n  - Failure to report damage may result in the employee being held accountable for repair or replacement costs."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c2",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.724444,
+            "content": "- Return and Inspection Requirements:\n  - All loaner equipment must be returned directly to the IT Helpdesk by the agreed-upon date.\n  - An IT technician will inspect for physical damage, missing accessories (e.g., power adapter), and functionality.\n  - The employee returning the equipment must be present for inspection or acknowledge the documented condition.\n  - User must remove all personal data prior to return; IT will perform a final data wipe."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "loaner_equipment_rules.txt#c0",
+          "mfa_and_account_unlock.txt#c4",
+          "loaner_equipment_rules.txt#c3",
+          "loaner_equipment_rules.txt#c1",
+          "loaner_equipment_rules.txt#c2"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"Kestrel Cloudware loaner laptops are strictly prohibited for personal use or extended business travel without prior IT approval.\",\n  \"sources\": [\n    \"loaner_equipment_rules.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2686.71,
+        "tokens": 1543
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "edge-004",
+    "response": {
+      "answer": "Extensions beyond the standard 2-week (10 business days) maximum borrowing period require explicit IT Manager approval. Unapproved extensions may lead to account suspension [source: loaner_equipment_rules.txt].",
+      "sources": [
+        "loaner_equipment_rules.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "While the standard loaner equipment borrowing period is 2 weeks, what specific condition must be met to extend this duration, and what is the consequence if an extension is unapproved?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c1",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.792134,
+            "content": "- Maximum Borrowing Duration:\n  - Standard maximum borrowing period is 2 weeks (10 business days).\n  - Extensions require explicit IT Manager approval. Unapproved extensions may lead to account suspension.\n\n- Damage Reporting Timeline:\n  - Any physical damage or missing components must be reported to the IT Helpdesk within 24 hours of discovery.\n  - Failure to report damage may result in the employee being held accountable for repair or replacement costs."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c2",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.734958,
+            "content": "- Return and Inspection Requirements:\n  - All loaner equipment must be returned directly to the IT Helpdesk by the agreed-upon date.\n  - An IT technician will inspect for physical damage, missing accessories (e.g., power adapter), and functionality.\n  - The employee returning the equipment must be present for inspection or acknowledge the documented condition.\n  - User must remove all personal data prior to return; IT will perform a final data wipe."
+          },
+          {
+            "chunk_id": "loaner_equipment_rules.txt#c0",
+            "source": "loaner_equipment_rules.txt",
+            "score": 0.727653,
+            "content": "Kestrel Cloudware Loaner Equipment Policy\nThis document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.\n\n- Eligibility for Loaner Laptops:\n  - Available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment.\n  - Not for personal use or extended business travel without prior IT approval."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c3",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.622377,
+            "content": "- Self-Service Portal Lockouts:\n  - Action: Account locks for 30 minutes after 5 failed login attempts on the portal.\n  - Resolution: Wait 30 minutes, or contact IT Helpdesk for immediate unlock.\n  - Verification: IT verifies identity before unlocking."
+          },
+          {
+            "chunk_id": "mfa_and_account_unlock.txt#c4",
+            "source": "mfa_and_account_unlock.txt",
+            "score": 0.621031,
+            "content": "- Temporary 24-Hour MFA Bypass Codes:\n  - Action: Request a temporary bypass code for urgent access when MFA device is unavailable.\n  - Verification: Strict identity verification required (manager confirmation or video call).\n  - Resolution: Single-use, 24-hour bypass code issued. Expires automatically after 24 hours or first use. For emergency access only.\n\nProtect your Kestrel Cloudware credentials and report suspicious activity to IT Helpdesk immediately."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "loaner_equipment_rules.txt#c1",
+          "loaner_equipment_rules.txt#c2",
+          "loaner_equipment_rules.txt#c0",
+          "mfa_and_account_unlock.txt#c3",
+          "mfa_and_account_unlock.txt#c4"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"Extensions beyond the standard 2-week (10 business days) maximum borrowing period require explicit IT Manager approval. Unapproved extensions may lead to account suspension [source: loaner_equipment_rules.txt].\",\n  \"sources\": [\n    \"loaner_equipment_rules.txt\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 32052.19,
+        "tokens": 1627
+      }
+    }
+  }
+]

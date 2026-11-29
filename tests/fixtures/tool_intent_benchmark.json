@@ -1,0 +1,167 @@
+{
+  "description": "Domain-agnostic labeled tool-intent snippets split strictly into tuning (20) and held_out (12) sets.",
+  "tuning": [
+    {
+      "id": "tun-calc-pos-1",
+      "text": "work out what a 10-unit order would cost",
+      "expected": ["calculator"]
+    },
+    {
+      "id": "tun-calc-pos-2",
+      "text": "compute the net fee per subscriber after tax",
+      "expected": ["calculator"]
+    },
+    {
+      "id": "tun-calc-pos-3",
+      "text": "figure out the monthly repayment amount across 24 installments",
+      "expected": ["calculator"]
+    },
+    {
+      "id": "tun-calc-neg-1",
+      "text": "summary of rules",
+      "expected": []
+    },
+    {
+      "id": "tun-calc-neg-2",
+      "text": "total number of leave types",
+      "expected": []
+    },
+    {
+      "id": "tun-csv-pos-1",
+      "text": "help staff find which item to reorder",
+      "expected": ["csv_lookup"]
+    },
+    {
+      "id": "tun-csv-pos-2",
+      "text": "query product rows by category or minimum quantity",
+      "expected": ["csv_lookup"]
+    },
+    {
+      "id": "tun-csv-pos-3",
+      "text": "check supplier part availability in the spreadsheet",
+      "expected": ["csv_lookup"]
+    },
+    {
+      "id": "tun-csv-neg-1",
+      "text": "totally optional perks for staff",
+      "expected": []
+    },
+    {
+      "id": "tun-csv-neg-2",
+      "text": "overview of department onboarding policy",
+      "expected": []
+    },
+    {
+      "id": "tun-wx-pos-1",
+      "text": "tell me if it will rain at the port tomorrow",
+      "expected": ["weather"]
+    },
+    {
+      "id": "tun-wx-pos-2",
+      "text": "check wind speed and outdoor forecast before scheduling work",
+      "expected": ["weather"]
+    },
+    {
+      "id": "tun-wx-pos-3",
+      "text": "report local temperature and humidity at the site",
+      "expected": ["weather"]
+    },
+    {
+      "id": "tun-wx-neg-1",
+      "text": "safety rules for staffing backlogs during peak season",
+      "expected": []
+    },
+    {
+      "id": "tun-wx-neg-2",
+      "text": "annual equipment maintenance handbook",
+      "expected": []
+    },
+    {
+      "id": "tun-dt-pos-1",
+      "text": "how many days until the deadline",
+      "expected": ["current_date"]
+    },
+    {
+      "id": "tun-dt-pos-2",
+      "text": "tell me if this permit is expired right now",
+      "expected": ["current_date"]
+    },
+    {
+      "id": "tun-dt-pos-3",
+      "text": "what is today's date relative to the renewal cutoff",
+      "expected": ["current_date"]
+    },
+    {
+      "id": "tun-dt-neg-1",
+      "text": "historical dates from the founding charter",
+      "expected": []
+    },
+    {
+      "id": "tun-dt-neg-2",
+      "text": "standard meeting cadence and agenda template",
+      "expected": []
+    }
+  ],
+  "held_out": [
+    {
+      "id": "ho-calc-pos-1",
+      "text": "determine the combined cost for five replacement units plus fee",
+      "expected": ["calculator"]
+    },
+    {
+      "id": "ho-calc-pos-2",
+      "text": "divide the annual allocation evenly across four quarters",
+      "expected": ["calculator"]
+    },
+    {
+      "id": "ho-csv-pos-1",
+      "text": "pull matching entries from the price sheet by item code",
+      "expected": ["csv_lookup"]
+    },
+    {
+      "id": "ho-csv-pos-2",
+      "text": "search structured records to see which model is in stock",
+      "expected": ["csv_lookup"]
+    },
+    {
+      "id": "ho-wx-pos-1",
+      "text": "advise whether high winds or rain are expected outdoors",
+      "expected": ["weather"]
+    },
+    {
+      "id": "ho-wx-pos-2",
+      "text": "check the afternoon forecast before dispatching field staff",
+      "expected": ["weather"]
+    },
+    {
+      "id": "ho-dt-pos-1",
+      "text": "say how many days remain before submissions close",
+      "expected": ["current_date"]
+    },
+    {
+      "id": "ho-dt-pos-2",
+      "text": "verify whether the deadline has passed as of today",
+      "expected": ["current_date"]
+    },
+    {
+      "id": "ho-neg-1",
+      "text": "provide the total count of regional offices listed in the manual",
+      "expected": []
+    },
+    {
+      "id": "ho-neg-2",
+      "text": "describe the escalation ladder and approval sign-off steps",
+      "expected": []
+    },
+    {
+      "id": "ho-neg-3",
+      "text": "list the holiday closure dates printed in the appendix",
+      "expected": []
+    },
+    {
+      "id": "ho-neg-4",
+      "text": "summarize visitor badge rules and lobby access hours",
+      "expected": []
+    }
+  ]
+}

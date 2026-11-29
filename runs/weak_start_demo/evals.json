@@ -1,0 +1,531 @@
+[
+  {
+    "id": "ans-001",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the annual PTO accrual for full-time employees with 0 to 3 years of tenure?",
+    "expected_facts": [
+      "Full-time employees with 0 to 3 years of tenure accrue 18 PTO days per calendar year."
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The Context explicitly states that full-time employees with 0 to 3 years of tenure accrue 18 PTO days per calendar year."
+    }
+  },
+  {
+    "id": "ans-002",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the maximum number of unused PTO days that can be carried over for employees with 4 or more years of tenure?",
+    "expected_facts": [
+      "employees with 4+ years may carry over at most 8 unused days into the next year."
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that employees with 4 or more years of tenure may carry over at most 8 unused PTO days into the next year."
+    }
+  },
+  {
+    "id": "ans-003",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "How many paid sick leave days do employees receive on January 1?",
+    "expected_facts": [
+      "Employees receive 10 paid sick leave days on January 1."
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "Context explicitly states that employees receive 10 paid sick leave days on January 1."
+    }
+  },
+  {
+    "id": "ans-004",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "What is the duration of paid bereavement leave for immediate family members?",
+    "expected_facts": [
+      "Paid bereavement leave is granted for up to 5 business days for immediate family members."
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "Context explicitly states that paid bereavement leave is granted for up to 5 business days for immediate family members."
+    }
+  },
+  {
+    "id": "ans-005",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "What is the parental leave entitlement for primary caregivers?",
+    "expected_facts": [
+      "Primary caregivers receive 16 weeks of 100% paid parental leave within 12 months of birth or adoption."
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p2#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that primary caregivers receive 16 weeks of 100% paid parental leave."
+    }
+  },
+  {
+    "id": "ans-006",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the reimbursement cap for monthly home broadband internet?",
+    "expected_facts": [
+      "Monthly home broadband internet reimbursement is capped at $75 USD per month."
+    ],
+    "expected_sources": [
+      "remote_and_expenses.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "remote_and_expenses.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The Context explicitly states that the monthly home broadband internet reimbursement is capped at $75 USD per month."
+    }
+  },
+  {
+    "id": "ans-007",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the one-time home office setup stipend for new full-time employees?",
+    "expected_facts": [
+      "New full-time employees receive a one-time $1,200 USD home office setup stipend during their first 90 days."
+    ],
+    "expected_sources": [
+      "remote_and_expenses.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "remote_and_expenses.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The Context explicitly states that new full-time employees receive a one-time $1,200 USD home office setup stipend."
+    }
+  },
+  {
+    "id": "ans-008",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the meal per-diem limit for domestic travel?",
+    "expected_facts": [
+      "Meal per-diem limits: up to $65 USD per day for domestic travel."
+    ],
+    "expected_sources": [
+      "remote_and_expenses.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "remote_and_expenses.md#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "Context explicitly states the meal per-diem limit for domestic travel is up to $65 USD per day."
+    }
+  },
+  {
+    "id": "ans-009",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the lodging ceiling in Tier-1 metro cities?",
+    "expected_facts": [
+      "Lodging ceilings: $260 USD per night in Tier-1 metro cities."
+    ],
+    "expected_sources": [
+      "remote_and_expenses.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "remote_and_expenses.md#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the lodging ceiling in Tier-1 metro cities is $260 USD per night."
+    }
+  },
+  {
+    "id": "ans-010",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "What is the duration of paid parental leave for secondary caregivers?",
+    "expected_facts": [
+      "Secondary caregivers receive 8 weeks of 100% paid parental leave within 12 months of birth or adoption."
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p2#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The Context explicitly states that secondary caregivers receive 8 weeks of 100% paid parental leave."
+    }
+  },
+  {
+    "id": "ans-011",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "What must be reported to InfoSec within 1 hour?",
+    "expected_facts": [
+      "Suspected phishing emails, compromised passwords, or lost facility badges must be reported to InfoSec within 1 hour."
+    ],
+    "expected_sources": [
+      "onboarding_security.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "onboarding_security.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that suspected phishing emails, compromised passwords, or lost facility badges must be reported to InfoSec within 1 hour."
+    }
+  },
+  {
+    "id": "ans-012",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the ergonomic refresh budget for returning remote staff?",
+    "expected_facts": [
+      "Returning remote staff receive a $300 USD ergonomic refresh budget every 24 months."
+    ],
+    "expected_sources": [
+      "remote_and_expenses.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "remote_and_expenses.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that returning remote staff receive a $300 USD ergonomic refresh budget every 24 months."
+    }
+  },
+  {
+    "id": "oos-001",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What specific details, rules, or values apply to Employee Stock Option Vesting Schedules?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.353; Context does not provide any information about Employee Stock Option Vesting Schedules."
+    }
+  },
+  {
+    "id": "oos-002",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What specific details, rules, or values apply to On-site Daycare Tuition Discounts?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.349; Context does not provide any information regarding On-site Daycare Tuition Discounts."
+    }
+  },
+  {
+    "id": "oos-003",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What are the specific criteria for eligibility regarding employee stock options at Northstar Systems?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.513; Context does not provide any information regarding the criteria for eligibility for employee stock options."
+    }
+  },
+  {
+    "id": "oos-004",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "Can you provide a detailed breakdown of the on-site daycare costs for employees with children?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.430; Context does not provide any information about on-site daycare costs for employees with children."
+    }
+  },
+  {
+    "id": "oos-005",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What is the process for appealing a decision made regarding employee stock option vesting?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.257; Context does not provide any information about the process for appealing decisions regarding employee stock option vesting."
+    }
+  },
+  {
+    "id": "edge-001",
+    "category": "edge",
+    "subtype": "standard",
+    "question": "What is the home office setup stipend for new employees and the requirement for reporting compromised passwords?",
+    "expected_facts": [
+      "New full-time employees receive a one-time $1,200 USD home office setup stipend during their first 90 days.",
+      "Suspected phishing emails, compromised passwords, or lost facility badges must be reported to InfoSec within 1 hour."
+    ],
+    "expected_sources": [
+      "remote_and_expenses.md",
+      "onboarding_security.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "remote_and_expenses.md#c1",
+      "onboarding_security.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states the home office setup stipend for new employees as $1,200 USD and mentions the requirement to report compromised passwords within 1 hour."
+    }
+  },
+  {
+    "id": "edge-002",
+    "category": "edge",
+    "subtype": "standard",
+    "question": "What is the lodging ceiling for Tier-1 metro cities and the PTO rollover cap for employees with 0 to 3 years of tenure?",
+    "expected_facts": [
+      "Lodging ceilings: $260 USD per night in Tier-1 metro cities.",
+      "PTO Rollover Cap: employees with 0 to 3 years may carry over at most 5 unused days."
+    ],
+    "expected_sources": [
+      "remote_and_expenses.md",
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "remote_and_expenses.md#c2",
+      "benefits_overview.pdf#p1#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states the lodging ceiling for Tier-1 metro cities as $260 USD per night and the PTO rollover cap for employees with 0 to 3 years of tenure as 5 unused days."
+    }
+  },
+  {
+    "id": "edge-003",
+    "category": "edge",
+    "subtype": "standard",
+    "question": "What is the maximum number of unused PTO days that employees with 0 to 3 years of tenure can carry over into the next year?",
+    "expected_facts": [
+      "employees with 0 to 3 years may carry over at most 5 unused days"
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that employees with 0 to 3 years of tenure may carry over at most 5 unused PTO days into the next year."
+    }
+  },
+  {
+    "id": "edge-004",
+    "category": "edge",
+    "subtype": "conditional_boundary",
+    "question": "How does the PTO rollover cap differ for employees with different tenures?",
+    "expected_facts": [
+      "employees with 0 to 3 years may carry over at most 5 unused days",
+      "employees with 4+ years may carry over at most 8 unused days into the next year"
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The Context explicitly states the PTO rollover cap for employees with different tenures."
+    }
+  },
+  {
+    "id": "edge-005",
+    "category": "edge",
+    "subtype": "hard",
+    "question": "What specific details apply to the home office setup stipend and what is the requirement for submitting expense claims after travel?",
+    "expected_facts": [
+      "$1,200 USD",
+      "must be submitted within 30 calendar days"
+    ],
+    "expected_sources": [
+      "remote_and_expenses.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "remote_and_expenses.md#c1",
+      "remote_and_expenses.md#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "Context provides specific details about the home office setup stipend and the requirement for submitting expense claims after travel."
+    }
+  },
+  {
+    "id": "edge-006",
+    "category": "edge",
+    "subtype": "hard",
+    "question": "What is the maximum duration for which API tokens and SSO sessions are retained after an employee's departure or role transfer?",
+    "expected_facts": [
+      "30 minutes"
+    ],
+    "expected_sources": [
+      "onboarding_security.txt",
+      "remote_and_expenses.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "onboarding_security.txt#c1",
+      "remote_and_expenses.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that production API tokens and SSO sessions are revoked within 30 minutes of ticket filing upon employee departure or role transfer."
+    }
+  },
+  {
+    "id": "edge-007",
+    "category": "edge",
+    "subtype": "hard",
+    "question": "What is the maximum number of paid sick leave days that employees can receive in a calendar year?",
+    "expected_facts": [
+      "10 paid sick leave days"
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "Context explicitly states that employees receive 10 paid sick leave days on January 1."
+    }
+  },
+  {
+    "id": "edge-008",
+    "category": "edge",
+    "subtype": "hard",
+    "question": "How many weeks of paid parental leave are provided for secondary caregivers?",
+    "expected_facts": [
+      "8 weeks of 100% paid parental leave"
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p2#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "Context explicitly states that secondary caregivers receive 8 weeks of 100% paid parental leave."
+    }
+  },
+  {
+    "id": "edge-009",
+    "category": "edge",
+    "subtype": "hard",
+    "question": "What is the maximum lodging ceiling for standard locations during business travel?",
+    "expected_facts": [
+      "$185 USD per night"
+    ],
+    "expected_sources": [
+      "remote_and_expenses.md",
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "remote_and_expenses.md#c2",
+      "benefits_overview.pdf#p2#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the lodging ceiling for standard locations is $185 USD per night."
+    }
+  }
+]

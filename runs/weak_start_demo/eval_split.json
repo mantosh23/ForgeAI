@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "holdout_frac": 0.25,
+  "no_holdout": false,
+  "tiny_fallback": false,
+  "dev_ids": [
+    "ans-001",
+    "ans-002",
+    "ans-004",
+    "ans-005",
+    "ans-007",
+    "ans-009",
+    "ans-010",
+    "ans-011",
+    "ans-012",
+    "oos-002",
+    "oos-003",
+    "oos-004",
+    "oos-005",
+    "edge-001",
+    "edge-003",
+    "edge-004",
+    "edge-005",
+    "edge-006",
+    "edge-007",
+    "edge-009"
+  ],
+  "holdout_ids": [
+    "ans-003",
+    "ans-006",
+    "ans-008",
+    "oos-001",
+    "edge-002",
+    "edge-008"
+  ],
+  "warnings": []
+}

@@ -1,0 +1,8 @@
+{
+  "warnings": [],
+  "docs_root": "examples/demo_1_workplace_policy/docs",
+  "csv_paths": [],
+  "chunk_size": 500,
+  "chunk_overlap": 60,
+  "has_index": true
+}

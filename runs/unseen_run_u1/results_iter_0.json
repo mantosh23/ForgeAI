@@ -1,0 +1,411 @@
+[
+  {
+    "case_id": "ans-001",
+    "answer": "Loaner laptops are available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment [source: loaner_equipment_rules.txt]. They are not intended for personal use or extended business travel without prior IT approval [source: loaner_equipment_rules.txt].",
+    "cited_sources": [
+      "loaner_equipment_rules.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "loaner_equipment_rules.txt#c0",
+      "loaner_equipment_rules.txt#c3",
+      "mfa_and_account_unlock.txt#c4",
+      "ticket_sla_tiers.txt#c5",
+      "loaner_equipment_rules.txt#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Kestrel Cloudware employees wh):fuzzy_match:99.1",
+    "failure_category": null,
+    "latency_ms": 1690.5,
+    "tokens": 1536
+  },
+  {
+    "case_id": "ans-002",
+    "answer": "The standard maximum borrowing period for loaner equipment is 2 weeks (10 business days).",
+    "cited_sources": [
+      "loaner_equipment_rules.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "loaner_equipment_rules.txt#c0",
+      "loaner_equipment_rules.txt#c1",
+      "ticket_sla_tiers.txt#c5",
+      "loaner_equipment_rules.txt#c2",
+      "loaner_equipment_rules.txt#c3"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(2 weeks (10 business days)):exact_substring",
+    "failure_category": null,
+    "latency_ms": 2396.07,
+    "tokens": 1487
+  },
+  {
+    "case_id": "ans-004",
+    "answer": "The first step an employee should take upon losing their Kestrel Cloudware hardware security key is to immediately report the loss to the IT Helpdesk [source: mfa_and_account_unlock.txt].",
+    "cited_sources": [
+      "mfa_and_account_unlock.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "mfa_and_account_unlock.txt#c1",
+      "mfa_and_account_unlock.txt#c4",
+      "mfa_and_account_unlock.txt#c0",
+      "loaner_equipment_rules.txt#c3",
+      "mfa_and_account_unlock.txt#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately states the exact first step required upon losing",
+    "failure_category": null,
+    "latency_ms": 2575.59,
+    "tokens": 1472
+  },
+  {
+    "case_id": "ans-005",
+    "answer": "The initial response time for a Priority 1 (P1) - Critical incident ticket is within 15 minutes [source: ticket_sla_tiers.txt].",
+    "cited_sources": [
+      "ticket_sla_tiers.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "ticket_sla_tiers.txt#c5",
+      "ticket_sla_tiers.txt#c0",
+      "ticket_sla_tiers.txt#c1",
+      "ticket_sla_tiers.txt#c2",
+      "ticket_sla_tiers.txt#c4"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Within 15 minutes.):fuzzy_match:94.7",
+    "failure_category": null,
+    "latency_ms": 2564.98,
+    "tokens": 1505
+  },
+  {
+    "case_id": "ans-007",
+    "answer": "Prior to returning loaner equipment, the user must remove all personal data [source: loaner_equipment_rules.txt].",
+    "cited_sources": [
+      "loaner_equipment_rules.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "loaner_equipment_rules.txt#c2",
+      "loaner_equipment_rules.txt#c1",
+      "loaner_equipment_rules.txt#c0",
+      "mfa_and_account_unlock.txt#c1",
+      "mfa_and_account_unlock.txt#c4"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(User must remove all personal ):fuzzy_match:82.0",
+    "failure_category": null,
+    "latency_ms": 2735.28,
+    "tokens": 1587
+  },
+  {
+    "case_id": "ans-009",
+    "answer": "The resolution target for a Priority 2 (P2) - High incident is within 8 business hours (1 business day) [source: ticket_sla_tiers.txt].",
+    "cited_sources": [
+      "ticket_sla_tiers.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "ticket_sla_tiers.txt#c2",
+      "ticket_sla_tiers.txt#c3",
+      "ticket_sla_tiers.txt#c1",
+      "ticket_sla_tiers.txt#c4",
+      "ticket_sla_tiers.txt#c5"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Within 8 business hours (1 bus):fuzzy_match:97.5",
+    "failure_category": null,
+    "latency_ms": 21976.7,
+    "tokens": 1536
+  },
+  {
+    "case_id": "ans-010",
+    "answer": "An account remains locked for 30 minutes after 5 failed login attempts on the self-service portal [source: mfa_and_account_unlock.txt].",
+    "cited_sources": [
+      "mfa_and_account_unlock.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "mfa_and_account_unlock.txt#c3",
+      "mfa_and_account_unlock.txt#c0",
+      "mfa_and_account_unlock.txt#c4",
+      "loaner_equipment_rules.txt#c1",
+      "ticket_sla_tiers.txt#c5"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(30 minutes):exact_substring",
+    "failure_category": null,
+    "latency_ms": 4947.55,
+    "tokens": 1520
+  },
+  {
+    "case_id": "ans-011",
+    "answer": "The initial response time for a Priority 3 (P3) medium-impact incident ticket is within 4 business hours [source: ticket_sla_tiers.txt].",
+    "cited_sources": [
+      "ticket_sla_tiers.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "ticket_sla_tiers.txt#c3",
+      "ticket_sla_tiers.txt#c2",
+      "ticket_sla_tiers.txt#c4",
+      "ticket_sla_tiers.txt#c1",
+      "ticket_sla_tiers.txt#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Within 4 business hours.):fuzzy_match:96.0",
+    "failure_category": null,
+    "latency_ms": 5299.69,
+    "tokens": 1541
+  },
+  {
+    "case_id": "ans-012",
+    "answer": "A temporary 24-hour MFA bypass code is single-use and expires automatically after 24 hours or upon first use [source: mfa_and_account_unlock.txt].",
+    "cited_sources": [
+      "mfa_and_account_unlock.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "mfa_and_account_unlock.txt#c4",
+      "mfa_and_account_unlock.txt#c0",
+      "mfa_and_account_unlock.txt#c2",
+      "ticket_sla_tiers.txt#c3",
+      "ticket_sla_tiers.txt#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(24-hour):exact_substring",
+    "failure_category": null,
+    "latency_ms": 21870.81,
+    "tokens": 1542
+  },
+  {
+    "case_id": "oos-001",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "loaner_equipment_rules.txt#c1",
+      "ticket_sla_tiers.txt#c4",
+      "ticket_sla_tiers.txt#c5",
+      "ticket_sla_tiers.txt#c3",
+      "loaner_equipment_rules.txt#c2"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 17601.73,
+    "tokens": 1513
+  },
+  {
+    "case_id": "oos-002",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "ticket_sla_tiers.txt#c5",
+      "loaner_equipment_rules.txt#c3",
+      "loaner_equipment_rules.txt#c0",
+      "ticket_sla_tiers.txt#c0",
+      "mfa_and_account_unlock.txt#c4"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 15663.16,
+    "tokens": 1422
+  },
+  {
+    "case_id": "oos-003",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "loaner_equipment_rules.txt#c2",
+      "loaner_equipment_rules.txt#c1",
+      "mfa_and_account_unlock.txt#c1",
+      "loaner_equipment_rules.txt#c0",
+      "ticket_sla_tiers.txt#c4"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 2042.74,
+    "tokens": 1517
+  },
+  {
+    "case_id": "oos-005",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "mfa_and_account_unlock.txt#c1",
+      "loaner_equipment_rules.txt#c3",
+      "loaner_equipment_rules.txt#c0",
+      "mfa_and_account_unlock.txt#c4",
+      "mfa_and_account_unlock.txt#c0"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 1925.06,
+    "tokens": 1437
+  },
+  {
+    "case_id": "edge-001",
+    "answer": "The Kestrel Cloudware Loaner Equipment Policy outlines the policy for borrowing short-term loaner equipment from IT to ensure proper use and accountability [source: loaner_equipment_rules.txt], ensuring IT assets are managed responsibly and remain available for critical business needs [source: loaner_equipment_rules.txt]. The Multi-Factor Authentication (MFA) and Account Unlock Procedures document outlines procedures for managing MFA issues and account lockouts to ensure secure and timely access [source: mfa_and_account_unlock.txt].",
+    "cited_sources": [
+      "loaner_equipment_rules.txt",
+      "mfa_and_account_unlock.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "mfa_and_account_unlock.txt#c0",
+      "loaner_equipment_rules.txt#c0",
+      "mfa_and_account_unlock.txt#c4",
+      "mfa_and_account_unlock.txt#c1",
+      "loaner_equipment_rules.txt#c3"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "both",
+    "judge_notes": "fact_ok(This document outlines procedu):fuzzy_match:82.1; fact_llm(ok):The candidate answer explicitly contains the expected fact word-for-word regardi",
+    "failure_category": null,
+    "latency_ms": 18290.14,
+    "tokens": 1574
+  },
+  {
+    "case_id": "edge-003",
+    "answer": "Kestrel Cloudware loaner laptops are strictly prohibited for personal use or extended business travel without prior IT approval.",
+    "cited_sources": [
+      "loaner_equipment_rules.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "loaner_equipment_rules.txt#c0",
+      "mfa_and_account_unlock.txt#c4",
+      "loaner_equipment_rules.txt#c3",
+      "loaner_equipment_rules.txt#c1",
+      "loaner_equipment_rules.txt#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Not for personal use or extend):fuzzy_match:98.0",
+    "failure_category": null,
+    "latency_ms": 2686.71,
+    "tokens": 1543
+  },
+  {
+    "case_id": "edge-004",
+    "answer": "Extensions beyond the standard 2-week (10 business days) maximum borrowing period require explicit IT Manager approval. Unapproved extensions may lead to account suspension [source: loaner_equipment_rules.txt].",
+    "cited_sources": [
+      "loaner_equipment_rules.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "loaner_equipment_rules.txt#c1",
+      "loaner_equipment_rules.txt#c2",
+      "loaner_equipment_rules.txt#c0",
+      "mfa_and_account_unlock.txt#c3",
+      "mfa_and_account_unlock.txt#c4"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "both",
+    "judge_notes": "fact_ok(Extensions require explicit IT):fuzzy_match:85.4; fact_ok(Unapproved extensions may lead):fuzzy_match:98.1; fact_llm(ok):The candidate answer explicitly states that the standard maximum borrowing perio",
+    "failure_category": null,
+    "latency_ms": 32052.19,
+    "tokens": 1627
+  }
+]

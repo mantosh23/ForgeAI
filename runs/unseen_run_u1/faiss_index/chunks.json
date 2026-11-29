@@ -1,0 +1,137 @@
+[
+  {
+    "page_content": "Kestrel Cloudware Loaner Equipment Policy\nThis document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.\n\n- Eligibility for Loaner Laptops:\n  - Available to Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment.\n  - Not for personal use or extended business travel without prior IT approval.",
+    "metadata": {
+      "source": "loaner_equipment_rules.txt",
+      "filename": "loaner_equipment_rules.txt",
+      "format": "txt",
+      "chunk_id": "loaner_equipment_rules.txt#c0"
+    }
+  },
+  {
+    "page_content": "- Maximum Borrowing Duration:\n  - Standard maximum borrowing period is 2 weeks (10 business days).\n  - Extensions require explicit IT Manager approval. Unapproved extensions may lead to account suspension.\n\n- Damage Reporting Timeline:\n  - Any physical damage or missing components must be reported to the IT Helpdesk within 24 hours of discovery.\n  - Failure to report damage may result in the employee being held accountable for repair or replacement costs.",
+    "metadata": {
+      "source": "loaner_equipment_rules.txt",
+      "filename": "loaner_equipment_rules.txt",
+      "format": "txt",
+      "chunk_id": "loaner_equipment_rules.txt#c1"
+    }
+  },
+  {
+    "page_content": "- Return and Inspection Requirements:\n  - All loaner equipment must be returned directly to the IT Helpdesk by the agreed-upon date.\n  - An IT technician will inspect for physical damage, missing accessories (e.g., power adapter), and functionality.\n  - The employee returning the equipment must be present for inspection or acknowledge the documented condition.\n  - User must remove all personal data prior to return; IT will perform a final data wipe.",
+    "metadata": {
+      "source": "loaner_equipment_rules.txt",
+      "filename": "loaner_equipment_rules.txt",
+      "format": "txt",
+      "chunk_id": "loaner_equipment_rules.txt#c2"
+    }
+  },
+  {
+    "page_content": "This policy ensures Kestrel Cloudware's IT assets are managed responsibly and remain available for critical business needs.",
+    "metadata": {
+      "source": "loaner_equipment_rules.txt",
+      "filename": "loaner_equipment_rules.txt",
+      "format": "txt",
+      "chunk_id": "loaner_equipment_rules.txt#c3"
+    }
+  },
+  {
+    "page_content": "Kestrel Cloudware Multi-Factor Authentication (MFA) and Account Unlock Procedures\nThis document outlines procedures for managing MFA issues and account lockouts at Kestrel Cloudware, ensuring secure and timely access.",
+    "metadata": {
+      "source": "mfa_and_account_unlock.txt",
+      "filename": "mfa_and_account_unlock.txt",
+      "format": "txt",
+      "chunk_id": "mfa_and_account_unlock.txt#c0"
+    }
+  },
+  {
+    "page_content": "- Hardware Security Key Loss:\n  - Report: Immediately report loss of your Kestrel Cloudware hardware security key to IT Helpdesk.\n  - Verification: Identity verified via video call or manager confirmation.\n  - Resolution: Lost key revoked; new replacement key issued and registered.",
+    "metadata": {
+      "source": "mfa_and_account_unlock.txt",
+      "filename": "mfa_and_account_unlock.txt",
+      "format": "txt",
+      "chunk_id": "mfa_and_account_unlock.txt#c1"
+    }
+  },
+  {
+    "page_content": "- MFA Token Resets (Authenticator App):\n  - Action: Contact IT Helpdesk for authenticator app token resets (e.g., new phone).\n  - Verification: Identity questions; manager approval for critical resets.\n  - Resolution: Secure reset link or QR code provided for re-enrollment.",
+    "metadata": {
+      "source": "mfa_and_account_unlock.txt",
+      "filename": "mfa_and_account_unlock.txt",
+      "format": "txt",
+      "chunk_id": "mfa_and_account_unlock.txt#c2"
+    }
+  },
+  {
+    "page_content": "- Self-Service Portal Lockouts:\n  - Action: Account locks for 30 minutes after 5 failed login attempts on the portal.\n  - Resolution: Wait 30 minutes, or contact IT Helpdesk for immediate unlock.\n  - Verification: IT verifies identity before unlocking.",
+    "metadata": {
+      "source": "mfa_and_account_unlock.txt",
+      "filename": "mfa_and_account_unlock.txt",
+      "format": "txt",
+      "chunk_id": "mfa_and_account_unlock.txt#c3"
+    }
+  },
+  {
+    "page_content": "- Temporary 24-Hour MFA Bypass Codes:\n  - Action: Request a temporary bypass code for urgent access when MFA device is unavailable.\n  - Verification: Strict identity verification required (manager confirmation or video call).\n  - Resolution: Single-use, 24-hour bypass code issued. Expires automatically after 24 hours or first use. For emergency access only.\n\nProtect your Kestrel Cloudware credentials and report suspicious activity to IT Helpdesk immediately.",
+    "metadata": {
+      "source": "mfa_and_account_unlock.txt",
+      "filename": "mfa_and_account_unlock.txt",
+      "format": "txt",
+      "chunk_id": "mfa_and_account_unlock.txt#c4"
+    }
+  },
+  {
+    "page_content": "Kestrel Cloudware IT Helpdesk Service Level Agreement Tiers\nThis document outlines the Service Level Agreements (SLAs) for incident tickets submitted to the Kestrel Cloudware IT Helpdesk. These tiers define initial response times, target resolution windows, and escalation paths based on issue severity.",
+    "metadata": {
+      "source": "ticket_sla_tiers.txt",
+      "filename": "ticket_sla_tiers.txt",
+      "format": "txt",
+      "chunk_id": "ticket_sla_tiers.txt#c0"
+    }
+  },
+  {
+    "page_content": "- Priority 1 (P1) - Critical:\n  - Description: Major service outage affecting core business operations or many users.\n  - Initial Response: Within 15 minutes.\n  - Resolution Target: Within 4 business hours.\n  - Escalation Channel: IT Director.\n  - Weekend Coverage: 24/7 on-call support.",
+    "metadata": {
+      "source": "ticket_sla_tiers.txt",
+      "filename": "ticket_sla_tiers.txt",
+      "format": "txt",
+      "chunk_id": "ticket_sla_tiers.txt#c1"
+    }
+  },
+  {
+    "page_content": "- Priority 2 (P2) - High:\n  - Description: Significant impact on a department or critical individual workflow.\n  - Initial Response: Within 1 hour.\n  - Resolution Target: Within 8 business hours (1 business day).\n  - Escalation Channel: IT Manager if unresolved after 4 hours.\n  - Weekend Coverage: On-call for urgent issues; standard response next business day.",
+    "metadata": {
+      "source": "ticket_sla_tiers.txt",
+      "filename": "ticket_sla_tiers.txt",
+      "format": "txt",
+      "chunk_id": "ticket_sla_tiers.txt#c2"
+    }
+  },
+  {
+    "page_content": "- Priority 3 (P3) - Medium:\n  - Description: Moderate impact affecting an individual or small group; workarounds often available.\n  - Initial Response: Within 4 business hours.\n  - Resolution Target: Within 2 business days.\n  - Escalation Channel: Helpdesk Team Lead if unresolved after 1 business day.\n  - Weekend Coverage: No standard weekend coverage; addressed next business day.",
+    "metadata": {
+      "source": "ticket_sla_tiers.txt",
+      "filename": "ticket_sla_tiers.txt",
+      "format": "txt",
+      "chunk_id": "ticket_sla_tiers.txt#c3"
+    }
+  },
+  {
+    "page_content": "- Priority 4 (P4) - Low:\n  - Description: Minor issues, general inquiries, or non-critical bugs.\n  - Initial Response: Within 8 business hours.\n  - Resolution Target: Within 5 business days.\n  - Escalation Channel: None.\n  - Weekend Coverage: No standard weekend coverage; addressed next business day.",
+    "metadata": {
+      "source": "ticket_sla_tiers.txt",
+      "filename": "ticket_sla_tiers.txt",
+      "format": "txt",
+      "chunk_id": "ticket_sla_tiers.txt#c4"
+    }
+  },
+  {
+    "page_content": "All resolution targets are based on Kestrel Cloudware's standard business hours: Monday to Friday, 8:00 AM to 5:00 PM Pacific Time, excluding company holidays. Timely communication will be provided for all active tickets.",
+    "metadata": {
+      "source": "ticket_sla_tiers.txt",
+      "filename": "ticket_sla_tiers.txt",
+      "format": "txt",
+      "chunk_id": "ticket_sla_tiers.txt#c5"
+    }
+  }
+]

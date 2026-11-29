@@ -1,0 +1,456 @@
+[
+  {
+    "case_id": "ans-001",
+    "answer": "The unit price of the Turbocharger Cartridge Assembly (SP-101) is $4,250.00 [source: inventory_spares.csv].",
+    "cited_sources": [
+      "inventory_spares.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "inventory_spares.csv#r1-2#c0",
+      "inventory_spares.csv#r7-8#c3",
+      "inventory_spares.csv#r3-4#c1",
+      "inventory_spares.csv#r9-10#c4",
+      "inventory_spares.csv#r5-6#c2"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "column": "part_id",
+          "mode": "exact",
+          "value": "SP-101",
+          "file_name": "inventory_spares.csv"
+        },
+        "output": "{\"ok\": true, \"column\": \"part_id\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"part_id\": \"SP-101\", \"part_name\": \"Turbocharger Cartridge Assembly\", \"vessel_class\": \"Coastal-Class\", \"unit_price_usd\": \"4250.00\", \"stock_qty\": \"4\", \"reorder_threshold\": \"3\", \"warehouse_port\": \"Rotterdam\", \"_source_file\": \"inventory_spares.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately specifies the unit price of the Turbocharger Car",
+    "failure_category": null,
+    "latency_ms": 2622.38,
+    "tokens": 4922
+  },
+  {
+    "case_id": "ans-002",
+    "answer": "There are currently 2 Seawater Cooling Pump Seal Kits (SP-102) in stock [source: inventory_spares.csv].",
+    "cited_sources": [
+      "inventory_spares.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "maintenance_procedures.md#c1",
+      "inventory_spares.csv#r7-8#c3",
+      "inventory_spares.csv#r9-10#c4",
+      "inventory_spares.csv#r5-6#c2",
+      "inventory_spares.csv#r11-12#c5"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "value": "SP-102",
+          "column": "part_id"
+        },
+        "output": "{\"ok\": true, \"column\": \"part_id\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"part_id\": \"SP-102\", \"part_name\": \"Seawater Cooling Pump Seal Kit\", \"vessel_class\": \"Coastal-Class\", \"unit_price_usd\": \"340.00\", \"stock_qty\": \"2\", \"reorder_threshold\": \"6\", \"warehouse_port\": \"Rotterdam\", \"_source_file\": \"inventory_spares.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately states that there are currently 2 Seawater Cooli",
+    "failure_category": null,
+    "latency_ms": 2485.55,
+    "tokens": 4733
+  },
+  {
+    "case_id": "ans-004",
+    "answer": "Main propulsion crankcase inspections should be performed every 500 running hours [source: maintenance_procedures.md].",
+    "cited_sources": [
+      "maintenance_procedures.md"
+    ],
+    "retrieved_chunk_ids": [
+      "maintenance_procedures.md#c0",
+      "maintenance_procedures.md#c1",
+      "port_operations_notes.txt#c1",
+      "port_operations_notes.txt#c0",
+      "inventory_spares.csv#r9-10#c4"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(500 running hours):exact_substring",
+    "failure_category": null,
+    "latency_ms": 1709.87,
+    "tokens": 2004
+  },
+  {
+    "case_id": "ans-005",
+    "answer": "Cylinder head mounting bolts must be torqued wet to 420 Nm (+/- 10 Nm) in cross-star sequence [source: maintenance_procedures.md].",
+    "cited_sources": [
+      "maintenance_procedures.md"
+    ],
+    "retrieved_chunk_ids": [
+      "maintenance_procedures.md#c0",
+      "maintenance_procedures.md#c1",
+      "inventory_spares.csv#r1-2#c0",
+      "inventory_spares.csv#r7-8#c3",
+      "inventory_spares.csv#r9-10#c4"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(420 Nm (+/- 10 Nm)):exact_substring",
+    "failure_category": null,
+    "latency_ms": 1711.23,
+    "tokens": 2199
+  },
+  {
+    "case_id": "ans-007",
+    "answer": "Orders up to $5,000 USD total may be approved directly by the Port Coordinator.",
+    "cited_sources": [
+      "port_operations_notes.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "port_operations_notes.txt#c0",
+      "port_operations_notes.txt#c1",
+      "maintenance_procedures.md#c1",
+      "inventory_spares.csv#r9-10#c4",
+      "inventory_spares.csv#r5-6#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Port Coordinator):exact_substring",
+    "failure_category": null,
+    "latency_ms": 1417.32,
+    "tokens": 2109
+  },
+  {
+    "case_id": "ans-009",
+    "answer": "The Main Alternator Bearing Set (SP-103) is warehoused in Singapore [source: inventory_spares.csv].",
+    "cited_sources": [
+      "inventory_spares.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "inventory_spares.csv#r3-4#c1",
+      "inventory_spares.csv#r7-8#c3",
+      "inventory_spares.csv#r11-12#c5",
+      "inventory_spares.csv#r9-10#c4",
+      "inventory_spares.csv#r1-2#c0"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "column": "part_id",
+          "value": "SP-103",
+          "mode": "exact",
+          "file_name": "inventory_spares.csv"
+        },
+        "output": "{\"ok\": true, \"column\": \"part_id\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"part_id\": \"SP-103\", \"part_name\": \"Main Alternator Bearing Set\", \"vessel_class\": \"Ocean-Freighter\", \"unit_price_usd\": \"1890.00\", \"stock_qty\": \"8\", \"reorder_threshold\": \"4\", \"warehouse_port\": \"Singapore\", \"_source_file\": \"inventory_spares.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately identifies Singapore as the warehouse location f",
+    "failure_category": null,
+    "latency_ms": 17863.37,
+    "tokens": 4920
+  },
+  {
+    "case_id": "ans-010",
+    "answer": "The part name for SP-104 is High-Pressure Fuel Injector [source: inventory_spares.csv].",
+    "cited_sources": [
+      "inventory_spares.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "inventory_spares.csv#r9-10#c4",
+      "inventory_spares.csv#r3-4#c1",
+      "inventory_spares.csv#r7-8#c3",
+      "inventory_spares.csv#r5-6#c2",
+      "inventory_spares.csv#r11-12#c5"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "mode": "exact",
+          "file_name": "inventory_spares.csv",
+          "value": "SP-104",
+          "column": "part_id"
+        },
+        "output": "{\"ok\": true, \"column\": \"part_id\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"part_id\": \"SP-104\", \"part_name\": \"High-Pressure Fuel Injector\", \"vessel_class\": \"Ocean-Freighter\", \"unit_price_usd\": \"780.00\", \"stock_qty\": \"3\", \"reorder_threshold\": \"8\", \"warehouse_port\": \"Singapore\", \"_source_file\": \"inventory_spares.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately states that the part name for SP-104 is High-Pre",
+    "failure_category": null,
+    "latency_ms": 18230.2,
+    "tokens": 4911
+  },
+  {
+    "case_id": "ans-011",
+    "answer": "Seawater cooling pump mechanical seals (SP-102) must pass a 6.5 bar hydrostatic pressure test prior to sail clearance [source: maintenance_procedures.md].",
+    "cited_sources": [
+      "maintenance_procedures.md"
+    ],
+    "retrieved_chunk_ids": [
+      "maintenance_procedures.md#c1",
+      "maintenance_procedures.md#c0",
+      "port_operations_notes.txt#c1",
+      "inventory_spares.csv#r9-10#c4",
+      "inventory_spares.csv#r7-8#c3"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(6.5 bar):exact_substring",
+    "failure_category": null,
+    "latency_ms": 4030.61,
+    "tokens": 2113
+  },
+  {
+    "case_id": "ans-012",
+    "answer": "Emergency steering solenoid packs (SP-111) undergo dual-redundancy bench verification every 90 days [source: maintenance_procedures.md].",
+    "cited_sources": [
+      "maintenance_procedures.md"
+    ],
+    "retrieved_chunk_ids": [
+      "maintenance_procedures.md#c1",
+      "port_operations_notes.txt#c1",
+      "inventory_spares.csv#r11-12#c5",
+      "maintenance_procedures.md#c0",
+      "inventory_spares.csv#r9-10#c4"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(every 90 days):exact_substring",
+    "failure_category": null,
+    "latency_ms": 54333.1,
+    "tokens": 2118
+  },
+  {
+    "case_id": "oos-001",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "port_operations_notes.txt#c1",
+      "port_operations_notes.txt#c0",
+      "maintenance_procedures.md#c1",
+      "maintenance_procedures.md#c0",
+      "inventory_spares.csv#r7-8#c3"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 13062.1,
+    "tokens": 1968
+  },
+  {
+    "case_id": "oos-002",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "port_operations_notes.txt#c1",
+      "port_operations_notes.txt#c0",
+      "maintenance_procedures.md#c1",
+      "inventory_spares.csv#r3-4#c1",
+      "inventory_spares.csv#r7-8#c3"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 1222.21,
+    "tokens": 2065
+  },
+  {
+    "case_id": "oos-003",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "port_operations_notes.txt#c1",
+      "inventory_spares.csv#r7-8#c3",
+      "port_operations_notes.txt#c0",
+      "maintenance_procedures.md#c1",
+      "inventory_spares.csv#r9-10#c4"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 1407.25,
+    "tokens": 2086
+  },
+  {
+    "case_id": "oos-005",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "port_operations_notes.txt#c1",
+      "maintenance_procedures.md#c1",
+      "maintenance_procedures.md#c0",
+      "port_operations_notes.txt#c0",
+      "inventory_spares.csv#r5-6#c2"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 37170.1,
+    "tokens": 1974
+  },
+  {
+    "case_id": "edge-001",
+    "answer": "Marine diesel tanks must be treated with a winter flow improver additive whenever the port forecast ambient temperature drops below -5 degrees Celsius [source: port_operations_notes.txt].",
+    "cited_sources": [
+      "port_operations_notes.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "port_operations_notes.txt#c1",
+      "maintenance_procedures.md#c1",
+      "maintenance_procedures.md#c0",
+      "port_operations_notes.txt#c0",
+      "inventory_spares.csv#r9-10#c4"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(ambient temperature drops belo):exact_substring",
+    "failure_category": null,
+    "latency_ms": 36790.98,
+    "tokens": 2026
+  },
+  {
+    "case_id": "edge-003",
+    "answer": "Orders up to $5,000 USD total may be approved directly by the Port Coordinator, whereas orders from $5,001 USD to $25,000 USD require Chief Engineer written sign-off [source: port_operations_notes.txt].",
+    "cited_sources": [
+      "port_operations_notes.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "port_operations_notes.txt#c0",
+      "port_operations_notes.txt#c1",
+      "maintenance_procedures.md#c1",
+      "inventory_spares.csv#r5-6#c2",
+      "inventory_spares.csv#r9-10#c4"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Orders up to $5,000 USD total ):fuzzy_match:99.4; fact_ok(Orders from $5,001 USD to $25,):fuzzy_match:98.8",
+    "failure_category": null,
+    "latency_ms": 36751.04,
+    "tokens": 2164
+  },
+  {
+    "case_id": "edge-004",
+    "answer": "High-pressure fuel injectors (SP-104) must be replaced in matched bank sets whenever the cylinder exhaust delta exceeds 45 degrees Celsius [source: maintenance_procedures.md].",
+    "cited_sources": [
+      "maintenance_procedures.md"
+    ],
+    "retrieved_chunk_ids": [
+      "maintenance_procedures.md#c1",
+      "port_operations_notes.txt#c1",
+      "maintenance_procedures.md#c0",
+      "inventory_spares.csv#r3-4#c1",
+      "inventory_spares.csv#r7-8#c3"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(High-pressure fuel injectors ():fuzzy_match:96.8",
+    "failure_category": null,
+    "latency_ms": 4540.88,
+    "tokens": 2103
+  }
+]

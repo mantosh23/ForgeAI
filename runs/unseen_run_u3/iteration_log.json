@@ -1,0 +1,56 @@
+[
+  {
+    "iteration": 1,
+    "change": {
+      "type": "retrieval",
+      "diff": "top_k=5 -> top_k=8",
+      "target": "retrieval.top_k"
+    },
+    "reason": "Retrieval missed expected chunk(s) in 2 case(s) at top_k=5. | ROLLED BACK: bucket regression beyond tolerance in ['edge'].",
+    "failures_addressed": [
+      "ans-002",
+      "edge-001",
+      "edge-003"
+    ],
+    "score_before": 0.8667,
+    "score_after": 0.8667,
+    "bucket_deltas": {
+      "answerable": 0.0667,
+      "edge": -0.1333,
+      "out_of_scope": 0.0
+    },
+    "rolled_back": true,
+    "repeat_detected": false,
+    "cost": {
+      "calls": 26,
+      "tokens": 76240
+    }
+  },
+  {
+    "iteration": 2,
+    "change": {
+      "type": "retrieval",
+      "diff": "score_threshold=0.40 -> score_threshold=0.25",
+      "target": "retrieval.score_threshold"
+    },
+    "reason": "High score_threshold=0.40 filtered relevant chunks.",
+    "failures_addressed": [
+      "ans-002",
+      "edge-001",
+      "edge-003"
+    ],
+    "score_before": 0.8667,
+    "score_after": 0.8667,
+    "bucket_deltas": {
+      "answerable": 0.0,
+      "edge": 0.0,
+      "out_of_scope": 0.0
+    },
+    "rolled_back": false,
+    "repeat_detected": false,
+    "cost": {
+      "calls": 0,
+      "tokens": 0
+    }
+  }
+]

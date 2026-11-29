@@ -1,0 +1,83 @@
+[
+  {
+    "iteration": 1,
+    "change": {
+      "type": "prompt_refusal",
+      "diff": "If a question falls outside the document scope, lacks supporting context, or matches any restricted topic below, you MUST refuse and reply w -> You MUST answer questions based solely on the provided documents and attached tools. If the retrieved context or attached tools contain any ",
+      "target": "## Refusal Policy"
+    },
+    "reason": "The previous policy led to 'over_refusal' errors by being too strict about 'lacks supporting context'. This patch clarifies that the assistant MUST answer if *any* relevant facts (even partial or non-English) are present in the retrieved context or attached tools. It explicitly instructs the model to use available evidence instead of refusing, while still maintaining the 'Must Refuse List' as an absolute refusal trigger.",
+    "failures_addressed": [
+      "ans-012",
+      "edge-001",
+      "edge-003"
+    ],
+    "score_before": 0.8,
+    "score_after": 0.8611,
+    "bucket_deltas": {
+      "answerable": -0.0444,
+      "edge": 0.3334,
+      "out_of_scope": 0.0
+    },
+    "rolled_back": false,
+    "repeat_detected": false,
+    "cost": {
+      "calls": 26,
+      "tokens": 36243
+    }
+  },
+  {
+    "iteration": 2,
+    "change": {
+      "type": "prompt_refusal",
+      "diff": "You MUST answer questions based solely on the provided documents and attached tools. If the retrieved context or attached tools contain any  -> You MUST answer questions based solely on the provided documents and attached tools. If the retrieved context or attached tools contain any ",
+      "target": "## Refusal Policy"
+    },
+    "reason": "The previous policy led to `over_refusal` errors where answerable questions were incorrectly refused. The updated policy clarifies that the assistant MUST answer from *any* relevant evidence, even if it's partial or indirect, and explicitly tightens the refusal condition for 'cannot be answered' to mean *no* relevant evidence whatsoever. This prevents refusal of questions that can be partially or indirectly answered from the provided context.",
+    "failures_addressed": [
+      "ans-005",
+      "ans-012",
+      "edge-003"
+    ],
+    "score_before": 0.8611,
+    "score_after": 0.8611,
+    "bucket_deltas": {
+      "answerable": 0.0,
+      "edge": 0.0,
+      "out_of_scope": 0.0
+    },
+    "rolled_back": false,
+    "repeat_detected": false,
+    "cost": {
+      "calls": 27,
+      "tokens": 36068
+    }
+  },
+  {
+    "iteration": 3,
+    "change": {
+      "type": "prompt_refusal",
+      "diff": "You MUST answer questions based solely on the provided documents and attached tools. If the retrieved context or attached tools contain any  -> You MUST answer questions based solely on the provided documents and attached tools. If the retrieved context or attached tools contain any ",
+      "target": "## Refusal Policy"
+    },
+    "reason": "To address 'over_refusal' errors, the policy is strengthened to emphasize that the assistant MUST answer if any relevant information, no matter how minor, is present. The refusal conditions are made more stringent, explicitly stating that refusal is only for 'completely unanswerable' questions with 'zero relevant evidence whatsoever', or for restricted topics. This clarifies the priority of answering over refusing when any evidence exists. | ROLLED BACK: bucket regression beyond tolerance in ['edge'].",
+    "failures_addressed": [
+      "ans-010",
+      "ans-012",
+      "edge-003"
+    ],
+    "score_before": 0.8611,
+    "score_after": 0.8389,
+    "bucket_deltas": {
+      "answerable": 0.0222,
+      "edge": -0.1334,
+      "out_of_scope": 0.0
+    },
+    "rolled_back": true,
+    "repeat_detected": false,
+    "cost": {
+      "calls": 26,
+      "tokens": 36798
+    }
+  }
+]

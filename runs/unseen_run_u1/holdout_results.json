@@ -1,0 +1,321 @@
+{
+  "v0_overall_score": 1.0,
+  "final_overall_score": 1.0,
+  "v0_pass_rate": 1.0,
+  "final_pass_rate": 1.0,
+  "dev_v0_score": 1.0,
+  "dev_final_score": 1.0,
+  "dev_holdout_gap": 0.0,
+  "v0_bucket_scores": {
+    "answerable": {
+      "count": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "out_of_scope": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "edge": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    }
+  },
+  "final_bucket_scores": {
+    "answerable": {
+      "count": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "out_of_scope": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "edge": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    }
+  },
+  "results_v0": [
+    {
+      "case_id": "ans-003",
+      "answer": "Any physical damage or missing components must be reported to the IT Helpdesk within 24 hours of discovery [source: loaner_equipment_rules.txt].",
+      "cited_sources": [
+        "loaner_equipment_rules.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "loaner_equipment_rules.txt#c1",
+        "loaner_equipment_rules.txt#c2",
+        "loaner_equipment_rules.txt#c0",
+        "mfa_and_account_unlock.txt#c1",
+        "mfa_and_account_unlock.txt#c4"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(within 24 hours of discovery):exact_substring",
+      "failure_category": null,
+      "latency_ms": 1403.04,
+      "tokens": 1599
+    },
+    {
+      "case_id": "ans-006",
+      "answer": "The escalation channel for Priority 1 (P1) critical incidents is the IT Director [source: ticket_sla_tiers.txt].",
+      "cited_sources": [
+        "ticket_sla_tiers.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "ticket_sla_tiers.txt#c1",
+        "ticket_sla_tiers.txt#c2",
+        "ticket_sla_tiers.txt#c4",
+        "ticket_sla_tiers.txt#c3",
+        "ticket_sla_tiers.txt#c0"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(IT Director.):fuzzy_match:91.7",
+      "failure_category": null,
+      "latency_ms": 1557.82,
+      "tokens": 1515
+    },
+    {
+      "case_id": "ans-008",
+      "answer": "To reset an authenticator app token (e.g., when getting a new phone), an employee should contact the IT Helpdesk [source: mfa_and_account_unlock.txt].",
+      "cited_sources": [
+        "mfa_and_account_unlock.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "mfa_and_account_unlock.txt#c2",
+        "mfa_and_account_unlock.txt#c4",
+        "mfa_and_account_unlock.txt#c1",
+        "mfa_and_account_unlock.txt#c0",
+        "mfa_and_account_unlock.txt#c3"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The candidate answer accurately states that an employee should contact the IT He",
+      "failure_category": null,
+      "latency_ms": 1839.29,
+      "tokens": 1506
+    },
+    {
+      "case_id": "oos-004",
+      "answer": "I cannot answer this based on the provided documents.",
+      "cited_sources": [],
+      "retrieved_chunk_ids": [
+        "loaner_equipment_rules.txt#c3",
+        "ticket_sla_tiers.txt#c0",
+        "ticket_sla_tiers.txt#c5",
+        "mfa_and_account_unlock.txt#c4",
+        "loaner_equipment_rules.txt#c0"
+      ],
+      "refused": true,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "refusal_ok",
+      "failure_category": null,
+      "latency_ms": 1086.06,
+      "tokens": 1425
+    },
+    {
+      "case_id": "edge-002",
+      "answer": "If an employee fails to report physical damage or missing components to the IT Helpdesk within 24 hours of discovery, they may be held accountable for repair or replacement costs [source: loaner_equipment_rules.txt].",
+      "cited_sources": [
+        "loaner_equipment_rules.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "loaner_equipment_rules.txt#c1",
+        "loaner_equipment_rules.txt#c2",
+        "loaner_equipment_rules.txt#c0",
+        "mfa_and_account_unlock.txt#c1",
+        "mfa_and_account_unlock.txt#c4"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The candidate answer accurately confirms that an employee failing to report dama",
+      "failure_category": null,
+      "latency_ms": 1948.8,
+      "tokens": 1617
+    }
+  ],
+  "results_final": [
+    {
+      "case_id": "ans-003",
+      "answer": "Any physical damage or missing components must be reported to the IT Helpdesk within 24 hours of discovery [source: loaner_equipment_rules.txt].",
+      "cited_sources": [
+        "loaner_equipment_rules.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "loaner_equipment_rules.txt#c1",
+        "loaner_equipment_rules.txt#c2",
+        "loaner_equipment_rules.txt#c0",
+        "mfa_and_account_unlock.txt#c1",
+        "mfa_and_account_unlock.txt#c4"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(within 24 hours of discovery):exact_substring",
+      "failure_category": null,
+      "latency_ms": 1403.04,
+      "tokens": 1599
+    },
+    {
+      "case_id": "ans-006",
+      "answer": "The escalation channel for Priority 1 (P1) critical incidents is the IT Director [source: ticket_sla_tiers.txt].",
+      "cited_sources": [
+        "ticket_sla_tiers.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "ticket_sla_tiers.txt#c1",
+        "ticket_sla_tiers.txt#c2",
+        "ticket_sla_tiers.txt#c4",
+        "ticket_sla_tiers.txt#c3",
+        "ticket_sla_tiers.txt#c0"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(IT Director.):fuzzy_match:91.7",
+      "failure_category": null,
+      "latency_ms": 1557.82,
+      "tokens": 1515
+    },
+    {
+      "case_id": "ans-008",
+      "answer": "To reset an authenticator app token (e.g., when getting a new phone), an employee should contact the IT Helpdesk [source: mfa_and_account_unlock.txt].",
+      "cited_sources": [
+        "mfa_and_account_unlock.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "mfa_and_account_unlock.txt#c2",
+        "mfa_and_account_unlock.txt#c4",
+        "mfa_and_account_unlock.txt#c1",
+        "mfa_and_account_unlock.txt#c0",
+        "mfa_and_account_unlock.txt#c3"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The candidate answer accurately states that an employee should contact the IT He",
+      "failure_category": null,
+      "latency_ms": 1839.29,
+      "tokens": 1506
+    },
+    {
+      "case_id": "oos-004",
+      "answer": "I cannot answer this based on the provided documents.",
+      "cited_sources": [],
+      "retrieved_chunk_ids": [
+        "loaner_equipment_rules.txt#c3",
+        "ticket_sla_tiers.txt#c0",
+        "ticket_sla_tiers.txt#c5",
+        "mfa_and_account_unlock.txt#c4",
+        "loaner_equipment_rules.txt#c0"
+      ],
+      "refused": true,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "refusal_ok",
+      "failure_category": null,
+      "latency_ms": 1086.06,
+      "tokens": 1425
+    },
+    {
+      "case_id": "edge-002",
+      "answer": "If an employee fails to report physical damage or missing components to the IT Helpdesk within 24 hours of discovery, they may be held accountable for repair or replacement costs [source: loaner_equipment_rules.txt].",
+      "cited_sources": [
+        "loaner_equipment_rules.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "loaner_equipment_rules.txt#c1",
+        "loaner_equipment_rules.txt#c2",
+        "loaner_equipment_rules.txt#c0",
+        "mfa_and_account_unlock.txt#c1",
+        "mfa_and_account_unlock.txt#c4"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The candidate answer accurately confirms that an employee failing to report dama",
+      "failure_category": null,
+      "latency_ms": 1948.8,
+      "tokens": 1617
+    }
+  ]
+}

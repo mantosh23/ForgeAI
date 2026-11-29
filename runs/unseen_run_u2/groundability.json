@@ -1,0 +1,87 @@
+{
+  "similarity_threshold": 0.74,
+  "topics": [
+    {
+      "topic": "MetroGrid Zone Fares",
+      "query": "MetroGrid zone fares OR zone fare structure OR fare zones",
+      "top_score": 0.7901,
+      "retrieved_sources": [
+        "fare_and_pass_guide.pdf",
+        "station_kiosk_notes.txt"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "2. Zone Fare Structure & Daily CapsOur system is divided into 3 zones. Fares are calculated per zone.An Inter-Zone Transfer occurs when crossing between zones.ZONE FARE TABLE (USD)Zone | Single Ride USD | Day Cap USD | Monthly Pass USD | Peak Surcharge-----------------------------------------------------------------------1    | 2.50            | 7.50        | 75.00            | 0.502    | 3.00            | 9.00        | 90.00            | 0.75",
+      "explanation": "The retrieved context explicitly details MetroGrid's zone fare structure, including the number of zones, how fares are calculated per zone, inter-zone transfers, daily caps, monthly pass options, and peak surcharges, along with a fare table for Zone 1 and Zone 2.",
+      "status": "supported"
+    },
+    {
+      "topic": "MetroGrid Daily Fare Caps",
+      "query": "MetroGrid daily caps OR daily fare limit OR maximum daily charge",
+      "top_score": 0.7339,
+      "retrieved_sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "2. Zone Fare Structure & Daily CapsOur system is divided into 3 zones. Fares are calculated per zone.An Inter-Zone Transfer occurs when crossing between zones.ZONE FARE TABLE (USD)Zone | Single Ride USD | Day Cap USD | Monthly Pass USD | Peak Surcharge-----------------------------------------------------------------------1    | 2.50            | 7.50        | 75.00            | 0.502    | 3.00            | 9.00        | 90.00            | 0.75",
+      "explanation": "The retrieved context explicitly mentions 'Daily Caps' in the 'Zone Fare Structure & Daily Caps' section and provides a 'ZONE FARE TABLE' with specific 'Day Cap USD' values for different zones, directly addressing the requested topic.",
+      "status": "partial"
+    },
+    {
+      "topic": "MetroGrid Bicycle Carriage Restrictions",
+      "query": "MetroGrid bicycle carriage restrictions OR bikes on MetroGrid OR cycling rules",
+      "top_score": 0.8307,
+      "retrieved_sources": [
+        "fare_and_pass_guide.pdf",
+        "refund_and_dispute_addendum.md",
+        "station_kiosk_notes.txt"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Bicycles are permitted on MetroGrid trains during off-peak hours only: - Weekdays: 9 AM - 4 PM and 7 PM - close. - Weekends & Holidays: All operating hours. - Limit one bicycle per rider. - Bicycles must be stored in designated areas and not obstruct aisles. - MetroGrid reserves the right to deny bicycle boarding during crowded conditions.",
+      "explanation": "The retrieved context explicitly details various bicycle carriage restrictions, including permitted hours (off-peak, weekdays, weekends/holidays), limits per rider, storage requirements, and the right to deny boarding during crowded conditions.",
+      "status": "supported"
+    },
+    {
+      "topic": "MetroGrid Monthly Pass Refund Eligibility",
+      "query": "MetroGrid monthly pass refund eligibility OR monthly pass refunds OR pass cancellation policy",
+      "top_score": 0.8363,
+      "retrieved_sources": [
+        "fare_and_pass_guide.pdf",
+        "refund_and_dispute_addendum.md"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Commuter Flex Pass (Monthly Unlimited Pass) refunds are eligible within 7 calendar days of purchase if fewer than 3 rides have been tapped. A 10.00 USD processing fee applies to all refunds.",
+      "explanation": "The retrieved context directly addresses monthly pass refund eligibility, specifying conditions such as the timeframe (7 calendar days), usage limit (fewer than 3 rides), and applicable fees ($10.00 processing fee).",
+      "status": "supported"
+    },
+    {
+      "topic": "MetroGrid Lost SmartFare Card Replacement",
+      "query": "MetroGrid lost SmartFare Card replacement OR replace lost SmartFare OR SmartFare card replacement process",
+      "top_score": 0.7888,
+      "retrieved_sources": [
+        "fare_and_pass_guide.pdf",
+        "refund_and_dispute_addendum.md"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "If your MetroGrid SmartFare Card is lost or stolen, report it immediately to customer service. Registered cards can be replaced with the remaining balance transferred to a new card for a 5.00 USD replacement fee. Unregistered cards cannot be replaced or refunded.",
+      "explanation": "The retrieved context directly outlines the process for replacing a lost MetroGrid SmartFare Card, including reporting procedures, conditions for replacement (registered vs. unregistered), and associated fees.",
+      "status": "supported"
+    },
+    {
+      "topic": "MetroGrid Airport Lounge Discounts",
+      "query": "MetroGrid airport lounge access discounts OR airport terminal lounge benefits OR MetroGrid pass lounge access",
+      "top_score": 0.716,
+      "retrieved_sources": [
+        "fare_and_pass_guide.pdf",
+        "refund_and_dispute_addendum.md"
+      ],
+      "llm_verdict": "no",
+      "quoted_evidence": "This document outlines fare structures, pass options, and important rider policies.",
+      "explanation": "The retrieved documents discuss MetroGrid transit fare structures, pass options, and related policies like refunds and disability discounts for transit fares. They do not contain any information about airport lounge access or discounts associated with a MetroGrid pass.",
+      "status": "ungrounded"
+    }
+  ],
+  "supported_count": 4,
+  "partial_count": 1,
+  "ungrounded_count": 1,
+  "all_ungrounded": false
+}

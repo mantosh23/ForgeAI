@@ -1,0 +1,43 @@
+{
+  "buckets": {
+    "answerable": {
+      "generated": 12,
+      "kept": 12,
+      "dropped": 0,
+      "regen_rounds_used": 0,
+      "drop_reasons": {},
+      "dropped_details": []
+    },
+    "out_of_scope": {
+      "generated": 5,
+      "kept": 5,
+      "dropped": 0,
+      "regen_rounds_used": 0,
+      "drop_reasons": {},
+      "dropped_details": []
+    },
+    "edge": {
+      "generated": 6,
+      "kept": 4,
+      "dropped": 2,
+      "regen_rounds_used": 0,
+      "drop_reasons": {
+        "duplicate_question": 2
+      },
+      "dropped_details": [
+        {
+          "question": "If a Kestrel Cloudware hardware security key is lost, what is the immediate reporting requirement, and what is the initial response time for a Priority 1 critical incident?",
+          "reason": "duplicate_question"
+        },
+        {
+          "question": "What is the resolution target for a Priority 2 high-impact incident, and what are the requirements for returning loaner equipment to IT?",
+          "reason": "duplicate_question"
+        }
+      ]
+    }
+  },
+  "warnings": [],
+  "total_generated": 23,
+  "total_kept": 21,
+  "total_dropped": 2
+}

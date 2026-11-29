@@ -1,0 +1,51 @@
+{
+  "agent_name": "kestrel-it-helpdesk-assistant",
+  "requirements_hash": "0c7e75a089700c8c",
+  "retrieval": {
+    "chunk_size": 500,
+    "chunk_overlap": 60,
+    "top_k": 5,
+    "score_threshold": 0.45,
+    "query_rewrite": false
+  },
+  "retrieval_reasoning": [
+    "RETRIEVAL: avg_doc_chars=1613 (800..4000) -> balanced chunk_size=500, overlap=60.",
+    "RETRIEVAL: moderate corpus (3 readable files) -> top_k=5 for cross-document recall.",
+    "RETRIEVAL: score_threshold=0.45 (standard cosine recall floor)."
+  ],
+  "selected_tools": [],
+  "tool_reasons": {},
+  "tool_quotes": {},
+  "tool_verdicts": {
+    "calculator": {
+      "attached": false,
+      "verdict": "not_requested",
+      "reason": "The user brief does not explicitly request arithmetic, calculations, or numeric computations.",
+      "evidence_quote": "",
+      "quote_source": "none"
+    },
+    "csv_lookup": {
+      "attached": false,
+      "verdict": "not_requested",
+      "reason": "No CSV files are present in the document inventory, and the user brief does not explicitly request structured lookup or filtering across records.",
+      "evidence_quote": "",
+      "quote_source": "none"
+    },
+    "current_date": {
+      "attached": false,
+      "verdict": "not_requested",
+      "reason": "The user brief does not explicitly ask for current date or time-relative date reasoning.",
+      "evidence_quote": "",
+      "quote_source": "none"
+    },
+    "weather": {
+      "attached": false,
+      "verdict": "not_requested",
+      "reason": "The user brief does not explicitly ask for current or live weather conditions.",
+      "evidence_quote": "",
+      "quote_source": "none"
+    }
+  },
+  "rejected_tools": {},
+  "tool_overrides": []
+}

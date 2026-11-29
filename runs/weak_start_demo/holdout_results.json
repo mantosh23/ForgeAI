@@ -1,0 +1,317 @@
+{
+  "v0_overall_score": 0.875,
+  "final_overall_score": 0.875,
+  "v0_pass_rate": 0.8333,
+  "final_pass_rate": 0.8333,
+  "dev_v0_score": 0.7817,
+  "dev_final_score": 0.7817,
+  "dev_holdout_gap": -0.0933,
+  "v0_bucket_scores": {
+    "answerable": {
+      "count": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "out_of_scope": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "edge": {
+      "count": 2,
+      "passed": 1,
+      "pass_rate": 0.5,
+      "mean_score": 0.5,
+      "grounded_rate": 0.5,
+      "refusal_rate": 0.5
+    }
+  },
+  "final_bucket_scores": {
+    "answerable": {
+      "count": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "out_of_scope": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "edge": {
+      "count": 2,
+      "passed": 1,
+      "pass_rate": 0.5,
+      "mean_score": 0.5,
+      "grounded_rate": 0.5,
+      "refusal_rate": 0.5
+    }
+  },
+  "results_v0": [
+    {
+      "case_id": "ans-003",
+      "answer": "Employees receive 10 paid sick leave days on January 1.",
+      "cited_sources": [
+        "benefits_overview.pdf"
+      ],
+      "retrieved_chunk_ids": [
+        "benefits_overview.pdf#p1#c1"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(Employees receive 10 paid sick):exact_substring",
+      "failure_category": null,
+      "latency_ms": 1228.35,
+      "tokens": 662
+    },
+    {
+      "case_id": "ans-006",
+      "answer": "The reimbursement cap for monthly home broadband internet is **$75 USD per month**.",
+      "cited_sources": [
+        "remote_and_expenses.md"
+      ],
+      "retrieved_chunk_ids": [
+        "remote_and_expenses.md#c1"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The Candidate Answer explicitly states that the reimbursement cap for monthly ho",
+      "failure_category": null,
+      "latency_ms": 1471.27,
+      "tokens": 695
+    },
+    {
+      "case_id": "ans-008",
+      "answer": "The meal per-diem limit for domestic travel is up to $65 USD per day.",
+      "cited_sources": [
+        "remote_and_expenses.md"
+      ],
+      "retrieved_chunk_ids": [
+        "remote_and_expenses.md#c2"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The Candidate Answer explicitly states that the meal per-diem limit for domestic",
+      "failure_category": null,
+      "latency_ms": 1469.5,
+      "tokens": 694
+    },
+    {
+      "case_id": "oos-001",
+      "answer": "I cannot answer this based on the provided documents.",
+      "cited_sources": [],
+      "retrieved_chunk_ids": [],
+      "refused": true,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "refusal_ok",
+      "failure_category": null,
+      "latency_ms": 2060.64,
+      "tokens": 1180
+    },
+    {
+      "case_id": "edge-002",
+      "answer": "I cannot answer this based on the provided documents.",
+      "cited_sources": [],
+      "retrieved_chunk_ids": [
+        "benefits_overview.pdf#p1#c0"
+      ],
+      "refused": true,
+      "tool_calls": [],
+      "scores": {
+        "grounded": false,
+        "correct": false,
+        "refusal_ok": false
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "wrong_refusal: refused an answerable question.",
+      "failure_category": "wrong_refusal",
+      "latency_ms": 1111.74,
+      "tokens": 712
+    },
+    {
+      "case_id": "edge-008",
+      "answer": "Secondary caregivers receive 8 weeks of 100% paid parental leave within 12 months of birth or adoption.",
+      "cited_sources": [
+        "benefits_overview.pdf"
+      ],
+      "retrieved_chunk_ids": [
+        "benefits_overview.pdf#p2#c0"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(8 weeks of 100% paid parental ):exact_substring",
+      "failure_category": null,
+      "latency_ms": 1345.63,
+      "tokens": 695
+    }
+  ],
+  "results_final": [
+    {
+      "case_id": "ans-003",
+      "answer": "Employees receive 10 paid sick leave days on January 1.",
+      "cited_sources": [
+        "benefits_overview.pdf"
+      ],
+      "retrieved_chunk_ids": [
+        "benefits_overview.pdf#p1#c1"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(Employees receive 10 paid sick):exact_substring",
+      "failure_category": null,
+      "latency_ms": 44078.72,
+      "tokens": 737
+    },
+    {
+      "case_id": "ans-006",
+      "answer": "The reimbursement cap for monthly home broadband internet is **$75 USD per month**.",
+      "cited_sources": [
+        "remote_and_expenses.md"
+      ],
+      "retrieved_chunk_ids": [
+        "remote_and_expenses.md#c1"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The Candidate Answer explicitly states that the reimbursement cap for monthly ho",
+      "failure_category": null,
+      "latency_ms": 2580.92,
+      "tokens": 767
+    },
+    {
+      "case_id": "ans-008",
+      "answer": "The meal per-diem limit for domestic travel is up to $65 USD per day.",
+      "cited_sources": [
+        "remote_and_expenses.md"
+      ],
+      "retrieved_chunk_ids": [
+        "remote_and_expenses.md#c2"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The Candidate Answer explicitly states that the meal per-diem limit for domestic",
+      "failure_category": null,
+      "latency_ms": 50785.52,
+      "tokens": 769
+    },
+    {
+      "case_id": "oos-001",
+      "answer": "I cannot answer this based on the provided documents.",
+      "cited_sources": [],
+      "retrieved_chunk_ids": [],
+      "refused": true,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "refusal_ok",
+      "failure_category": null,
+      "latency_ms": 50726.16,
+      "tokens": 1330
+    },
+    {
+      "case_id": "edge-002",
+      "answer": "I cannot answer this based on the provided documents.",
+      "cited_sources": [],
+      "retrieved_chunk_ids": [
+        "benefits_overview.pdf#p1#c0"
+      ],
+      "refused": true,
+      "tool_calls": [],
+      "scores": {
+        "grounded": false,
+        "correct": false,
+        "refusal_ok": false
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "wrong_refusal: refused an answerable question.",
+      "failure_category": "wrong_refusal",
+      "latency_ms": 48268.97,
+      "tokens": 787
+    },
+    {
+      "case_id": "edge-008",
+      "answer": "Secondary caregivers receive 8 weeks of 100% paid parental leave within 12 months of birth or adoption.",
+      "cited_sources": [
+        "benefits_overview.pdf"
+      ],
+      "retrieved_chunk_ids": [
+        "benefits_overview.pdf#p2#c0"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(8 weeks of 100% paid parental ):exact_substring",
+      "failure_category": null,
+      "latency_ms": 7090.53,
+      "tokens": 770
+    }
+  ]
+}

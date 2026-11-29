@@ -1,0 +1,11 @@
+item_id,name,category,unit_price_usd,stock_qty,lead_time_days
+OPT-101,Narrowband H-Alpha Filter 7nm,Filter,245.00,12,5
+OPT-102,Broadband Luminance Filter,Filter,110.00,25,3
+OPT-103,OIII Emission Filter 5nm,Filter,260.00,8,7
+MNT-201,Dovetail Rail 300mm,Mount,85.50,19,4
+MNT-202,Counterweight 5kg Steel,Mount,62.00,30,2
+CAM-301,Cooled Monochrome Sensor Pro,Camera,1490.00,4,14
+CAM-302,Off-Axis Guider Assembly,Camera,215.00,11,6
+CAB-401,Shielded USB3 Data Cable 3m,Cable,28.00,45,2
+CAB-402,Regulated 12V Power Cord 5m,Cable,34.50,22,3
+SNS-501,Sky Quality Brightness Meter,Sensor,175.00,6,10

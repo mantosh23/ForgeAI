@@ -1,0 +1,60 @@
+{
+  "agent_name": "voltcraft-lab-assistant",
+  "requirements_hash": "d51d15dcda734e48",
+  "retrieval": {
+    "chunk_size": 800,
+    "chunk_overlap": 100,
+    "top_k": 5,
+    "score_threshold": 0.4,
+    "query_rewrite": false
+  },
+  "retrieval_reasoning": [
+    "RETRIEVAL: avg_doc_chars=20354 (>4000) with 6 headings -> chunk_size=800, overlap=100 to keep structured sections whole.",
+    "RETRIEVAL: moderate corpus (2 readable files) -> top_k=5 for cross-document recall.",
+    "RETRIEVAL: score_threshold=0.40 (relaxed for CSV/multi-format row recall)."
+  ],
+  "selected_tools": [
+    "calculator",
+    "csv_lookup"
+  ],
+  "tool_reasons": {
+    "calculator": "The user brief explicitly states the need for calculating costs for multi-SKU kits or replenishment orders.",
+    "csv_lookup": "The user brief explicitly requires performing SKU and bin location lookups and identifying components below their reorder point, which aligns with the structured data in the CSV file."
+  },
+  "tool_quotes": {
+    "calculator": "calculating costs for multi-SKU kits or replenishment orders, including pack counts and buffer allowances.",
+    "csv_lookup": "performing SKU and bin location lookups, identifying components below their reorder point"
+  },
+  "tool_verdicts": {
+    "calculator": {
+      "attached": true,
+      "verdict": "attached_by_quote",
+      "reason": "The user brief explicitly states the need for calculating costs for multi-SKU kits or replenishment orders.",
+      "evidence_quote": "calculating costs for multi-SKU kits or replenishment orders, including pack counts and buffer allowances.",
+      "quote_source": "brief"
+    },
+    "csv_lookup": {
+      "attached": true,
+      "verdict": "attached_by_quote",
+      "reason": "The user brief explicitly requires performing SKU and bin location lookups and identifying components below their reorder point, which aligns with the structured data in the CSV file.",
+      "evidence_quote": "performing SKU and bin location lookups, identifying components below their reorder point",
+      "quote_source": "brief"
+    },
+    "current_date": {
+      "attached": false,
+      "verdict": "not_requested",
+      "reason": "The user brief does not explicitly ask for time-relative date reasoning.",
+      "evidence_quote": "",
+      "quote_source": "none"
+    },
+    "weather": {
+      "attached": false,
+      "verdict": "not_requested",
+      "reason": "The user brief does not explicitly ask for current or live weather conditions.",
+      "evidence_quote": "",
+      "quote_source": "none"
+    }
+  },
+  "rejected_tools": {},
+  "tool_overrides": []
+}

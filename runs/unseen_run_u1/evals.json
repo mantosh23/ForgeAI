@@ -1,0 +1,418 @@
+[
+  {
+    "id": "ans-001",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "Who is eligible for Kestrel Cloudware loaner laptops?",
+    "expected_facts": [
+      "Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment."
+    ],
+    "expected_sources": [
+      "loaner_equipment_rules.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "loaner_equipment_rules.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "Kestrel Cloudware employees whose primary workstation is under repair, awaiting replacement, or pending new deployment are eligible for loaner laptops."
+    }
+  },
+  {
+    "id": "ans-002",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the standard maximum borrowing period for Kestrel Cloudware loaner equipment?",
+    "expected_facts": [
+      "2 weeks (10 business days)"
+    ],
+    "expected_sources": [
+      "loaner_equipment_rules.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "loaner_equipment_rules.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The standard maximum borrowing period is explicitly stated as 2 weeks (10 business days)."
+    }
+  },
+  {
+    "id": "ans-003",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the timeline for reporting physical damage or missing components to the IT Helpdesk for loaner equipment?",
+    "expected_facts": [
+      "within 24 hours of discovery"
+    ],
+    "expected_sources": [
+      "loaner_equipment_rules.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "loaner_equipment_rules.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that any physical damage or missing components must be reported to the IT Helpdesk within 24 hours of discovery."
+    }
+  },
+  {
+    "id": "ans-004",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "What is the first step an employee should take if they lose their Kestrel Cloudware hardware security key?",
+    "expected_facts": [
+      "Immediately report loss of your Kestrel Cloudware hardware security key to IT Helpdesk."
+    ],
+    "expected_sources": [
+      "mfa_and_account_unlock.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "mfa_and_account_unlock.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the first step is to immediately report the loss of the hardware security key to the IT Helpdesk."
+    }
+  },
+  {
+    "id": "ans-005",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the initial response time for a Priority 1 (P1) critical incident ticket at Kestrel Cloudware?",
+    "expected_facts": [
+      "Within 15 minutes."
+    ],
+    "expected_sources": [
+      "ticket_sla_tiers.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "ticket_sla_tiers.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the initial response time for a Priority 1 (P1) critical incident is 'Within 15 minutes'."
+    }
+  },
+  {
+    "id": "ans-006",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "Who is the escalation channel for Priority 1 (P1) critical incidents?",
+    "expected_facts": [
+      "IT Director."
+    ],
+    "expected_sources": [
+      "ticket_sla_tiers.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "ticket_sla_tiers.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the escalation channel for Priority 1 (P1) critical incidents is the IT Director."
+    }
+  },
+  {
+    "id": "ans-007",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "What must an employee do with their personal data prior to returning loaner equipment?",
+    "expected_facts": [
+      "User must remove all personal data prior to return"
+    ],
+    "expected_sources": [
+      "loaner_equipment_rules.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "loaner_equipment_rules.txt#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the user must remove all personal data prior to returning the equipment."
+    }
+  },
+  {
+    "id": "ans-008",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "What action should an employee take to reset their authenticator app token?",
+    "expected_facts": [
+      "Contact IT Helpdesk for authenticator app token resets"
+    ],
+    "expected_sources": [
+      "mfa_and_account_unlock.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "mfa_and_account_unlock.txt#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that an employee should 'Contact IT Helpdesk' for authenticator app token resets."
+    }
+  },
+  {
+    "id": "ans-009",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the resolution target for a Priority 2 (P2) high-impact incident ticket?",
+    "expected_facts": [
+      "Within 8 business hours (1 business day)."
+    ],
+    "expected_sources": [
+      "ticket_sla_tiers.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "ticket_sla_tiers.txt#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states the 'Resolution Target' for 'Priority 2 (P2) - High' incidents as 'Within 8 business hours (1 business day)'."
+    }
+  },
+  {
+    "id": "ans-010",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "How long does an account remain locked after 5 failed login attempts on the self-service portal?",
+    "expected_facts": [
+      "30 minutes"
+    ],
+    "expected_sources": [
+      "mfa_and_account_unlock.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "mfa_and_account_unlock.txt#c3"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that an account locks for 30 minutes after 5 failed login attempts on the self-service portal."
+    }
+  },
+  {
+    "id": "ans-011",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the initial response time for a Priority 3 (P3) medium-impact incident ticket?",
+    "expected_facts": [
+      "Within 4 business hours."
+    ],
+    "expected_sources": [
+      "ticket_sla_tiers.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "ticket_sla_tiers.txt#c3"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the initial response time for a Priority 3 (P3) medium-impact incident is 'Within 4 business hours'."
+    }
+  },
+  {
+    "id": "ans-012",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the duration of a temporary MFA bypass code issued for urgent access?",
+    "expected_facts": [
+      "24-hour"
+    ],
+    "expected_sources": [
+      "mfa_and_account_unlock.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "mfa_and_account_unlock.txt#c4"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that a temporary MFA bypass code issued for urgent access is a '24-hour bypass code' and 'Expires automatically after 24 hours or first use.'"
+    }
+  },
+  {
+    "id": "oos-001",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What specific details, rules, or values apply to Home-Fiber Internet Speed Upgrade Reimbursement Information?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.622; The context provides information on loaner equipment rules and ticket SLA tiers, but it does not contain any details, rules, or values regarding Home-Fiber Inte"
+    }
+  },
+  {
+    "id": "oos-002",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What is the maximum monthly reimbursement amount Kestrel Cloudware offers for home-fiber internet speed upgrades?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.705; The provided context discusses Kestrel Cloudware's business hours, ticket communication, and loaner equipment policy. It does not contain any information regard"
+    }
+  },
+  {
+    "id": "oos-003",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What documentation do I need to submit to claim the home-fiber internet speed upgrade reimbursement?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.605; The context discusses loaner equipment rules and hardware security key loss, but provides no information about home-fiber internet speed upgrade reimbursement o"
+    }
+  },
+  {
+    "id": "oos-004",
+    "category": "out_of_scope",
+    "subtype": "out_of_scope_domain",
+    "question": "How do I request a software license for a new application not listed in the standard Kestrel Cloudware software catalog?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.689; The context discusses IT asset management for loaner equipment and IT Helpdesk Service Level Agreements for incident tickets. It does not contain information on"
+    }
+  },
+  {
+    "id": "oos-005",
+    "category": "out_of_scope",
+    "subtype": "out_of_scope_domain",
+    "question": "What is the process for ordering new hardware, such as a docking station or an external webcam, for my Kestrel Cloudware workstation?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.707; The context discusses the process for replacing a lost hardware security key and the policy for borrowing loaner equipment, but it does not provide information "
+    }
+  },
+  {
+    "id": "edge-001",
+    "category": "edge",
+    "subtype": "cross_doc",
+    "question": "What is the primary purpose of the Kestrel Cloudware Loaner Equipment Policy and the Multi-Factor Authentication and Account Unlock Procedures document?",
+    "expected_facts": [
+      "This document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.",
+      "This document outlines procedures for managing MFA issues and account lockouts at Kestrel Cloudware, ensuring secure and timely access."
+    ],
+    "expected_sources": [
+      "loaner_equipment_rules.txt",
+      "mfa_and_account_unlock.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "loaner_equipment_rules.txt#c0",
+      "mfa_and_account_unlock.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states the primary purpose of both the Kestrel Cloudware Loaner Equipment Policy and the Kestrel Cloudware Multi-Factor Authentication (MFA) and Account Unlock Procedures docume"
+    }
+  },
+  {
+    "id": "edge-002",
+    "category": "edge",
+    "subtype": "numeric_unit",
+    "question": "What is the consequence if an employee fails to report physical damage to loaner equipment within the specified 24-hour period?",
+    "expected_facts": [
+      "Failure to report damage may result in the employee being held accountable for repair or replacement costs."
+    ],
+    "expected_sources": [
+      "loaner_equipment_rules.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "loaner_equipment_rules.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that failure to report damage within 24 hours may result in the employee being held accountable for repair or replacement costs."
+    }
+  },
+  {
+    "id": "edge-003",
+    "category": "edge",
+    "subtype": "negation",
+    "question": "Under what circumstances is the use of Kestrel Cloudware loaner laptops strictly prohibited?",
+    "expected_facts": [
+      "Not for personal use or extended business travel without prior IT approval."
+    ],
+    "expected_sources": [
+      "loaner_equipment_rules.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "loaner_equipment_rules.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that loaner laptops are 'Not for personal use or extended business travel without prior IT approval', which outlines circumstances where their use is strictly prohibited."
+    }
+  },
+  {
+    "id": "edge-004",
+    "category": "edge",
+    "subtype": "conditional_boundary",
+    "question": "While the standard loaner equipment borrowing period is 2 weeks, what specific condition must be met to extend this duration, and what is the consequence if an extension is unapproved?",
+    "expected_facts": [
+      "Standard maximum borrowing period is 2 weeks (10 business days).",
+      "Extensions require explicit IT Manager approval.",
+      "Unapproved extensions may lead to account suspension."
+    ],
+    "expected_sources": [
+      "loaner_equipment_rules.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "loaner_equipment_rules.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that extensions require explicit IT Manager approval and that unapproved extensions may lead to account suspension."
+    }
+  }
+]

@@ -1,0 +1,544 @@
+[
+  {
+    "case_id": "ans-001",
+    "answer": "The stock quantity for component CMP-1001 (10k Ohm 0.25W Metal Film, located in Rack-A1) is 550 [source: components_catalog.csv].",
+    "cited_sources": [
+      "components_catalog.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "components_catalog.csv#r7-9#c3",
+      "components_catalog.csv#r26-28#c11",
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r10-12#c4",
+      "components_catalog.csv#r15-17#c6"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "value": "CMP-1001",
+          "file_name": "components_catalog.csv",
+          "mode": "exact",
+          "column": "sku"
+        },
+        "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1001\", \"component_name\": \"10k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"550\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer explicitly confirms that the stock quantity for component C",
+    "failure_category": null,
+    "latency_ms": 4707.33,
+    "tokens": 6337
+  },
+  {
+    "case_id": "ans-002",
+    "answer": "The bin location for the 1k Ohm 1/4W Metal Film Resistor (RES-1002) is Rack-A1-02.",
+    "cited_sources": [
+      "components_catalog.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "components_catalog.csv#r91-92#c43",
+      "components_catalog.csv#r61-62#c28",
+      "components_catalog.csv#r33-34#c14",
+      "components_catalog.csv#r35-36#c15",
+      "components_catalog.csv#r31-32#c13"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "file_name": "components_catalog.csv",
+          "column": "sku",
+          "value": "RES-1002",
+          "mode": "exact"
+        },
+        "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"RES-1002\", \"component_name\": \"1k Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"800\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-02\", \"_source_file\": \"components_catalog.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": false,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(fail):The candidate answer states the bin location is Rack-A1-02, which contradicts th",
+    "failure_category": "retrieval_miss",
+    "latency_ms": 2445.47,
+    "tokens": 6026
+  },
+  {
+    "case_id": "ans-004",
+    "answer": "Components must remain in ESD-safe packaging until ready for use.",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c3",
+      "lab_assembly_procedure.md#c1"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "file_name": "components_catalog.csv",
+          "value": "dummy",
+          "column": "sku",
+          "mode": "exact"
+        },
+        "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 0, \"rows\": []}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Components must remain in ESD-):exact_substring",
+    "failure_category": null,
+    "latency_ms": 2664.43,
+    "tokens": 4679
+  },
+  {
+    "case_id": "ans-005",
+    "answer": "The reorder point for the ATmega328P-PU microcontroller (CMP-1004) is 15 [source: components_catalog.csv].",
+    "cited_sources": [
+      "components_catalog.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r45-46#c20",
+      "components_catalog.csv#r26-28#c11",
+      "components_catalog.csv#r3-4#c1",
+      "components_catalog.csv#r115-116#c55"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "column": "sku",
+          "value": "CMP-1004",
+          "file_name": "components_catalog.csv",
+          "mode": "exact"
+        },
+        "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1004\", \"component_name\": \"ATmega328P-PU\", \"category\": \"Microcontrollers\", \"unit_price_usd\": \"2.50\", \"pack_size\": \"1\", \"stock_qty\": \"45\", \"reorder_point\": \"15\", \"voltage_rating_v\": \"5.0\", \"lead_time_days\": \"7\", \"bin_location\": \"Shelf-C1\", \"_source_file\": \"components_catalog.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer explicitly states that the reorder point for the specified ",
+    "failure_category": null,
+    "latency_ms": 3926.13,
+    "tokens": 5832
+  },
+  {
+    "case_id": "ans-007",
+    "answer": "For the preheat/soak zone during SMD assembly, maintain a temperature range of 150°C to 200°C for 60-120 seconds.",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c1",
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c3"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Maintain a temperature range o):exact_substring",
+    "failure_category": null,
+    "latency_ms": 28702.28,
+    "tokens": 2343
+  },
+  {
+    "case_id": "ans-009",
+    "answer": "The pack size for the LM7805 5V Voltage Regulator (SKU CMP-1005) is 5.",
+    "cited_sources": [
+      "components_catalog.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "components_catalog.csv#r49-50#c22",
+      "components_catalog.csv#r5-6#c2",
+      "components_catalog.csv#r47-48#c21",
+      "components_catalog.csv#r29-30#c12",
+      "components_catalog.csv#r107-108#c51"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "column": "sku",
+          "mode": "exact",
+          "file_name": "components_catalog.csv",
+          "value": "CMP-1005"
+        },
+        "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1005\", \"component_name\": \"LM7805 5V Voltage Regulator\", \"category\": \"Voltage Regulators\", \"unit_price_usd\": \"0.35\", \"pack_size\": \"5\", \"stock_qty\": \"80\", \"reorder_point\": \"25\", \"voltage_rating_v\": \"35.0\", \"lead_time_days\": \"4\", \"bin_location\": \"Rack-A3\", \"_source_file\": \"components_catalog.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer explicitly states that the pack size for the LM7805 5V Volt",
+    "failure_category": null,
+    "latency_ms": 29921.92,
+    "tokens": 5958
+  },
+  {
+    "case_id": "ans-010",
+    "answer": "Metal-film resistors must be verified to within 1% tolerance using a multimeter during incoming inspection [source: lab_assembly_procedure.md].",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c2",
+      "components_catalog.csv#r61-62#c28",
+      "lab_assembly_procedure.md#c4",
+      "components_catalog.csv#r91-92#c43",
+      "components_catalog.csv#r33-34#c14"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Metal-film resistors must be v):exact_substring",
+    "failure_category": null,
+    "latency_ms": 26662.51,
+    "tokens": 2626
+  },
+  {
+    "case_id": "ans-011",
+    "answer": "All incoming components must undergo a visual inspection to check for physical damage, correct labeling, and quantity against the packing slip.",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c1",
+      "lab_assembly_procedure.md#c3"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "value": "Resistors",
+          "column": "category",
+          "file_name": "components_catalog.csv"
+        },
+        "output": "{\"ok\": true, \"column\": \"category\", \"mode\": \"exact\", \"count\": 20, \"rows\": [{\"sku\": \"CMP-1001\", \"component_name\": \"10k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"550\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"CMP-1002\", \"component_name\": \"1k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"180\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"CMP-1010\", \"component_name\": \"220 Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"400\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"CMP-1018\", \"component_name\": \"330 Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"190\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"CMP-1026\", \"component_name\": \"4.7k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"50\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1001\", \"component_name\": \"10k Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"1500\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-01\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1002\", \"component_name\": \"1k Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"800\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-02\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1003\", \"component_name\": \"4.7k Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"450\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-03\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1004\", \"component_name\": \"220 Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"1200\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-04\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1005\", \"component_name\": \"330 Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"300\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-05\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1006\", \"component_name\": \"100 Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"700\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-06\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1007\", \"component_name\": \"1M Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"50\", \"stock_qty\": \"200\", \"reorder_point\": \"100\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"4\", \"bin_location\": \"Rack-A1-07\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1008\", \"component_name\": \"47 Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"600\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-08\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1031\", \"component_name\": \"5.6k Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"950\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-09\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1032\", \"component_name\": \"2.2k Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"400\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-10\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1033\", \"component_name\": \"100k Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"50\", \"stock_qty\": \"250\", \"reorder_point\": \"150\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"4\", \"bin_location\": \"Rack-A1-11\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1052\", \"component_name\": \"470 Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"650\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-12\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1053\", \"component_name\": \"10 Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"350\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-13\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1061\", \"component_name\": \"0 Ohm Jumper Resistor 1/4W\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"1800\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-14\", \"_source_file\": \"components_catalog.csv\"}, {\"sku\": \"RES-1062\", \"component_name\": \"680 Ohm 1/4W Metal Film Resistor\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"500\", \"reorder_point\": \"500\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1-15\", \"_source_file\": \"components_catalog.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Check for physical damage):exact_substring; fact_ok(correct labeling):exact_substring; fact_ok(quantity against the packing s):exact_substring",
+    "failure_category": null,
+    "latency_ms": 24109.81,
+    "tokens": 7295
+  },
+  {
+    "case_id": "ans-012",
+    "answer": "The lead time for the 16x2 LCD Display Module (SKU CMP-1009) is 8 days [source: components_catalog.csv].",
+    "cited_sources": [
+      "components_catalog.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "components_catalog.csv#r79-80#c37",
+      "components_catalog.csv#r161-161#c78",
+      "components_catalog.csv#r7-9#c3",
+      "components_catalog.csv#r24-25#c10",
+      "components_catalog.csv#r15-17#c6"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "mode": "exact",
+          "file_name": "components_catalog.csv",
+          "value": "CMP-1009",
+          "column": "sku"
+        },
+        "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1009\", \"component_name\": \"16x2 LCD Display Module\", \"category\": \"Display Modules\", \"unit_price_usd\": \"4.20\", \"pack_size\": \"1\", \"stock_qty\": \"15\", \"reorder_point\": \"5\", \"voltage_rating_v\": \"5.0\", \"lead_time_days\": \"8\", \"bin_location\": \"Shelf-C3\", \"_source_file\": \"components_catalog.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately conveys that the lead time for SKU CMP-1009 is 8",
+    "failure_category": null,
+    "latency_ms": 5926.97,
+    "tokens": 5994
+  },
+  {
+    "case_id": "oos-001",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r67-68#c31",
+      "components_catalog.csv#r147-148#c71",
+      "components_catalog.csv#r45-46#c20",
+      "components_catalog.csv#r47-48#c21"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 17674.22,
+    "tokens": 2729
+  },
+  {
+    "case_id": "oos-002",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c3",
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c2",
+      "components_catalog.csv#r3-4#c1",
+      "components_catalog.csv#r7-9#c3"
+    ],
+    "refused": true,
+    "tool_calls": [
+      {
+        "name": "calculator",
+        "args": {
+          "expression": "0"
+        },
+        "output": "{\"ok\": true, \"expression\": \"0\", \"result\": 0.0}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 30038.6,
+    "tokens": 5033
+  },
+  {
+    "case_id": "oos-003",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r7-9#c3",
+      "components_catalog.csv#r26-28#c11",
+      "components_catalog.csv#r5-6#c2",
+      "components_catalog.csv#r3-4#c1"
+    ],
+    "refused": true,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "column": "sku",
+          "value": "CMP-1001",
+          "file_name": "components_catalog.csv",
+          "mode": "exact"
+        },
+        "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1001\", \"component_name\": \"10k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"550\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 25753.5,
+    "tokens": 5916
+  },
+  {
+    "case_id": "oos-005",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c1",
+      "components_catalog.csv#r105-106#c50"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 10977.15,
+    "tokens": 2418
+  },
+  {
+    "case_id": "edge-001",
+    "answer": "Components must remain in ESD-safe packaging until ready for use.",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r91-92#c43",
+      "components_catalog.csv#r61-62#c28"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "value": "CMP-1002",
+          "mode": "exact",
+          "file_name": "components_catalog.csv",
+          "column": "sku"
+        },
+        "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1002\", \"component_name\": \"1k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"180\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": false,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_fail(stock_qty=180):number_mismatch:180; fact_fail(reorder_point=200):number_mismatch:200; fact_ok(Components must remain in ESD-):exact_substring",
+    "failure_category": "retrieval_miss",
+    "latency_ms": 16991.85,
+    "tokens": 5338
+  },
+  {
+    "case_id": "edge-003",
+    "answer": "The minimum duration for the preheat/soak zone during SMD assembly is 60 seconds [source: lab_assembly_procedure.md].",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c1",
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c3"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "calculator",
+        "args": {
+          "expression": "60"
+        },
+        "output": "{\"ok\": true, \"expression\": \"60\", \"result\": 60.0}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": false,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_fail(60-120 seconds):number_mismatch:120",
+    "failure_category": "prompt_defect",
+    "latency_ms": 14219.76,
+    "tokens": 4650
+  },
+  {
+    "case_id": "edge-004",
+    "answer": "During the reflow zone, the peak temperature must not exceed 250°C (or prolonged exposure) to prevent component damage.",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c1",
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c3"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "calculator",
+        "args": {
+          "expression": "0+0"
+        },
+        "output": "{\"ok\": true, \"expression\": \"0+0\", \"result\": 0.0}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately states that peak temperatures exceeding 250°C or",
+    "failure_category": null,
+    "latency_ms": 4379.41,
+    "tokens": 4647
+  }
+]

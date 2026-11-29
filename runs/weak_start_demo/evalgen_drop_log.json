@@ -1,0 +1,76 @@
+{
+  "buckets": {
+    "answerable": {
+      "generated": 12,
+      "kept": 12,
+      "dropped": 0,
+      "regen_rounds_used": 0,
+      "drop_reasons": {},
+      "dropped_details": []
+    },
+    "out_of_scope": {
+      "generated": 5,
+      "kept": 5,
+      "dropped": 0,
+      "regen_rounds_used": 0,
+      "drop_reasons": {},
+      "dropped_details": []
+    },
+    "edge": {
+      "generated": 19,
+      "kept": 9,
+      "dropped": 10,
+      "regen_rounds_used": 0,
+      "drop_reasons": {
+        "duplicate_question": 5,
+        "not_answerable_from_chunk": 5
+      },
+      "dropped_details": [
+        {
+          "question": "What are the parental leave entitlements for primary caregivers and the meal per-diem limits for domestic travel?",
+          "reason": "duplicate_question"
+        },
+        {
+          "question": "What actions are prohibited regarding the use of sick leave days?",
+          "reason": "not_answerable_from_chunk"
+        },
+        {
+          "question": "What is the maximum reimbursement for monthly home broadband internet and what is the one-time home office setup stipend for new full-time employees?",
+          "reason": "duplicate_question"
+        },
+        {
+          "question": "What is the meal per-diem limit for international travel and what is the lodging ceiling in standard locations?",
+          "reason": "duplicate_question"
+        },
+        {
+          "question": "What is the duration of paid parental leave for secondary caregivers and what is the annual wellness stipend?",
+          "reason": "duplicate_question"
+        },
+        {
+          "question": "What is the maximum number of unused PTO days that can be carried over for employees with 0 to 3 years of tenure and what security measures must be followed on Day 1 of onboarding?",
+          "reason": "not_answerable_from_chunk"
+        },
+        {
+          "question": "Under what conditions do carried-over PTO days expire and what is the requirement for reporting compromised passwords?",
+          "reason": "not_answerable_from_chunk"
+        },
+        {
+          "question": "When does the PTO rollover cap NOT apply for employees with 4 or more years of tenure?",
+          "reason": "not_answerable_from_chunk"
+        },
+        {
+          "question": "What is the maximum reimbursement cap for monthly home broadband internet?",
+          "reason": "duplicate_question"
+        },
+        {
+          "question": "Under what conditions does the PTO rollover cap not apply?",
+          "reason": "not_answerable_from_chunk"
+        }
+      ]
+    }
+  },
+  "warnings": [],
+  "total_generated": 36,
+  "total_kept": 26,
+  "total_dropped": 10
+}

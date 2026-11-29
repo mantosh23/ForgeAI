@@ -1,0 +1,71 @@
+{
+  "similarity_threshold": 0.74,
+  "topics": [
+    {
+      "topic": "Incident SLA Tiers",
+      "query": "Kestrel Cloudware incident SLA tiers",
+      "top_score": 0.8485,
+      "retrieved_sources": [
+        "ticket_sla_tiers.txt"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "This document outlines the Service Level Agreements (SLAs) for incident tickets submitted to the Kestrel Cloudware IT Helpdesk. These tiers define initial response times, target resolution windows, and escalation paths based on issue severity.",
+      "explanation": "The retrieved context explicitly outlines the Service Level Agreement Tiers for incident tickets, including specific details for Priority 1 (P1) and Priority 4 (P4) tiers, which directly addresses the requested topic.",
+      "status": "supported"
+    },
+    {
+      "topic": "Multi-Factor Authentication (MFA) Procedures",
+      "query": "Kestrel Cloudware MFA procedures OR IT Helpdesk multi-factor authentication setup OR MFA troubleshooting",
+      "top_score": 0.8119,
+      "retrieved_sources": [
+        "mfa_and_account_unlock.txt"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Kestrel Cloudware Multi-Factor Authentication (MFA) and Account Unlock Procedures This document outlines procedures for managing MFA issues and account lockouts at Kestrel Cloudware, ensuring secure and timely access.",
+      "explanation": "The retrieved context explicitly states it outlines 'procedures for managing MFA issues' and provides specific procedures for temporary MFA bypass codes, hardware security key loss, and MFA token resets, directly addressing the requested topic of MFA procedures.",
+      "status": "supported"
+    },
+    {
+      "topic": "Account Unlock Procedures",
+      "query": "Kestrel Cloudware account unlock procedure OR IT Helpdesk user account lockout resolution",
+      "top_score": 0.8151,
+      "retrieved_sources": [
+        "mfa_and_account_unlock.txt"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "[1] Kestrel Cloudware Multi-Factor Authentication (MFA) and Account Unlock Procedures. This document outlines procedures for managing MFA issues and account lockouts at Kestrel Cloudware, ensuring secure and timely access. [4] - Self-Service Portal Lockouts: Action: Account locks for 30 minutes after 5 failed login attempts on the portal. Resolution: Wait 30 minutes, or contact IT Helpdesk for immediate unlock. Verification: IT verifies identity before unlocking.",
+      "explanation": "The retrieved context explicitly mentions 'Account Unlock Procedures' in the title of document [1] and document [4] details the specific procedure for 'Self-Service Portal Lockouts', including actions for resolution and verification steps.",
+      "status": "supported"
+    },
+    {
+      "topic": "Loaner Equipment Rules",
+      "query": "Kestrel Cloudware loaner equipment rules OR IT Helpdesk temporary equipment policy OR loaner device guidelines",
+      "top_score": 0.8606,
+      "retrieved_sources": [
+        "loaner_equipment_rules.txt"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Kestrel Cloudware Loaner Equipment Policy This document outlines the policy for borrowing short-term loaner equipment from Kestrel Cloudware IT, ensuring proper use and accountability.",
+      "explanation": "The retrieved documents explicitly detail the Kestrel Cloudware Loaner Equipment Policy, including eligibility, return requirements, borrowing duration, and damage reporting, which directly address the rules governing loaner equipment.",
+      "status": "supported"
+    },
+    {
+      "topic": "Home-Fiber Internet Speed Upgrade Reimbursement Information",
+      "query": "Kestrel Cloudware home-fiber internet reimbursement policy OR remote employee internet upgrade benefits",
+      "top_score": 0.7223,
+      "retrieved_sources": [
+        "loaner_equipment_rules.txt",
+        "ticket_sla_tiers.txt",
+        "mfa_and_account_unlock.txt"
+      ],
+      "llm_verdict": "no",
+      "quoted_evidence": "Kestrel Cloudware Loaner Equipment Policy",
+      "explanation": "The retrieved documents discuss loaner equipment, IT asset management, ticket resolution times, and MFA bypass codes. There is no information regarding home-fiber internet speed upgrade reimbursements for remote employees.",
+      "status": "ungrounded"
+    }
+  ],
+  "supported_count": 4,
+  "partial_count": 0,
+  "ungrounded_count": 1,
+  "all_ungrounded": false
+}

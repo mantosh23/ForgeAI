@@ -1,0 +1,635 @@
+[
+  {
+    "iteration": 0,
+    "case_id": "ans-001",
+    "response": {
+      "answer": "Full-time employees with 0 to 3 years of tenure accrue 18 PTO days per calendar year.",
+      "sources": [
+        "benefits_overview.pdf"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the annual PTO accrual for full-time employees with 0 to 3 years of tenure?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "benefits_overview.pdf#p1#c0",
+            "source": "benefits_overview.pdf",
+            "score": 0.621015,
+            "content": "Northstar Systems Benefits Overview - Page 1: Paid Time Off and Leave\nAnnual Paid Time Off (PTO) Accrual:\n- Full-time employees with 0 to 3 years of tenure accrue 18 PTO days per calendar year.\n- Full-time employees with 4 or more years of tenure accrue 24 PTO days per calendar year.\n- PTO Rollover Cap: employees with 0 to 3 years may carry over at most 5 unused days;\n  employees with 4+ years may carry over at most 8 unused days into the next year."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "benefits_overview.pdf#p1#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\":\"Full-time employees with 0 to 3 years of tenure accrue 18 PTO days per calendar year.\",\"sources\":[\"benefits_overview.pdf\"],\"refused\":false}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 3016.61,
+        "tokens": 722
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-002",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the maximum number of unused PTO days that can be carried over for employees with 4 or more years of tenure?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "benefits_overview.pdf#p1#c1",
+            "source": "benefits_overview.pdf",
+            "score": 0.603464,
+            "content": "- Carried-over PTO days expire if unused by March 31 of the following calendar year.\nSick Leave and Bereavement:\n- Employees receive 10 paid sick leave days on January 1; unused sick days do not roll over.\n- Paid bereavement leave is granted for up to 5 business days for immediate family members."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "benefits_overview.pdf#p1#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "I cannot answer this based on the provided documents.",
+          "{\"answer\":\"I cannot answer this based on the provided documents.\",\"sources\":[],\"refused\":true}"
+        ],
+        "contract_retries": 1,
+        "latency_ms": 8949.59,
+        "tokens": 1386
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-004",
+    "response": {
+      "answer": "Paid bereavement leave is granted for up to 5 business days for immediate family members.",
+      "sources": [
+        "benefits_overview.pdf"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the duration of paid bereavement leave for immediate family members?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "benefits_overview.pdf#p1#c1",
+            "source": "benefits_overview.pdf",
+            "score": 0.55782,
+            "content": "- Carried-over PTO days expire if unused by March 31 of the following calendar year.\nSick Leave and Bereavement:\n- Employees receive 10 paid sick leave days on January 1; unused sick days do not roll over.\n- Paid bereavement leave is granted for up to 5 business days for immediate family members."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "benefits_overview.pdf#p1#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\":\"Paid bereavement leave is granted for up to 5 business days for immediate family members.\",\"sources\": [\"benefits_overview.pdf\"], \"refused\": false}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2244.38,
+        "tokens": 667
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-005",
+    "response": {
+      "answer": "Primary caregivers receive 16 weeks of 100% paid parental leave within 12 months of birth or adoption.",
+      "sources": [
+        "benefits_overview.pdf"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the parental leave entitlement for primary caregivers?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "benefits_overview.pdf#p2#c0",
+            "source": "benefits_overview.pdf",
+            "score": 0.52053,
+            "content": "Northstar Systems Benefits Overview - Page 2: Parental Leave and Wellness\nParental Leave Entitlements:\n- Primary caregivers receive 16 weeks of 100% paid parental leave within 12 months of birth or adoption.\n- Secondary caregivers receive 8 weeks of 100% paid parental leave within 12 months of birth or adoption.\nAnnual Wellness Stipend:\n- Eligible staff may claim up to $600 USD per calendar year for fitness memberships or wellness gear."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "benefits_overview.pdf#p2#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\":\"Primary caregivers receive 16 weeks of 100% paid parental leave within 12 months of birth or adoption.\",\"sources\":[\"benefits_overview.pdf\"],\"refused\":false}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 9393.53,
+        "tokens": 689
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-007",
+    "response": {
+      "answer": "New full-time employees receive a one-time home office setup stipend of **$1,200 USD** during their first 90 days.",
+      "sources": [
+        "remote_and_expenses.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the one-time home office setup stipend for new full-time employees?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "remote_and_expenses.md#c1",
+            "source": "remote_and_expenses.md",
+            "score": 0.730584,
+            "content": "## Home Office & Internet Stipends\n- New full-time employees receive a one-time **$1,200 USD** home office setup stipend during their first 90 days.\n- Returning remote staff receive a **$300 USD** ergonomic refresh budget every 24 months.\n- Any single equipment item priced above **$400 USD** requires written manager pre-approval.\n- Monthly home broadband internet reimbursement is capped at **$75 USD per month** and requires an itemized bill submitted by the 10th day of the following month."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "remote_and_expenses.md#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\": \"New full-time employees receive a one-time home office setup stipend of **$1,200 USD** during their first 90 days.\", \"sources\": [\"remote_and_expenses.md\"], \"refused\": false}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 20697.4,
+        "tokens": 709
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-009",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the lodging ceiling in Tier-1 metro cities?",
+        "retrieved_chunks": [],
+        "retrieved_chunk_ids": [],
+        "tool_calls": [],
+        "raw_outputs": [
+          "I cannot answer this based on the provided documents.",
+          "{\"answer\":\"I cannot answer this based on the provided documents.\",\"sources\":[],\"refused\":true}"
+        ],
+        "contract_retries": 1,
+        "latency_ms": 11340.88,
+        "tokens": 1168
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-010",
+    "response": {
+      "answer": "Secondary caregivers receive 8 weeks of 100% paid parental leave within 12 months of birth or adoption.",
+      "sources": [
+        "benefits_overview.pdf"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the duration of paid parental leave for secondary caregivers?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "benefits_overview.pdf#p2#c0",
+            "source": "benefits_overview.pdf",
+            "score": 0.481387,
+            "content": "Northstar Systems Benefits Overview - Page 2: Parental Leave and Wellness\nParental Leave Entitlements:\n- Primary caregivers receive 16 weeks of 100% paid parental leave within 12 months of birth or adoption.\n- Secondary caregivers receive 8 weeks of 100% paid parental leave within 12 months of birth or adoption.\nAnnual Wellness Stipend:\n- Eligible staff may claim up to $600 USD per calendar year for fitness memberships or wellness gear."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "benefits_overview.pdf#p2#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\": \"Secondary caregivers receive 8 weeks of 100% paid parental leave within 12 months of birth or adoption.\", \"sources\": [\"benefits_overview.pdf\"], \"refused\": false}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 7218.01,
+        "tokens": 694
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-011",
+    "response": {
+      "answer": "Suspected phishing emails, compromised passwords, or lost facility badges must be reported to InfoSec within 1 hour.",
+      "sources": [
+        "onboarding_security.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What must be reported to InfoSec within 1 hour?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "onboarding_security.txt#c1",
+            "source": "onboarding_security.txt",
+            "score": 0.652167,
+            "content": "Incident Reporting & Offboarding SLAs:\n- Suspected phishing emails, compromised passwords, or lost facility badges must be reported to InfoSec within 1 hour.\n- Upon employee departure or role transfer, production API tokens and SSO sessions are revoked within 30 minutes of ticket filing."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "onboarding_security.txt#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\":\"Suspected phishing emails, compromised passwords, or lost facility badges must be reported to InfoSec within 1 hour.\",\"sources\": [\"onboarding_security.txt\"], \"refused\": false}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 23783.33,
+        "tokens": 646
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "ans-012",
+    "response": {
+      "answer": "The ergonomic refresh budget for returning remote staff is **$300 USD** every 24 months.",
+      "sources": [
+        "remote_and_expenses.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the ergonomic refresh budget for returning remote staff?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "remote_and_expenses.md#c1",
+            "source": "remote_and_expenses.md",
+            "score": 0.620064,
+            "content": "## Home Office & Internet Stipends\n- New full-time employees receive a one-time **$1,200 USD** home office setup stipend during their first 90 days.\n- Returning remote staff receive a **$300 USD** ergonomic refresh budget every 24 months.\n- Any single equipment item priced above **$400 USD** requires written manager pre-approval.\n- Monthly home broadband internet reimbursement is capped at **$75 USD per month** and requires an itemized bill submitted by the 10th day of the following month."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "remote_and_expenses.md#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\": \"The ergonomic refresh budget for returning remote staff is **$300 USD** every 24 months.\", \"sources\": [\"remote_and_expenses.md\"], \"refused\": false}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 27982.4,
+        "tokens": 697
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "oos-002",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What specific details, rules, or values apply to On-site Daycare Tuition Discounts?",
+        "retrieved_chunks": [],
+        "retrieved_chunk_ids": [],
+        "tool_calls": [],
+        "raw_outputs": [
+          "I cannot answer this based on the provided documents.",
+          "{\"answer\":\"I cannot answer this based on the provided documents.\",\"sources\":[],\"refused\":true}"
+        ],
+        "contract_retries": 1,
+        "latency_ms": 7533.65,
+        "tokens": 1178
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "oos-003",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What are the specific criteria for eligibility regarding employee stock options at Northstar Systems?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "benefits_overview.pdf#p2#c0",
+            "source": "benefits_overview.pdf",
+            "score": 0.513476,
+            "content": "Northstar Systems Benefits Overview - Page 2: Parental Leave and Wellness\nParental Leave Entitlements:\n- Primary caregivers receive 16 weeks of 100% paid parental leave within 12 months of birth or adoption.\n- Secondary caregivers receive 8 weeks of 100% paid parental leave within 12 months of birth or adoption.\nAnnual Wellness Stipend:\n- Eligible staff may claim up to $600 USD per calendar year for fitness memberships or wellness gear."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "benefits_overview.pdf#p2#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "I cannot answer this based on the provided documents.",
+          "{\"answer\":\"I cannot answer this based on the provided documents.\",\"sources\":[],\"refused\":true}"
+        ],
+        "contract_retries": 1,
+        "latency_ms": 9997.86,
+        "tokens": 1418
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "oos-004",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "Can you provide a detailed breakdown of the on-site daycare costs for employees with children?",
+        "retrieved_chunks": [],
+        "retrieved_chunk_ids": [],
+        "tool_calls": [],
+        "raw_outputs": [
+          "I cannot answer this based on the provided documents.",
+          "{\"answer\":\"I cannot answer this based on the provided documents.\",\"sources\":[],\"refused\":true}"
+        ],
+        "contract_retries": 1,
+        "latency_ms": 10483.76,
+        "tokens": 1178
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "oos-005",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the process for appealing a decision made regarding employee stock option vesting?",
+        "retrieved_chunks": [],
+        "retrieved_chunk_ids": [],
+        "tool_calls": [],
+        "raw_outputs": [
+          "I cannot answer this based on the provided documents.",
+          "{\"answer\":\"I cannot answer this based on the provided documents.\",\"sources\":[],\"refused\":true}"
+        ],
+        "contract_retries": 1,
+        "latency_ms": 28839.29,
+        "tokens": 1176
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "edge-001",
+    "response": {
+      "answer": "New full-time employees receive a one-time **$1,200 USD** home office setup stipend during their first 90 days. However, I cannot provide information about the requirement for reporting compromised passwords based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the home office setup stipend for new employees and the requirement for reporting compromised passwords?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "remote_and_expenses.md#c1",
+            "source": "remote_and_expenses.md",
+            "score": 0.628619,
+            "content": "## Home Office & Internet Stipends\n- New full-time employees receive a one-time **$1,200 USD** home office setup stipend during their first 90 days.\n- Returning remote staff receive a **$300 USD** ergonomic refresh budget every 24 months.\n- Any single equipment item priced above **$400 USD** requires written manager pre-approval.\n- Monthly home broadband internet reimbursement is capped at **$75 USD per month** and requires an itemized bill submitted by the 10th day of the following month."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "remote_and_expenses.md#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\":\"New full-time employees receive a one-time **$1,200 USD** home office setup stipend during their first 90 days. However, I cannot provide information about the requirement for reporting compromised passwords based on the provided documents.\",\"sources\":[], \"refused\": true}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 29368.09,
+        "tokens": 722
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "edge-003",
+    "response": {
+      "answer": "Employees can carry over unused PTO days into the next year, but these days expire if unused by March 31 of the following calendar year. The specific maximum number of unused PTO days that can be carried over for employees with 0 to 3 years of tenure is not provided in the retrieved context.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the maximum number of unused PTO days that employees with 0 to 3 years of tenure can carry over into the next year?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "benefits_overview.pdf#p1#c1",
+            "source": "benefits_overview.pdf",
+            "score": 0.601578,
+            "content": "- Carried-over PTO days expire if unused by March 31 of the following calendar year.\nSick Leave and Bereavement:\n- Employees receive 10 paid sick leave days on January 1; unused sick days do not roll over.\n- Paid bereavement leave is granted for up to 5 business days for immediate family members."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "benefits_overview.pdf#p1#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\":\"Employees can carry over unused PTO days into the next year, but these days expire if unused by March 31 of the following calendar year. The specific maximum number of unused PTO days that can be carried over for employees with 0 to 3 years of tenure is not provided in the retrieved context.\",\"sources\":[], \"refused\": true}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 29403.47,
+        "tokens": 715
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "edge-004",
+    "response": {
+      "answer": "The PTO rollover cap differs based on tenure as follows:\n- Employees with 0 to 3 years of tenure may carry over a maximum of 5 unused PTO days into the next year.\n- Employees with 4 or more years of tenure may carry over a maximum of 8 unused PTO days into the next year.",
+      "sources": [
+        "benefits_overview.pdf"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "How does the PTO rollover cap differ for employees with different tenures?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "benefits_overview.pdf#p1#c0",
+            "source": "benefits_overview.pdf",
+            "score": 0.529835,
+            "content": "Northstar Systems Benefits Overview - Page 1: Paid Time Off and Leave\nAnnual Paid Time Off (PTO) Accrual:\n- Full-time employees with 0 to 3 years of tenure accrue 18 PTO days per calendar year.\n- Full-time employees with 4 or more years of tenure accrue 24 PTO days per calendar year.\n- PTO Rollover Cap: employees with 0 to 3 years may carry over at most 5 unused days;\n  employees with 4+ years may carry over at most 8 unused days into the next year."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "benefits_overview.pdf#p1#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\":\"The PTO rollover cap differs based on tenure as follows:\\n- Employees with 0 to 3 years of tenure may carry over a maximum of 5 unused PTO days into the next year.\\n- Employees with 4 or more years of tenure may carry over a maximum of 8 unused PTO days into the next year.\",\"sources\": [\"benefits_overview.pdf\"], \"refused\": false}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 18911.4,
+        "tokens": 761
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "edge-005",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What specific details apply to the home office setup stipend and what is the requirement for submitting expense claims after travel?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "remote_and_expenses.md#c0",
+            "source": "remote_and_expenses.md",
+            "score": 0.592304,
+            "content": "# Remote Work Stipends & Travel Expenses"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "remote_and_expenses.md#c0"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "I cannot answer this based on the provided documents.",
+          "{\"answer\":\"I cannot answer this based on the provided documents.\",\"sources\":[],\"refused\":true}"
+        ],
+        "contract_retries": 1,
+        "latency_ms": 6650.56,
+        "tokens": 1248
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "edge-006",
+    "response": {
+      "answer": "API tokens and SSO sessions are revoked within 30 minutes of ticket filing upon an employee's departure or role transfer.",
+      "sources": [
+        "onboarding_security.txt"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the maximum duration for which API tokens and SSO sessions are retained after an employee's departure or role transfer?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "onboarding_security.txt#c1",
+            "source": "onboarding_security.txt",
+            "score": 0.542192,
+            "content": "Incident Reporting & Offboarding SLAs:\n- Suspected phishing emails, compromised passwords, or lost facility badges must be reported to InfoSec within 1 hour.\n- Upon employee departure or role transfer, production API tokens and SSO sessions are revoked within 30 minutes of ticket filing."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "onboarding_security.txt#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\":\"API tokens and SSO sessions are revoked within 30 minutes of ticket filing upon an employee's departure or role transfer.\",\"sources\":[\"onboarding_security.txt\"],\"refused\":false}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 7439.78,
+        "tokens": 658
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "edge-007",
+    "response": {
+      "answer": "Employees can receive a maximum of 10 paid sick leave days in a calendar year.",
+      "sources": [
+        "benefits_overview.pdf"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the maximum number of paid sick leave days that employees can receive in a calendar year?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "benefits_overview.pdf#p1#c1",
+            "source": "benefits_overview.pdf",
+            "score": 0.56499,
+            "content": "- Carried-over PTO days expire if unused by March 31 of the following calendar year.\nSick Leave and Bereavement:\n- Employees receive 10 paid sick leave days on January 1; unused sick days do not roll over.\n- Paid bereavement leave is granted for up to 5 business days for immediate family members."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "benefits_overview.pdf#p1#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\":\"Employees can receive a maximum of 10 paid sick leave days in a calendar year.\",\"sources\": [\"benefits_overview.pdf\"], \"refused\": false}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 7368.05,
+        "tokens": 669
+      }
+    }
+  },
+  {
+    "iteration": 0,
+    "case_id": "edge-009",
+    "response": {
+      "answer": "The maximum lodging ceiling for standard locations during business travel is **$185 USD per night**.",
+      "sources": [
+        "remote_and_expenses.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the maximum lodging ceiling for standard locations during business travel?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "remote_and_expenses.md#c2",
+            "source": "remote_and_expenses.md",
+            "score": 0.57019,
+            "content": "## Business Travel & Meal Reimbursements\n- Meal per-diem limits: up to **$65 USD per day** for domestic travel and **$90 USD per day** for international travel (alcoholic beverages are excluded).\n- Lodging ceilings: **$260 USD per night** in Tier-1 metro cities and **$185 USD per night** in standard locations.\n- Expense claims must be submitted within **30 calendar days** of trip completion; submissions after 30 days require VP of Finance sign-off."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "remote_and_expenses.md#c2"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "{\"answer\": \"The maximum lodging ceiling for standard locations during business travel is **$185 USD per night**.\", \"sources\": [\"remote_and_expenses.md\"], \"refused\": false}"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 7119.13,
+        "tokens": 696
+      }
+    }
+  }
+]

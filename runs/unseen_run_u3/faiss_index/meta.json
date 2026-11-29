@@ -1,0 +1,10 @@
+{
+  "warnings": [],
+  "docs_root": "examples/u3_electronics_component_kit/docs",
+  "csv_paths": [
+    "components_catalog.csv"
+  ],
+  "chunk_size": 800,
+  "chunk_overlap": 100,
+  "has_index": true
+}

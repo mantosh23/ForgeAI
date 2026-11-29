@@ -1,0 +1,414 @@
+[
+  {
+    "case_id": "ans-001",
+    "answer": "The MetroGrid SmartFare Card serves as your key to convenient travel by allowing you to tap on and off at stations, with fares being automatically calculated based on the zones traveled.",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p1#c0",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p2#c0",
+      "refund_and_dispute_addendum.md#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Your key to convenient travel.):fuzzy_match:96.7; fact_ok(Tap on and off at stations.):fuzzy_match:96.3; fact_ok(Fares are automatically calcul):fuzzy_match:88.5",
+    "failure_category": null,
+    "latency_ms": 954.33,
+    "tokens": 1699
+  },
+  {
+    "case_id": "ans-002",
+    "answer": "If your MetroGrid SmartFare Card is registered and lost or stolen, it can be replaced for a 5.00 USD replacement fee, and the remaining balance can be transferred to a new card.",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p3#c0",
+      "refund_and_dispute_addendum.md#c2",
+      "fare_and_pass_guide.pdf#p1#c0",
+      "fare_and_pass_guide.pdf#p3#c1",
+      "fare_and_pass_guide.pdf#p2#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately states that replacing a registered lost MetroGri",
+    "failure_category": null,
+    "latency_ms": 1456.41,
+    "tokens": 1730
+  },
+  {
+    "case_id": "ans-004",
+    "answer": "The MetroGrid transit system is comprised of 3 zones.",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p1#c0",
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "fare_and_pass_guide.pdf#p1#c1",
+      "fare_and_pass_guide.pdf#p2#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately confirms that the MetroGrid transit system consi",
+    "failure_category": null,
+    "latency_ms": 1147.11,
+    "tokens": 1774
+  },
+  {
+    "case_id": "ans-005",
+    "answer": "The daily cap for travel within Zone 1 is $7.50 USD [source: fare_and_pass_guide.pdf].",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p1#c1",
+      "station_kiosk_notes.txt#c1",
+      "fare_and_pass_guide.pdf#p1#c2",
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p1#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(7.50):exact_substring",
+    "failure_category": null,
+    "latency_ms": 2353.07,
+    "tokens": 1702
+  },
+  {
+    "case_id": "ans-007",
+    "answer": "Riders can dispute incorrect charges on their GridPass Token within 30 days of the transaction.",
+    "cited_sources": [
+      "refund_and_dispute_addendum.md"
+    ],
+    "retrieved_chunk_ids": [
+      "refund_and_dispute_addendum.md#c1",
+      "refund_and_dispute_addendum.md#c2",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p3#c1",
+      "refund_and_dispute_addendum.md#c3"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(within 30 days of the transact):exact_substring",
+    "failure_category": null,
+    "latency_ms": 15461.03,
+    "tokens": 1573
+  },
+  {
+    "case_id": "ans-009",
+    "answer": "An Inter-Zone Transfer requires adding 1.00 per zone crossed.",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p1#c2",
+      "fare_and_pass_guide.pdf#p1#c1",
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p1#c0",
+      "fare_and_pass_guide.pdf#p3#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "both",
+    "judge_notes": "fact_ok(Add 1.00 per zone crossed.):fuzzy_match:93.9",
+    "failure_category": null,
+    "latency_ms": 15043.75,
+    "tokens": 1717
+  },
+  {
+    "case_id": "ans-010",
+    "answer": "Peak surcharges apply during 6 AM - 9 AM and 4 PM - 7 PM on weekdays.",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf#p1#c2",
+      "station_kiosk_notes.txt#c1"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p1#c2",
+      "station_kiosk_notes.txt#c1",
+      "fare_and_pass_guide.pdf#p1#c1",
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p2#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": false,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(6 AM - 9 AM and 4 PM - 7 PM on):exact_substring; hallucinated_citation:fare_and_pass_guide.pdf#p1#c2",
+    "failure_category": "hallucination",
+    "latency_ms": 14875.85,
+    "tokens": 1672
+  },
+  {
+    "case_id": "ans-011",
+    "answer": "All refund requests are subject to a $10.00 administrative fee (or processing fee).",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf",
+      "refund_and_dispute_addendum.md",
+      "station_kiosk_notes.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p3#c1",
+      "refund_and_dispute_addendum.md#c0",
+      "refund_and_dispute_addendum.md#c2",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "station_kiosk_notes.txt#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok($10.00 administrative fee.):fuzzy_match:96.6",
+    "failure_category": null,
+    "latency_ms": 13836.01,
+    "tokens": 1614
+  },
+  {
+    "case_id": "ans-012",
+    "answer": "Monthly Unlimited Pass refunds (also referred to as 30-Day Commuter Badge / Commuter Flex Pass) are only eligible within 5 calendar days of purchase and only when 0 rides have been recorded (superseding previous documentation allowing up to 7 days and fewer than 3 rides) [source: station_kiosk_notes.txt, fare_and_pass_guide.pdf, refund_and_dispute_addendum.md]. All refund requests are subject to a $10.00 administrative/processing fee [source: station_kiosk_notes.txt, fare_and_pass_guide.pdf, refund_and_dispute_addendum.md]. Refunds are processed back to the original payment method [source: fare_and_pass_guide.pdf, refund_and_dispute_addendum.md], and requests must be submitted in writing to MetroGrid Customer Service [source: fare_and_pass_guide.pdf].",
+    "cited_sources": [
+      "station_kiosk_notes.txt",
+      "fare_and_pass_guide.pdf",
+      "refund_and_dispute_addendum.md"
+    ],
+    "retrieved_chunk_ids": [
+      "station_kiosk_notes.txt#c2",
+      "fare_and_pass_guide.pdf#p3#c1",
+      "refund_and_dispute_addendum.md#c3",
+      "refund_and_dispute_addendum.md#c2",
+      "fare_and_pass_guide.pdf#p3#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": false,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(fail):The expected fact states that refunds are only possible within 7 days of purchas; fact_llm(fail):The candidate answer states that a refund is only eligible when 0 rides have bee; fact_llm(ok):The candidate answer explicitly states that all refund requests, including those",
+    "failure_category": "prompt_defect",
+    "latency_ms": 2285.9,
+    "tokens": 1855
+  },
+  {
+    "case_id": "oos-001",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p2#c1",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p2#c0",
+      "fare_and_pass_guide.pdf#p1#c0",
+      "fare_and_pass_guide.pdf#p3#c0"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 1776.17,
+    "tokens": 1661
+  },
+  {
+    "case_id": "oos-002",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p1#c0",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "fare_and_pass_guide.pdf#p3#c1"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 1639.12,
+    "tokens": 1603
+  },
+  {
+    "case_id": "oos-003",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p2#c2",
+      "fare_and_pass_guide.pdf#p1#c0",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "refund_and_dispute_addendum.md#c0"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 1556.07,
+    "tokens": 1589
+  },
+  {
+    "case_id": "oos-005",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p1#c0",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "fare_and_pass_guide.pdf#p2#c2"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 1306.78,
+    "tokens": 1583
+  },
+  {
+    "case_id": "edge-001",
+    "answer": "The effective date of the MetroGrid Fare & Pass Guide is January 1, 2024 [source: fare_and_pass_guide.pdf]. The primary purpose of the MetroGrid Customer Service Addendum is to clarify recent updates to refund and dispute processes [source: refund_and_dispute_addendum.md].",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf",
+      "refund_and_dispute_addendum.md"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p1#c0",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "fare_and_pass_guide.pdf#p2#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer explicitly states that the effective date is January 1, 202; fact_llm(ok):The candidate answer explicitly states that the primary purpose of the MetroGrid",
+    "failure_category": null,
+    "latency_ms": 1373.29,
+    "tokens": 1766
+  },
+  {
+    "case_id": "edge-003",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p3#c0",
+      "fare_and_pass_guide.pdf#p3#c1",
+      "refund_and_dispute_addendum.md#c2",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p1#c0"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": false,
+      "correct": false,
+      "refusal_ok": false
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "wrong_refusal: refused an answerable question.",
+    "failure_category": "wrong_refusal",
+    "latency_ms": 1372.88,
+    "tokens": 1593
+  },
+  {
+    "case_id": "edge-004",
+    "answer": "A lost MetroGrid SmartFare Card can be replaced if it is a registered card; you must report it immediately to customer service, and the remaining balance will be transferred to a new card for a 5.00 USD replacement fee. If the card is unregistered, it cannot be replaced or refunded.",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p3#c0",
+      "refund_and_dispute_addendum.md#c2",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p3#c1",
+      "fare_and_pass_guide.pdf#p1#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer explicitly confirms that a lost card can be replaced if it ; fact_llm(ok):The candidate answer states that an unregistered card cannot be replaced or refu",
+    "failure_category": null,
+    "latency_ms": 1390.25,
+    "tokens": 1669
+  }
+]

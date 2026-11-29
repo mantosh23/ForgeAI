@@ -1,0 +1,19 @@
+{
+  "stop_reason": "Early stop after 2 consecutive non-improving iterations.",
+  "rejected_patch_memory": [
+    {
+      "iteration": 1,
+      "category": "retrieval_miss",
+      "target": "retrieval.top_k",
+      "patch_type": "retrieval",
+      "normalized_diff": "top_k=8",
+      "diff_hash": "7db133982a74b04a",
+      "failures_addressed": [
+        "ans-002",
+        "edge-001",
+        "edge-003"
+      ]
+    }
+  ],
+  "repeat_detected_count": 0
+}

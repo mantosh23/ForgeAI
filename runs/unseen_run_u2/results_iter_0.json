@@ -1,0 +1,411 @@
+[
+  {
+    "case_id": "ans-001",
+    "answer": "The MetroGrid SmartFare Card serves as your key to convenient travel on the network. Riders tap on and off at stations, and fares are automatically calculated based on zones traveled.",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p1#c0",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p2#c0",
+      "refund_and_dispute_addendum.md#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Your key to convenient travel.):fuzzy_match:96.7; fact_ok(Tap on and off at stations.):fuzzy_match:96.3; fact_ok(Fares are automatically calcul):exact_substring",
+    "failure_category": null,
+    "latency_ms": 7129.25,
+    "tokens": 1655
+  },
+  {
+    "case_id": "ans-002",
+    "answer": "If your MetroGrid SmartFare Card is registered and lost or stolen, it can be replaced for a 5.00 USD replacement fee.",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p3#c0",
+      "refund_and_dispute_addendum.md#c2",
+      "fare_and_pass_guide.pdf#p1#c0",
+      "fare_and_pass_guide.pdf#p3#c1",
+      "fare_and_pass_guide.pdf#p2#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately states that replacing a registered lost MetroGri",
+    "failure_category": null,
+    "latency_ms": 4905.23,
+    "tokens": 1674
+  },
+  {
+    "case_id": "ans-004",
+    "answer": "The MetroGrid transit system is divided into 3 zones [source: fare_and_pass_guide.pdf].",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p1#c0",
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "fare_and_pass_guide.pdf#p1#c1",
+      "fare_and_pass_guide.pdf#p2#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Our system is divided into 3 z):fuzzy_match:88.6",
+    "failure_category": null,
+    "latency_ms": 2815.99,
+    "tokens": 1738
+  },
+  {
+    "case_id": "ans-005",
+    "answer": "The daily cap for travel within Zone 1 is 7.50 USD [source: fare_and_pass_guide.pdf].",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p1#c1",
+      "station_kiosk_notes.txt#c1",
+      "fare_and_pass_guide.pdf#p1#c2",
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p1#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(7.50):exact_substring",
+    "failure_category": null,
+    "latency_ms": 5468.48,
+    "tokens": 1658
+  },
+  {
+    "case_id": "ans-007",
+    "answer": "Riders can dispute incorrect charges on their GridPass Token within 30 days of the transaction.",
+    "cited_sources": [
+      "refund_and_dispute_addendum.md"
+    ],
+    "retrieved_chunk_ids": [
+      "refund_and_dispute_addendum.md#c1",
+      "refund_and_dispute_addendum.md#c2",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p3#c1",
+      "refund_and_dispute_addendum.md#c3"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(within 30 days of the transact):exact_substring",
+    "failure_category": null,
+    "latency_ms": 5927.85,
+    "tokens": 1529
+  },
+  {
+    "case_id": "ans-009",
+    "answer": "An Inter-Zone Transfer requires adding 1.00 USD per zone crossed.",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p1#c2",
+      "fare_and_pass_guide.pdf#p1#c1",
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p1#c0",
+      "fare_and_pass_guide.pdf#p3#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Add 1.00 per zone crossed.):fuzzy_match:84.6",
+    "failure_category": null,
+    "latency_ms": 4340.4,
+    "tokens": 1674
+  },
+  {
+    "case_id": "ans-010",
+    "answer": "Peak surcharges apply during 6 AM - 9 AM and 4 PM - 7 PM on weekdays.",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf",
+      "station_kiosk_notes.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p1#c2",
+      "station_kiosk_notes.txt#c1",
+      "fare_and_pass_guide.pdf#p1#c1",
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p2#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(6 AM - 9 AM and 4 PM - 7 PM on):exact_substring",
+    "failure_category": null,
+    "latency_ms": 6399.66,
+    "tokens": 1619
+  },
+  {
+    "case_id": "ans-011",
+    "answer": "A $10.00 administrative fee (or 10.00 USD processing fee) applies to all refund requests.",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf",
+      "refund_and_dispute_addendum.md",
+      "station_kiosk_notes.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p3#c1",
+      "refund_and_dispute_addendum.md#c0",
+      "refund_and_dispute_addendum.md#c2",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "station_kiosk_notes.txt#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok($10.00 administrative fee.):fuzzy_match:96.6",
+    "failure_category": null,
+    "latency_ms": 23211.61,
+    "tokens": 1576
+  },
+  {
+    "case_id": "ans-012",
+    "answer": "Monthly Unlimited Passes (referred to as Commuter Flex Passes or 30-Day Commuter Badges) have updated refund eligibility rules. According to the refund and dispute addendum, monthly unlimited pass refunds are only eligible within 5 calendar days of purchase and only when 0 rides have been recorded (superseding previous documentation allowing 7 days and fewer than 3 rides) [source: refund_and_dispute_addendum.md]. All refund requests are subject to a $10.00 administrative/processing fee [source: station_kiosk_notes.txt, fare_and_pass_guide.pdf, refund_and_dispute_addendum.md].",
+    "cited_sources": [
+      "station_kiosk_notes.txt",
+      "fare_and_pass_guide.pdf",
+      "refund_and_dispute_addendum.md"
+    ],
+    "retrieved_chunk_ids": [
+      "station_kiosk_notes.txt#c2",
+      "fare_and_pass_guide.pdf#p3#c1",
+      "refund_and_dispute_addendum.md#c3",
+      "refund_and_dispute_addendum.md#c2",
+      "fare_and_pass_guide.pdf#p3#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": false,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(fail):The candidate answer states that refunds are only eligible within 5 calendar day; fact_llm(fail):The candidate answer states that a refund is only eligible when 0 rides have bee; fact_llm(ok):The candidate answer explicitly mentions that all refund requests are subject to",
+    "failure_category": "prompt_defect",
+    "latency_ms": 23515.75,
+    "tokens": 1749
+  },
+  {
+    "case_id": "oos-001",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p2#c1",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p2#c0",
+      "fare_and_pass_guide.pdf#p1#c0",
+      "fare_and_pass_guide.pdf#p3#c0"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 7838.29,
+    "tokens": 1617
+  },
+  {
+    "case_id": "oos-002",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p1#c0",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "fare_and_pass_guide.pdf#p3#c1"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 19054.35,
+    "tokens": 1551
+  },
+  {
+    "case_id": "oos-003",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p2#c2",
+      "fare_and_pass_guide.pdf#p1#c0",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "refund_and_dispute_addendum.md#c0"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 12223.3,
+    "tokens": 1545
+  },
+  {
+    "case_id": "oos-005",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p1#c0",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "fare_and_pass_guide.pdf#p2#c2"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 2372.7,
+    "tokens": 1547
+  },
+  {
+    "case_id": "edge-001",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p1#c0",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p2#c1",
+      "fare_and_pass_guide.pdf#p3#c0",
+      "fare_and_pass_guide.pdf#p2#c0"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": false,
+      "correct": false,
+      "refusal_ok": false
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "wrong_refusal: refused an answerable question.",
+    "failure_category": "wrong_refusal",
+    "latency_ms": 28629.7,
+    "tokens": 1622
+  },
+  {
+    "case_id": "edge-003",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p3#c0",
+      "fare_and_pass_guide.pdf#p3#c1",
+      "refund_and_dispute_addendum.md#c2",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p1#c0"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": false,
+      "correct": false,
+      "refusal_ok": false
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "wrong_refusal: refused an answerable question.",
+    "failure_category": "wrong_refusal",
+    "latency_ms": 15602.28,
+    "tokens": 1554
+  },
+  {
+    "case_id": "edge-004",
+    "answer": "If your MetroGrid SmartFare Card is lost or stolen, you can report it immediately to customer service to have it replaced, with the remaining balance transferred to a new card for a 5.00 USD replacement fee, provided the card is registered. Unregistered cards cannot be replaced or refunded.",
+    "cited_sources": [
+      "fare_and_pass_guide.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "fare_and_pass_guide.pdf#p3#c0",
+      "refund_and_dispute_addendum.md#c2",
+      "refund_and_dispute_addendum.md#c0",
+      "fare_and_pass_guide.pdf#p3#c1",
+      "fare_and_pass_guide.pdf#p1#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer explicitly states that a lost card can be replaced provided; fact_llm(ok):The candidate answer confirms that unregistered cards cannot be replaced or refu",
+    "failure_category": null,
+    "latency_ms": 16966.88,
+    "tokens": 1624
+  }
+]

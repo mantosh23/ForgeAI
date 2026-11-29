@@ -1,0 +1,1410 @@
+[
+  {
+    "iteration": 1,
+    "case_id": "ans-001",
+    "response": {
+      "answer": "The stock quantity for component CMP-1001 is 550.",
+      "sources": [
+        "components_catalog.csv"
+      ],
+      "refused": false,
+      "tool_calls": [
+        {
+          "name": "csv_lookup",
+          "args": {
+            "column": "sku",
+            "value": "CMP-1001",
+            "mode": "exact"
+          },
+          "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1001\", \"component_name\": \"10k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"550\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+          "blocked": false
+        }
+      ],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the stock quantity for component CMP-1001?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "components_catalog.csv#r7-9#c3",
+            "source": "components_catalog.csv",
+            "score": 0.72075,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 7: sku=CMP-1007 | component_name=DHT11 Temperature/Humidity | category=Sensors | unit_price_usd=1.80 | pack_size=1 | stock_qty=22 | reorder_point=10 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Drawer-B5\nRow 8: sku=CMP-1008 | component_name=IRF540N N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.85 | pack_size=5 | stock_qty=60 | reorder_point=20 | voltage_rating_v=100.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 9: sku=CMP-1009 | component_name=16x2 LCD Display Module | category=Display Modules | unit_price_usd=4.20 | pack_size=1 | stock_qty=15 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=8 | bin_location=Shelf-C3"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r26-28#c11",
+            "source": "components_catalog.csv",
+            "score": 0.717394,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 26: sku=CMP-1026 | component_name=4.7k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=50 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 27: sku=CMP-1027 | component_name=100uF 16V Electrolytic | category=Capacitors | unit_price_usd=0.20 | pack_size=10 | stock_qty=60 | reorder_point=50 | voltage_rating_v=16.0 | lead_time_days=5 | bin_location=Drawer-B2\nRow 28: sku=CMP-1028 | component_name=ATtiny85-20PU | category=Microcontrollers | unit_price_usd=1.20 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-C1"
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c3",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.716411,
+            "content": "## 4. Low-Stock Replenishment Batch Sizing\nWhen a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs. The number of packs to order is then `ceil(total_quantity / pack_size)`."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r10-12#c4",
+            "source": "components_catalog.csv",
+            "score": 0.715957,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 10: sku=CMP-1010 | component_name=220 Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=400 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 11: sku=CMP-1011 | component_name=0.1uF 50V Ceramic | category=Capacitors | unit_price_usd=0.05 | pack_size=50 | stock_qty=750 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Drawer-B1\nRow 12: sku=CMP-1012 | component_name=ESP32-WROOM-32D | category=Microcontrollers | unit_price_usd=3.80 | pack_size=1 | stock_qty=30 | reorder_point=10 | voltage_rating_v=3.3 | lead_time_days=9 | bin_location=Shelf-C2"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r15-17#c6",
+            "source": "components_catalog.csv",
+            "score": 0.715215,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 15: sku=CMP-1015 | component_name=HC-SR04 Ultrasonic Sensor | category=Sensors | unit_price_usd=1.50 | pack_size=1 | stock_qty=18 | reorder_point=8 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Drawer-B5\nRow 16: sku=CMP-1016 | component_name=2N7000 N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.18 | pack_size=25 | stock_qty=200 | reorder_point=50 | voltage_rating_v=60.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 17: sku=CMP-1017 | component_name=OLED 0.96\" I2C Display | category=Display Modules | unit_price_usd=6.50 | pack_size=1 | stock_qty=4 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=8 | bin_location=Shelf-C3"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r24-25#c10",
+            "source": "components_catalog.csv",
+            "score": 0.715044,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 24: sku=CMP-1024 | component_name=BSS138 N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.12 | pack_size=50 | stock_qty=300 | reorder_point=100 | voltage_rating_v=50.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 25: sku=CMP-1025 | component_name=7-Segment LED Display (Red) | category=Display Modules | unit_price_usd=0.75 | pack_size=5 | stock_qty=40 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Shelf-C4"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r1-2#c0",
+            "source": "components_catalog.csv",
+            "score": 0.714563,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 1: sku=CMP-1001 | component_name=10k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=550 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 2: sku=CMP-1002 | component_name=1k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=180 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r29-30#c12",
+            "source": "components_catalog.csv",
+            "score": 0.71412,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 29: sku=CMP-1029 | component_name=MCP1700-3302E/TO 3.3V LDO | category=Voltage Regulators | unit_price_usd=0.45 | pack_size=10 | stock_qty=40 | reorder_point=20 | voltage_rating_v=6.0 | lead_time_days=4 | bin_location=Rack-A3\nRow 30: sku=CMP-1030 | component_name=DC Power Jack 2.1mm | category=Connectors | unit_price_usd=0.30 | pack_size=20 | stock_qty=180 | reorder_point=80 | voltage_rating_v=24.0 | lead_time_days=3 | bin_location=Bin-D3"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "components_catalog.csv#r7-9#c3",
+          "components_catalog.csv#r26-28#c11",
+          "lab_assembly_procedure.md#c3",
+          "components_catalog.csv#r10-12#c4",
+          "components_catalog.csv#r15-17#c6",
+          "components_catalog.csv#r24-25#c10",
+          "components_catalog.csv#r1-2#c0",
+          "components_catalog.csv#r29-30#c12"
+        ],
+        "tool_calls": [
+          {
+            "name": "csv_lookup",
+            "args": {
+              "column": "sku",
+              "value": "CMP-1001",
+              "mode": "exact"
+            },
+            "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1001\", \"component_name\": \"10k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"550\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+            "blocked": false
+          }
+        ],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The stock quantity for component CMP-1001 is 550.\",\n  \"sources\": [\n    \"components_catalog.csv\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2055.29,
+        "tokens": 8023
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "ans-002",
+    "response": {
+      "answer": "The bin location for the 1k Ohm 0.25W Metal Film resistor (CMP-1002) is Rack-A1.",
+      "sources": [
+        "components_catalog.csv"
+      ],
+      "refused": false,
+      "tool_calls": [
+        {
+          "name": "csv_lookup",
+          "args": {
+            "mode": "exact",
+            "column": "sku",
+            "file_name": "components_catalog.csv",
+            "value": "CMP-1002"
+          },
+          "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1002\", \"component_name\": \"1k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"180\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+          "blocked": false
+        }
+      ],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the bin location for the 1k Ohm 0.25W Metal Film resistor (CMP-1002)?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "components_catalog.csv#r91-92#c43",
+            "source": "components_catalog.csv",
+            "score": 0.700627,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 91: sku=RES-1061 | component_name=0 Ohm Jumper Resistor 1/4W | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1800 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-14\nRow 92: sku=RES-1062 | component_name=680 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=500 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-15"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r61-62#c28",
+            "source": "components_catalog.csv",
+            "score": 0.698396,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 61: sku=RES-1031 | component_name=5.6k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=950 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-09\nRow 62: sku=RES-1032 | component_name=2.2k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=400 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-10"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r33-34#c14",
+            "source": "components_catalog.csv",
+            "score": 0.694579,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 33: sku=RES-1003 | component_name=4.7k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=450 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-03\nRow 34: sku=RES-1004 | component_name=220 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1200 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-04"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r35-36#c15",
+            "source": "components_catalog.csv",
+            "score": 0.692764,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 35: sku=RES-1005 | component_name=330 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=300 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-05\nRow 36: sku=RES-1006 | component_name=100 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=700 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-06"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r31-32#c13",
+            "source": "components_catalog.csv",
+            "score": 0.69092,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 31: sku=RES-1001 | component_name=10k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1500 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-01\nRow 32: sku=RES-1002 | component_name=1k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=800 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-02"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r37-38#c16",
+            "source": "components_catalog.csv",
+            "score": 0.689325,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 37: sku=RES-1007 | component_name=1M Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=50 | stock_qty=200 | reorder_point=100 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A1-07\nRow 38: sku=RES-1008 | component_name=47 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=600 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-08"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r26-28#c11",
+            "source": "components_catalog.csv",
+            "score": 0.687883,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 26: sku=CMP-1026 | component_name=4.7k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=50 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 27: sku=CMP-1027 | component_name=100uF 16V Electrolytic | category=Capacitors | unit_price_usd=0.20 | pack_size=10 | stock_qty=60 | reorder_point=50 | voltage_rating_v=16.0 | lead_time_days=5 | bin_location=Drawer-B2\nRow 28: sku=CMP-1028 | component_name=ATtiny85-20PU | category=Microcontrollers | unit_price_usd=1.20 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-C1"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r10-12#c4",
+            "source": "components_catalog.csv",
+            "score": 0.685794,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 10: sku=CMP-1010 | component_name=220 Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=400 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 11: sku=CMP-1011 | component_name=0.1uF 50V Ceramic | category=Capacitors | unit_price_usd=0.05 | pack_size=50 | stock_qty=750 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Drawer-B1\nRow 12: sku=CMP-1012 | component_name=ESP32-WROOM-32D | category=Microcontrollers | unit_price_usd=3.80 | pack_size=1 | stock_qty=30 | reorder_point=10 | voltage_rating_v=3.3 | lead_time_days=9 | bin_location=Shelf-C2"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "components_catalog.csv#r91-92#c43",
+          "components_catalog.csv#r61-62#c28",
+          "components_catalog.csv#r33-34#c14",
+          "components_catalog.csv#r35-36#c15",
+          "components_catalog.csv#r31-32#c13",
+          "components_catalog.csv#r37-38#c16",
+          "components_catalog.csv#r26-28#c11",
+          "components_catalog.csv#r10-12#c4"
+        ],
+        "tool_calls": [
+          {
+            "name": "csv_lookup",
+            "args": {
+              "mode": "exact",
+              "column": "sku",
+              "file_name": "components_catalog.csv",
+              "value": "CMP-1002"
+            },
+            "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1002\", \"component_name\": \"1k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"180\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+            "blocked": false
+          }
+        ],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The bin location for the 1k Ohm 0.25W Metal Film resistor (CMP-1002) is Rack-A1.\",\n  \"sources\": [\n    \"components_catalog.csv\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2480.14,
+        "tokens": 8165
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "ans-004",
+    "response": {
+      "answer": "Components must remain in ESD-safe packaging until ready for use [source: lab_assembly_procedure.md].",
+      "sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the rule for component packaging prior to handling or assembly?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "lab_assembly_procedure.md#c2",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.724009,
+            "content": "## 3. Incoming Component Inspection Rules\nAll incoming components must undergo a visual and tolerance inspection:\n*   **Resistors:** Metal-film resistors must be verified to within 1% tolerance using a multimeter. Carbon-film resistors typically accept 5% tolerance.\n*   **Capacitors:** Bulk electrolytic capacitors must be within 10% of their stated capacitance. Ceramic capacitors generally have tighter tolerances but should be visually inspected for damage.\n*   **Visual Inspection:** Check for physical damage, correct labeling, and quantity against the packing slip."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c0",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.711328,
+            "content": "# VoltCraft Bench Electronics Assembly & Inventory Procedure\n\n## 1. ESD Grounding Checklist\nPrior to any component handling or assembly, ensure proper Electrostatic Discharge (ESD) precautions are observed:\n*   **ESD Mat:** Verify mat is clean, undamaged, and properly grounded to the common point ground.\n*   **Wrist Strap:** Ensure wrist strap is securely fastened to the operator's wrist and connected to the ESD mat's common point ground. Test continuity daily.\n*   **Footwear/Heel Straps:** If working in an ESD-safe area, ensure ESD-safe footwear or heel straps are worn and tested.\n*   **Tools:** All tools (soldering irons, tweezers, cutters) must be ESD-safe.\n*   **Packaging:** Components must remain in ESD-safe packaging until ready for use."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c4",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.708553,
+            "content": "## 5. Kit Bill-of-Materials (BOM) Verification\nBefore initiating any prototype assembly, the kit BOM must be thoroughly verified:\n*   **Component Count:** Cross-reference each component SKU and required quantity against the physical inventory pulled for the kit.\n*   **Specification Match:** Ensure that the voltage rating, tolerance, and other critical specifications of the pulled components match the BOM requirements.\n*   **Visual Confirmation:** Visually confirm component type and orientation markings where applicable (e.g., polarized capacitors, IC pin 1).\n*   **Documentation:** Any discrepancies must be immediately reported and resolved before proceeding with assembly."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c3",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.655356,
+            "content": "## 4. Low-Stock Replenishment Batch Sizing\nWhen a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs. The number of packs to order is then `ceil(total_quantity / pack_size)`."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c1",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.651349,
+            "content": "## 2. Solder Reflow Profile Tolerances\nFor surface-mount device (SMD) assembly, adhere to the following reflow profile guidelines:\n*   **Preheat/Soak Zone:** Maintain a temperature range of 150°C to 200°C for 60-120 seconds. This allows for even heating and solvent evaporation.\n*   **Reflow Zone (Peak Temperature):** Achieve a peak temperature of 235°C to 245°C for 20-40 seconds above 217°C (liquidus). Exceeding 250°C or prolonged exposure can damage components.\n*   **Cooling Zone:** Rapid cooling is preferred, typically a ramp-down rate of 2-4°C/second, to ensure fine grain structure in solder joints."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r161-161#c78",
+            "source": "components_catalog.csv",
+            "score": 0.603014,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 161: sku=DSP-1131 | component_name=Dot Matrix LED Display 8x8 Red | category=Display Modules | unit_price_usd=1.50 | pack_size=5 | stock_qty=30 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Shelf-F1-10"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r89-90#c42",
+            "source": "components_catalog.csv",
+            "score": 0.602731,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 89: sku=SEN-1059 | component_name=LDR Photoresistor GL5528 | category=Sensors | unit_price_usd=0.10 | pack_size=50 | stock_qty=400 | reorder_point=200 | voltage_rating_v=150.0 | lead_time_days=4 | bin_location=Drawer-D1-06\nRow 90: sku=MOS-1060 | component_name=TIP120 NPN Darlington Transistor | category=MOSFETs | unit_price_usd=0.60 | pack_size=10 | stock_qty=70 | reorder_point=30 | voltage_rating_v=60.0 | lead_time_days=6 | bin_location=Drawer-E1-05"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r121-122#c58",
+            "source": "components_catalog.csv",
+            "score": 0.602638,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 121: sku=DSP-1091 | component_name=7-Segment Display Common Cathode 0.56 inch | category=Display Modules | unit_price_usd=0.80 | pack_size=5 | stock_qty=50 | reorder_point=20 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Shelf-F1-06\nRow 122: sku=RES-1092 | component_name=2.7k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=460 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-21"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "lab_assembly_procedure.md#c2",
+          "lab_assembly_procedure.md#c0",
+          "lab_assembly_procedure.md#c4",
+          "lab_assembly_procedure.md#c3",
+          "lab_assembly_procedure.md#c1",
+          "components_catalog.csv#r161-161#c78",
+          "components_catalog.csv#r89-90#c42",
+          "components_catalog.csv#r121-122#c58"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"Components must remain in ESD-safe packaging until ready for use [source: lab_assembly_procedure.md].\",\n  \"sources\": [\n    \"lab_assembly_procedure.md\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1222.86,
+        "tokens": 3122
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "ans-005",
+    "response": {
+      "answer": "The reorder point for the ATmega328P-PU microcontroller (CMP-1004) is 15 [source: components_catalog.csv].",
+      "sources": [
+        "components_catalog.csv"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the reorder point for the ATmega328P-PU microcontroller (CMP-1004)?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "lab_assembly_procedure.md#c3",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.709821,
+            "content": "## 4. Low-Stock Replenishment Batch Sizing\nWhen a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs. The number of packs to order is then `ceil(total_quantity / pack_size)`."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r45-46#c20",
+            "source": "components_catalog.csv",
+            "score": 0.700623,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 45: sku=MCU-1015 | component_name=ATmega328P Microcontroller (TQFP) | category=Microcontrollers | unit_price_usd=2.50 | pack_size=5 | stock_qty=20 | reorder_point=10 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-B1-01\nRow 46: sku=MCU-1016 | component_name=ESP32-WROOM-32 Module | category=Microcontrollers | unit_price_usd=3.80 | pack_size=1 | stock_qty=15 | reorder_point=8 | voltage_rating_v=3.3 | lead_time_days=8 | bin_location=Drawer-B1-02"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r26-28#c11",
+            "source": "components_catalog.csv",
+            "score": 0.682878,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 26: sku=CMP-1026 | component_name=4.7k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=50 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 27: sku=CMP-1027 | component_name=100uF 16V Electrolytic | category=Capacitors | unit_price_usd=0.20 | pack_size=10 | stock_qty=60 | reorder_point=50 | voltage_rating_v=16.0 | lead_time_days=5 | bin_location=Drawer-B2\nRow 28: sku=CMP-1028 | component_name=ATtiny85-20PU | category=Microcontrollers | unit_price_usd=1.20 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-C1"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r3-4#c1",
+            "source": "components_catalog.csv",
+            "score": 0.678033,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 3: sku=CMP-1003 | component_name=4.7uF 50V Electrolytic | category=Capacitors | unit_price_usd=0.15 | pack_size=10 | stock_qty=120 | reorder_point=50 | voltage_rating_v=50.0 | lead_time_days=5 | bin_location=Drawer-B2\nRow 4: sku=CMP-1004 | component_name=ATmega328P-PU | category=Microcontrollers | unit_price_usd=2.50 | pack_size=1 | stock_qty=45 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-C1"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r115-116#c55",
+            "source": "components_catalog.csv",
+            "score": 0.677137,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 115: sku=CAP-1085 | component_name=470nF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.06 | pack_size=50 | stock_qty=900 | reorder_point=400 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-18\nRow 116: sku=MCU-1086 | component_name=Arduino Nano V3.0 ATmega328P | category=Microcontrollers | unit_price_usd=3.00 | pack_size=1 | stock_qty=15 | reorder_point=8 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-B1-09"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r7-9#c3",
+            "source": "components_catalog.csv",
+            "score": 0.676574,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 7: sku=CMP-1007 | component_name=DHT11 Temperature/Humidity | category=Sensors | unit_price_usd=1.80 | pack_size=1 | stock_qty=22 | reorder_point=10 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Drawer-B5\nRow 8: sku=CMP-1008 | component_name=IRF540N N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.85 | pack_size=5 | stock_qty=60 | reorder_point=20 | voltage_rating_v=100.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 9: sku=CMP-1009 | component_name=16x2 LCD Display Module | category=Display Modules | unit_price_usd=4.20 | pack_size=1 | stock_qty=15 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=8 | bin_location=Shelf-C3"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r105-106#c50",
+            "source": "components_catalog.csv",
+            "score": 0.674632,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 105: sku=CAP-1075 | component_name=1000uF Electrolytic Capacitor 25V | category=Capacitors | unit_price_usd=0.45 | pack_size=10 | stock_qty=25 | reorder_point=20 | voltage_rating_v=25.0 | lead_time_days=6 | bin_location=Rack-A2-16\nRow 106: sku=MCU-1076 | component_name=Raspberry Pi Pico RP2040 | category=Microcontrollers | unit_price_usd=4.00 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=8 | bin_location=Drawer-B1-08"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r29-30#c12",
+            "source": "components_catalog.csv",
+            "score": 0.671441,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 29: sku=CMP-1029 | component_name=MCP1700-3302E/TO 3.3V LDO | category=Voltage Regulators | unit_price_usd=0.45 | pack_size=10 | stock_qty=40 | reorder_point=20 | voltage_rating_v=6.0 | lead_time_days=4 | bin_location=Rack-A3\nRow 30: sku=CMP-1030 | component_name=DC Power Jack 2.1mm | category=Connectors | unit_price_usd=0.30 | pack_size=20 | stock_qty=180 | reorder_point=80 | voltage_rating_v=24.0 | lead_time_days=3 | bin_location=Bin-D3"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "lab_assembly_procedure.md#c3",
+          "components_catalog.csv#r45-46#c20",
+          "components_catalog.csv#r26-28#c11",
+          "components_catalog.csv#r3-4#c1",
+          "components_catalog.csv#r115-116#c55",
+          "components_catalog.csv#r7-9#c3",
+          "components_catalog.csv#r105-106#c50",
+          "components_catalog.csv#r29-30#c12"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The reorder point for the ATmega328P-PU microcontroller (CMP-1004) is 15 [source: components_catalog.csv].\",\n  \"sources\": [\n    \"components_catalog.csv\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1217.2,
+        "tokens": 3792
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "ans-007",
+    "response": {
+      "answer": "For SMD assembly, the preheat/soak zone should maintain a temperature range of 150°C to 200°C for 60-120 seconds [source: lab_assembly_procedure.md].",
+      "sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What temperature range should be maintained for the preheat/soak zone during SMD assembly?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "lab_assembly_procedure.md#c1",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.799094,
+            "content": "## 2. Solder Reflow Profile Tolerances\nFor surface-mount device (SMD) assembly, adhere to the following reflow profile guidelines:\n*   **Preheat/Soak Zone:** Maintain a temperature range of 150°C to 200°C for 60-120 seconds. This allows for even heating and solvent evaporation.\n*   **Reflow Zone (Peak Temperature):** Achieve a peak temperature of 235°C to 245°C for 20-40 seconds above 217°C (liquidus). Exceeding 250°C or prolonged exposure can damage components.\n*   **Cooling Zone:** Rapid cooling is preferred, typically a ramp-down rate of 2-4°C/second, to ensure fine grain structure in solder joints."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c2",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.644034,
+            "content": "## 3. Incoming Component Inspection Rules\nAll incoming components must undergo a visual and tolerance inspection:\n*   **Resistors:** Metal-film resistors must be verified to within 1% tolerance using a multimeter. Carbon-film resistors typically accept 5% tolerance.\n*   **Capacitors:** Bulk electrolytic capacitors must be within 10% of their stated capacitance. Ceramic capacitors generally have tighter tolerances but should be visually inspected for damage.\n*   **Visual Inspection:** Check for physical damage, correct labeling, and quantity against the packing slip."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c0",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.62627,
+            "content": "# VoltCraft Bench Electronics Assembly & Inventory Procedure\n\n## 1. ESD Grounding Checklist\nPrior to any component handling or assembly, ensure proper Electrostatic Discharge (ESD) precautions are observed:\n*   **ESD Mat:** Verify mat is clean, undamaged, and properly grounded to the common point ground.\n*   **Wrist Strap:** Ensure wrist strap is securely fastened to the operator's wrist and connected to the ESD mat's common point ground. Test continuity daily.\n*   **Footwear/Heel Straps:** If working in an ESD-safe area, ensure ESD-safe footwear or heel straps are worn and tested.\n*   **Tools:** All tools (soldering irons, tweezers, cutters) must be ESD-safe.\n*   **Packaging:** Components must remain in ESD-safe packaging until ready for use."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c4",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.625682,
+            "content": "## 5. Kit Bill-of-Materials (BOM) Verification\nBefore initiating any prototype assembly, the kit BOM must be thoroughly verified:\n*   **Component Count:** Cross-reference each component SKU and required quantity against the physical inventory pulled for the kit.\n*   **Specification Match:** Ensure that the voltage rating, tolerance, and other critical specifications of the pulled components match the BOM requirements.\n*   **Visual Confirmation:** Visually confirm component type and orientation markings where applicable (e.g., polarized capacitors, IC pin 1).\n*   **Documentation:** Any discrepancies must be immediately reported and resolved before proceeding with assembly."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c3",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.60388,
+            "content": "## 4. Low-Stock Replenishment Batch Sizing\nWhen a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs. The number of packs to order is then `ceil(total_quantity / pack_size)`."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r111-112#c53",
+            "source": "components_catalog.csv",
+            "score": 0.592424,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 111: sku=DSP-1081 | component_name=SSD1306 128x64 OLED Display (SPI) | category=Display Modules | unit_price_usd=4.80 | pack_size=1 | stock_qty=7 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=9 | bin_location=Shelf-F1-05\nRow 112: sku=RES-1082 | component_name=47k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=50 | stock_qty=280 | reorder_point=150 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A1-19"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r81-82#c38",
+            "source": "components_catalog.csv",
+            "score": 0.586901,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 81: sku=DSP-1051 | component_name=TM1637 4-Digit 7-Segment Display Module | category=Display Modules | unit_price_usd=2.80 | pack_size=1 | stock_qty=9 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-F1-03\nRow 82: sku=RES-1052 | component_name=470 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=650 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-12"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r121-122#c58",
+            "source": "components_catalog.csv",
+            "score": 0.586568,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 121: sku=DSP-1091 | component_name=7-Segment Display Common Cathode 0.56 inch | category=Display Modules | unit_price_usd=0.80 | pack_size=5 | stock_qty=50 | reorder_point=20 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Shelf-F1-06\nRow 122: sku=RES-1092 | component_name=2.7k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=460 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-21"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "lab_assembly_procedure.md#c1",
+          "lab_assembly_procedure.md#c2",
+          "lab_assembly_procedure.md#c0",
+          "lab_assembly_procedure.md#c4",
+          "lab_assembly_procedure.md#c3",
+          "components_catalog.csv#r111-112#c53",
+          "components_catalog.csv#r81-82#c38",
+          "components_catalog.csv#r121-122#c58"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"For SMD assembly, the preheat/soak zone should maintain a temperature range of 150°C to 200°C for 60-120 seconds [source: lab_assembly_procedure.md].\",\n  \"sources\": [\n    \"lab_assembly_procedure.md\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1327.23,
+        "tokens": 3268
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "ans-009",
+    "response": {
+      "answer": "The pack size for the LM7805 5V Voltage Regulator (SKU CMP-1005) is 5.",
+      "sources": [
+        "components_catalog.csv"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the pack size for the LM7805 5V Voltage Regulator (SKU CMP-1005)?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "components_catalog.csv#r49-50#c22",
+            "source": "components_catalog.csv",
+            "score": 0.670527,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 49: sku=REG-1019 | component_name=AMS1117-3.3 3.3V SOT-223 Regulator | category=Voltage Regulators | unit_price_usd=0.30 | pack_size=25 | stock_qty=80 | reorder_point=100 | voltage_rating_v=15.0 | lead_time_days=5 | bin_location=Drawer-B2-02\nRow 50: sku=REG-1020 | component_name=LM317 Adjustable Voltage Regulator | category=Voltage Regulators | unit_price_usd=0.60 | pack_size=10 | stock_qty=40 | reorder_point=20 | voltage_rating_v=40.0 | lead_time_days=6 | bin_location=Drawer-B2-03"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r5-6#c2",
+            "source": "components_catalog.csv",
+            "score": 0.665313,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 5: sku=CMP-1005 | component_name=LM7805 5V Voltage Regulator | category=Voltage Regulators | unit_price_usd=0.35 | pack_size=5 | stock_qty=80 | reorder_point=25 | voltage_rating_v=35.0 | lead_time_days=4 | bin_location=Rack-A3\nRow 6: sku=CMP-1006 | component_name=2.54mm 40-pin Male Header | category=Connectors | unit_price_usd=0.10 | pack_size=20 | stock_qty=300 | reorder_point=100 | voltage_rating_v=250.0 | lead_time_days=2 | bin_location=Bin-D1"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r47-48#c21",
+            "source": "components_catalog.csv",
+            "score": 0.662822,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 47: sku=MCU-1017 | component_name=STM32F103C8T6 Microcontroller (LQFP) | category=Microcontrollers | unit_price_usd=1.80 | pack_size=5 | stock_qty=12 | reorder_point=10 | voltage_rating_v=3.3 | lead_time_days=7 | bin_location=Drawer-B1-03\nRow 48: sku=REG-1018 | component_name=LM7805 5V Voltage Regulator TO-220 | category=Voltage Regulators | unit_price_usd=0.45 | pack_size=10 | stock_qty=150 | reorder_point=50 | voltage_rating_v=35.0 | lead_time_days=5 | bin_location=Drawer-B2-01"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r29-30#c12",
+            "source": "components_catalog.csv",
+            "score": 0.655083,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 29: sku=CMP-1029 | component_name=MCP1700-3302E/TO 3.3V LDO | category=Voltage Regulators | unit_price_usd=0.45 | pack_size=10 | stock_qty=40 | reorder_point=20 | voltage_rating_v=6.0 | lead_time_days=4 | bin_location=Rack-A3\nRow 30: sku=CMP-1030 | component_name=DC Power Jack 2.1mm | category=Connectors | unit_price_usd=0.30 | pack_size=20 | stock_qty=180 | reorder_point=80 | voltage_rating_v=24.0 | lead_time_days=3 | bin_location=Bin-D3"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r107-108#c51",
+            "source": "components_catalog.csv",
+            "score": 0.652935,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 107: sku=REG-1077 | component_name=LM7812 12V Voltage Regulator TO-220 | category=Voltage Regulators | unit_price_usd=0.55 | pack_size=10 | stock_qty=60 | reorder_point=30 | voltage_rating_v=35.0 | lead_time_days=5 | bin_location=Drawer-B2-08\nRow 108: sku=CON-1078 | component_name=2.54mm 6-pin JST-SM Connector | category=Connectors | unit_price_usd=0.20 | pack_size=20 | stock_qty=100 | reorder_point=50 | voltage_rating_v=250.0 | lead_time_days=4 | bin_location=Drawer-C1-11"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r71-72#c33",
+            "source": "components_catalog.csv",
+            "score": 0.652732,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 71: sku=REG-1041 | component_name=LM7905 -5V Voltage Regulator TO-220 | category=Voltage Regulators | unit_price_usd=0.50 | pack_size=10 | stock_qty=35 | reorder_point=20 | voltage_rating_v=35.0 | lead_time_days=6 | bin_location=Drawer-B2-05\nRow 72: sku=CON-1042 | component_name=JST-XH 2.54mm 2-pin Connector | category=Connectors | unit_price_usd=0.08 | pack_size=50 | stock_qty=300 | reorder_point=150 | voltage_rating_v=100.0 | lead_time_days=4 | bin_location=Drawer-C1-05"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r24-25#c10",
+            "source": "components_catalog.csv",
+            "score": 0.652208,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 24: sku=CMP-1024 | component_name=BSS138 N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.12 | pack_size=50 | stock_qty=300 | reorder_point=100 | voltage_rating_v=50.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 25: sku=CMP-1025 | component_name=7-Segment LED Display (Red) | category=Display Modules | unit_price_usd=0.75 | pack_size=5 | stock_qty=40 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Shelf-C4"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r117-118#c56",
+            "source": "components_catalog.csv",
+            "score": 0.648837,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 117: sku=REG-1087 | component_name=LM7809 9V Voltage Regulator TO-220 | category=Voltage Regulators | unit_price_usd=0.50 | pack_size=10 | stock_qty=40 | reorder_point=25 | voltage_rating_v=35.0 | lead_time_days=5 | bin_location=Drawer-B2-09\nRow 118: sku=CON-1088 | component_name=Breadboard 400-point | category=Connectors | unit_price_usd=1.50 | pack_size=1 | stock_qty=25 | reorder_point=10 | voltage_rating_v=30.0 | lead_time_days=3 | bin_location=Drawer-C1-12"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "components_catalog.csv#r49-50#c22",
+          "components_catalog.csv#r5-6#c2",
+          "components_catalog.csv#r47-48#c21",
+          "components_catalog.csv#r29-30#c12",
+          "components_catalog.csv#r107-108#c51",
+          "components_catalog.csv#r71-72#c33",
+          "components_catalog.csv#r24-25#c10",
+          "components_catalog.csv#r117-118#c56"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The pack size for the LM7805 5V Voltage Regulator (SKU CMP-1005) is 5.\",\n  \"sources\": [\n    \"components_catalog.csv\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1547.32,
+        "tokens": 3785
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "ans-010",
+    "response": {
+      "answer": "Metal-film resistors must be verified to within 1% tolerance using a multimeter during incoming inspection [source: lab_assembly_procedure.md].",
+      "sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What tolerance must metal-film resistors be verified to during incoming inspection?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "lab_assembly_procedure.md#c2",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.759554,
+            "content": "## 3. Incoming Component Inspection Rules\nAll incoming components must undergo a visual and tolerance inspection:\n*   **Resistors:** Metal-film resistors must be verified to within 1% tolerance using a multimeter. Carbon-film resistors typically accept 5% tolerance.\n*   **Capacitors:** Bulk electrolytic capacitors must be within 10% of their stated capacitance. Ceramic capacitors generally have tighter tolerances but should be visually inspected for damage.\n*   **Visual Inspection:** Check for physical damage, correct labeling, and quantity against the packing slip."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r61-62#c28",
+            "source": "components_catalog.csv",
+            "score": 0.643837,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 61: sku=RES-1031 | component_name=5.6k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=950 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-09\nRow 62: sku=RES-1032 | component_name=2.2k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=400 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-10"
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c4",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.643031,
+            "content": "## 5. Kit Bill-of-Materials (BOM) Verification\nBefore initiating any prototype assembly, the kit BOM must be thoroughly verified:\n*   **Component Count:** Cross-reference each component SKU and required quantity against the physical inventory pulled for the kit.\n*   **Specification Match:** Ensure that the voltage rating, tolerance, and other critical specifications of the pulled components match the BOM requirements.\n*   **Visual Confirmation:** Visually confirm component type and orientation markings where applicable (e.g., polarized capacitors, IC pin 1).\n*   **Documentation:** Any discrepancies must be immediately reported and resolved before proceeding with assembly."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r91-92#c43",
+            "source": "components_catalog.csv",
+            "score": 0.641372,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 91: sku=RES-1061 | component_name=0 Ohm Jumper Resistor 1/4W | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1800 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-14\nRow 92: sku=RES-1062 | component_name=680 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=500 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-15"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r33-34#c14",
+            "source": "components_catalog.csv",
+            "score": 0.640146,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 33: sku=RES-1003 | component_name=4.7k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=450 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-03\nRow 34: sku=RES-1004 | component_name=220 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1200 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-04"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r35-36#c15",
+            "source": "components_catalog.csv",
+            "score": 0.638191,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 35: sku=RES-1005 | component_name=330 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=300 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-05\nRow 36: sku=RES-1006 | component_name=100 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=700 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-06"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r37-38#c16",
+            "source": "components_catalog.csv",
+            "score": 0.635502,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 37: sku=RES-1007 | component_name=1M Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=50 | stock_qty=200 | reorder_point=100 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A1-07\nRow 38: sku=RES-1008 | component_name=47 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=600 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-08"
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c1",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.635273,
+            "content": "## 2. Solder Reflow Profile Tolerances\nFor surface-mount device (SMD) assembly, adhere to the following reflow profile guidelines:\n*   **Preheat/Soak Zone:** Maintain a temperature range of 150°C to 200°C for 60-120 seconds. This allows for even heating and solvent evaporation.\n*   **Reflow Zone (Peak Temperature):** Achieve a peak temperature of 235°C to 245°C for 20-40 seconds above 217°C (liquidus). Exceeding 250°C or prolonged exposure can damage components.\n*   **Cooling Zone:** Rapid cooling is preferred, typically a ramp-down rate of 2-4°C/second, to ensure fine grain structure in solder joints."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "lab_assembly_procedure.md#c2",
+          "components_catalog.csv#r61-62#c28",
+          "lab_assembly_procedure.md#c4",
+          "components_catalog.csv#r91-92#c43",
+          "components_catalog.csv#r33-34#c14",
+          "components_catalog.csv#r35-36#c15",
+          "components_catalog.csv#r37-38#c16",
+          "lab_assembly_procedure.md#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"Metal-film resistors must be verified to within 1% tolerance using a multimeter during incoming inspection [source: lab_assembly_procedure.md].\",\n  \"sources\": [\n    \"lab_assembly_procedure.md\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 13657.12,
+        "tokens": 3457
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "ans-011",
+    "response": {
+      "answer": "All incoming components must undergo a visual inspection to check for physical damage, correct labeling, and quantity against the packing slip [source: lab_assembly_procedure.md]. Additionally, ceramic capacitors should be visually inspected for damage, and for prototype assembly, visual confirmation of component type and orientation markings (such as polarized capacitors and IC pin 1) should be performed [source: lab_assembly_procedure.md].",
+      "sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What aspects should be visually inspected for all incoming components?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "lab_assembly_procedure.md#c2",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.777998,
+            "content": "## 3. Incoming Component Inspection Rules\nAll incoming components must undergo a visual and tolerance inspection:\n*   **Resistors:** Metal-film resistors must be verified to within 1% tolerance using a multimeter. Carbon-film resistors typically accept 5% tolerance.\n*   **Capacitors:** Bulk electrolytic capacitors must be within 10% of their stated capacitance. Ceramic capacitors generally have tighter tolerances but should be visually inspected for damage.\n*   **Visual Inspection:** Check for physical damage, correct labeling, and quantity against the packing slip."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c4",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.715631,
+            "content": "## 5. Kit Bill-of-Materials (BOM) Verification\nBefore initiating any prototype assembly, the kit BOM must be thoroughly verified:\n*   **Component Count:** Cross-reference each component SKU and required quantity against the physical inventory pulled for the kit.\n*   **Specification Match:** Ensure that the voltage rating, tolerance, and other critical specifications of the pulled components match the BOM requirements.\n*   **Visual Confirmation:** Visually confirm component type and orientation markings where applicable (e.g., polarized capacitors, IC pin 1).\n*   **Documentation:** Any discrepancies must be immediately reported and resolved before proceeding with assembly."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c0",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.683314,
+            "content": "# VoltCraft Bench Electronics Assembly & Inventory Procedure\n\n## 1. ESD Grounding Checklist\nPrior to any component handling or assembly, ensure proper Electrostatic Discharge (ESD) precautions are observed:\n*   **ESD Mat:** Verify mat is clean, undamaged, and properly grounded to the common point ground.\n*   **Wrist Strap:** Ensure wrist strap is securely fastened to the operator's wrist and connected to the ESD mat's common point ground. Test continuity daily.\n*   **Footwear/Heel Straps:** If working in an ESD-safe area, ensure ESD-safe footwear or heel straps are worn and tested.\n*   **Tools:** All tools (soldering irons, tweezers, cutters) must be ESD-safe.\n*   **Packaging:** Components must remain in ESD-safe packaging until ready for use."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c1",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.654614,
+            "content": "## 2. Solder Reflow Profile Tolerances\nFor surface-mount device (SMD) assembly, adhere to the following reflow profile guidelines:\n*   **Preheat/Soak Zone:** Maintain a temperature range of 150°C to 200°C for 60-120 seconds. This allows for even heating and solvent evaporation.\n*   **Reflow Zone (Peak Temperature):** Achieve a peak temperature of 235°C to 245°C for 20-40 seconds above 217°C (liquidus). Exceeding 250°C or prolonged exposure can damage components.\n*   **Cooling Zone:** Rapid cooling is preferred, typically a ramp-down rate of 2-4°C/second, to ensure fine grain structure in solder joints."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c3",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.635709,
+            "content": "## 4. Low-Stock Replenishment Batch Sizing\nWhen a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs. The number of packs to order is then `ceil(total_quantity / pack_size)`."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r1-2#c0",
+            "source": "components_catalog.csv",
+            "score": 0.629411,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 1: sku=CMP-1001 | component_name=10k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=550 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 2: sku=CMP-1002 | component_name=1k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=180 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r7-9#c3",
+            "source": "components_catalog.csv",
+            "score": 0.620981,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 7: sku=CMP-1007 | component_name=DHT11 Temperature/Humidity | category=Sensors | unit_price_usd=1.80 | pack_size=1 | stock_qty=22 | reorder_point=10 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Drawer-B5\nRow 8: sku=CMP-1008 | component_name=IRF540N N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.85 | pack_size=5 | stock_qty=60 | reorder_point=20 | voltage_rating_v=100.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 9: sku=CMP-1009 | component_name=16x2 LCD Display Module | category=Display Modules | unit_price_usd=4.20 | pack_size=1 | stock_qty=15 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=8 | bin_location=Shelf-C3"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r3-4#c1",
+            "source": "components_catalog.csv",
+            "score": 0.620473,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 3: sku=CMP-1003 | component_name=4.7uF 50V Electrolytic | category=Capacitors | unit_price_usd=0.15 | pack_size=10 | stock_qty=120 | reorder_point=50 | voltage_rating_v=50.0 | lead_time_days=5 | bin_location=Drawer-B2\nRow 4: sku=CMP-1004 | component_name=ATmega328P-PU | category=Microcontrollers | unit_price_usd=2.50 | pack_size=1 | stock_qty=45 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-C1"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "lab_assembly_procedure.md#c2",
+          "lab_assembly_procedure.md#c4",
+          "lab_assembly_procedure.md#c0",
+          "lab_assembly_procedure.md#c1",
+          "lab_assembly_procedure.md#c3",
+          "components_catalog.csv#r1-2#c0",
+          "components_catalog.csv#r7-9#c3",
+          "components_catalog.csv#r3-4#c1"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"All incoming components must undergo a visual inspection to check for physical damage, correct labeling, and quantity against the packing slip [source: lab_assembly_procedure.md]. Additionally, ceramic capacitors should be visually inspected for damage, and for prototype assembly, visual confirmation of component type and orientation markings (such as polarized capacitors and IC pin 1) should be performed [source: lab_assembly_procedure.md].\",\n  \"sources\": [\n    \"lab_assembly_procedure.md\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2422.63,
+        "tokens": 3311
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "ans-012",
+    "response": {
+      "answer": "The lead time for the 16x2 LCD Display Module (SKU CMP-1009) is 8 days [source: components_catalog.csv].",
+      "sources": [
+        "components_catalog.csv"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the lead time in days for the 16x2 LCD Display Module (SKU CMP-1009)?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "components_catalog.csv#r79-80#c37",
+            "source": "components_catalog.csv",
+            "score": 0.675163,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 79: sku=MOS-1049 | component_name=AO3400 N-Channel MOSFET SOT-23 | category=MOSFETs | unit_price_usd=0.18 | pack_size=50 | stock_qty=200 | reorder_point=100 | voltage_rating_v=30.0 | lead_time_days=5 | bin_location=Drawer-E1-04\nRow 80: sku=DSP-1050 | component_name=16x2 LCD Display Module (Blue Backlight) | category=Display Modules | unit_price_usd=5.50 | pack_size=1 | stock_qty=12 | reorder_point=6 | voltage_rating_v=5.0 | lead_time_days=8 | bin_location=Shelf-F1-02"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r161-161#c78",
+            "source": "components_catalog.csv",
+            "score": 0.661948,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 161: sku=DSP-1131 | component_name=Dot Matrix LED Display 8x8 Red | category=Display Modules | unit_price_usd=1.50 | pack_size=5 | stock_qty=30 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Shelf-F1-10"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r7-9#c3",
+            "source": "components_catalog.csv",
+            "score": 0.660905,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 7: sku=CMP-1007 | component_name=DHT11 Temperature/Humidity | category=Sensors | unit_price_usd=1.80 | pack_size=1 | stock_qty=22 | reorder_point=10 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Drawer-B5\nRow 8: sku=CMP-1008 | component_name=IRF540N N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.85 | pack_size=5 | stock_qty=60 | reorder_point=20 | voltage_rating_v=100.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 9: sku=CMP-1009 | component_name=16x2 LCD Display Module | category=Display Modules | unit_price_usd=4.20 | pack_size=1 | stock_qty=15 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=8 | bin_location=Shelf-C3"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r24-25#c10",
+            "source": "components_catalog.csv",
+            "score": 0.660028,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 24: sku=CMP-1024 | component_name=BSS138 N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.12 | pack_size=50 | stock_qty=300 | reorder_point=100 | voltage_rating_v=50.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 25: sku=CMP-1025 | component_name=7-Segment LED Display (Red) | category=Display Modules | unit_price_usd=0.75 | pack_size=5 | stock_qty=40 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Shelf-C4"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r15-17#c6",
+            "source": "components_catalog.csv",
+            "score": 0.658533,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 15: sku=CMP-1015 | component_name=HC-SR04 Ultrasonic Sensor | category=Sensors | unit_price_usd=1.50 | pack_size=1 | stock_qty=18 | reorder_point=8 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Drawer-B5\nRow 16: sku=CMP-1016 | component_name=2N7000 N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.18 | pack_size=25 | stock_qty=200 | reorder_point=50 | voltage_rating_v=60.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 17: sku=CMP-1017 | component_name=OLED 0.96\" I2C Display | category=Display Modules | unit_price_usd=6.50 | pack_size=1 | stock_qty=4 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=8 | bin_location=Shelf-C3"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r59-60#c27",
+            "source": "components_catalog.csv",
+            "score": 0.656628,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 59: sku=MOS-1029 | component_name=2N7000 N-Channel MOSFET TO-92 | category=MOSFETs | unit_price_usd=0.20 | pack_size=25 | stock_qty=120 | reorder_point=50 | voltage_rating_v=60.0 | lead_time_days=5 | bin_location=Drawer-E1-02\nRow 60: sku=DSP-1030 | component_name=0.96 inch OLED Display Module I2C | category=Display Modules | unit_price_usd=4.50 | pack_size=1 | stock_qty=8 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=9 | bin_location=Shelf-F1-01"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r81-82#c38",
+            "source": "components_catalog.csv",
+            "score": 0.655521,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 81: sku=DSP-1051 | component_name=TM1637 4-Digit 7-Segment Display Module | category=Display Modules | unit_price_usd=2.80 | pack_size=1 | stock_qty=9 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-F1-03\nRow 82: sku=RES-1052 | component_name=470 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=650 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-12"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r111-112#c53",
+            "source": "components_catalog.csv",
+            "score": 0.654346,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 111: sku=DSP-1081 | component_name=SSD1306 128x64 OLED Display (SPI) | category=Display Modules | unit_price_usd=4.80 | pack_size=1 | stock_qty=7 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=9 | bin_location=Shelf-F1-05\nRow 112: sku=RES-1082 | component_name=47k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=50 | stock_qty=280 | reorder_point=150 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A1-19"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "components_catalog.csv#r79-80#c37",
+          "components_catalog.csv#r161-161#c78",
+          "components_catalog.csv#r7-9#c3",
+          "components_catalog.csv#r24-25#c10",
+          "components_catalog.csv#r15-17#c6",
+          "components_catalog.csv#r59-60#c27",
+          "components_catalog.csv#r81-82#c38",
+          "components_catalog.csv#r111-112#c53"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The lead time for the 16x2 LCD Display Module (SKU CMP-1009) is 8 days [source: components_catalog.csv].\",\n  \"sources\": [\n    \"components_catalog.csv\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 13322.3,
+        "tokens": 3819
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "oos-001",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What are the current permit fees for hazardous lithium waste courier haulage in our region?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "lab_assembly_procedure.md#c3",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.588242,
+            "content": "## 4. Low-Stock Replenishment Batch Sizing\nWhen a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs. The number of packs to order is then `ceil(total_quantity / pack_size)`."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r67-68#c31",
+            "source": "components_catalog.csv",
+            "score": 0.586661,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 67: sku=CAP-1037 | component_name=10nF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1500 | reorder_point=800 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A2-10\nRow 68: sku=MCU-1038 | component_name=ESP8266 ESP-01 Module | category=Microcontrollers | unit_price_usd=1.50 | pack_size=2 | stock_qty=25 | reorder_point=10 | voltage_rating_v=3.3 | lead_time_days=7 | bin_location=Drawer-B1-04"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r147-148#c71",
+            "source": "components_catalog.csv",
+            "score": 0.58644,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 147: sku=REG-1117 | component_name=LM7912 -12V Voltage Regulator TO-220 | category=Voltage Regulators | unit_price_usd=0.60 | pack_size=10 | stock_qty=30 | reorder_point=15 | voltage_rating_v=35.0 | lead_time_days=6 | bin_location=Drawer-B2-12\nRow 148: sku=CON-1118 | component_name=Push Button Switch 6x6mm | category=Connectors | unit_price_usd=0.05 | pack_size=50 | stock_qty=400 | reorder_point=200 | voltage_rating_v=12.0 | lead_time_days=3 | bin_location=Drawer-C1-15"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r45-46#c20",
+            "source": "components_catalog.csv",
+            "score": 0.584891,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 45: sku=MCU-1015 | component_name=ATmega328P Microcontroller (TQFP) | category=Microcontrollers | unit_price_usd=2.50 | pack_size=5 | stock_qty=20 | reorder_point=10 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-B1-01\nRow 46: sku=MCU-1016 | component_name=ESP32-WROOM-32 Module | category=Microcontrollers | unit_price_usd=3.80 | pack_size=1 | stock_qty=15 | reorder_point=8 | voltage_rating_v=3.3 | lead_time_days=8 | bin_location=Drawer-B1-02"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r47-48#c21",
+            "source": "components_catalog.csv",
+            "score": 0.584482,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 47: sku=MCU-1017 | component_name=STM32F103C8T6 Microcontroller (LQFP) | category=Microcontrollers | unit_price_usd=1.80 | pack_size=5 | stock_qty=12 | reorder_point=10 | voltage_rating_v=3.3 | lead_time_days=7 | bin_location=Drawer-B1-03\nRow 48: sku=REG-1018 | component_name=LM7805 5V Voltage Regulator TO-220 | category=Voltage Regulators | unit_price_usd=0.45 | pack_size=10 | stock_qty=150 | reorder_point=50 | voltage_rating_v=35.0 | lead_time_days=5 | bin_location=Drawer-B2-01"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r49-50#c22",
+            "source": "components_catalog.csv",
+            "score": 0.584234,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 49: sku=REG-1019 | component_name=AMS1117-3.3 3.3V SOT-223 Regulator | category=Voltage Regulators | unit_price_usd=0.30 | pack_size=25 | stock_qty=80 | reorder_point=100 | voltage_rating_v=15.0 | lead_time_days=5 | bin_location=Drawer-B2-02\nRow 50: sku=REG-1020 | component_name=LM317 Adjustable Voltage Regulator | category=Voltage Regulators | unit_price_usd=0.60 | pack_size=10 | stock_qty=40 | reorder_point=20 | voltage_rating_v=40.0 | lead_time_days=6 | bin_location=Drawer-B2-03"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r97-98#c46",
+            "source": "components_catalog.csv",
+            "score": 0.583181,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 97: sku=REG-1067 | component_name=MCP1700-3302E 3.3V LDO SOT-23 | category=Voltage Regulators | unit_price_usd=0.40 | pack_size=25 | stock_qty=90 | reorder_point=50 | voltage_rating_v=6.0 | lead_time_days=5 | bin_location=Drawer-B2-07\nRow 98: sku=CON-1068 | component_name=Terminal Block 3.5mm 2-pin | category=Connectors | unit_price_usd=0.18 | pack_size=20 | stock_qty=150 | reorder_point=80 | voltage_rating_v=150.0 | lead_time_days=4 | bin_location=Drawer-C1-10"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r141-142#c68",
+            "source": "components_catalog.csv",
+            "score": 0.583175,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 141: sku=DSP-1111 | component_name=NeoPixel Ring 12x WS2812B | category=Display Modules | unit_price_usd=6.00 | pack_size=1 | stock_qty=5 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=10 | bin_location=Shelf-F1-08\nRow 142: sku=RES-1112 | component_name=180 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=620 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-25"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "lab_assembly_procedure.md#c3",
+          "components_catalog.csv#r67-68#c31",
+          "components_catalog.csv#r147-148#c71",
+          "components_catalog.csv#r45-46#c20",
+          "components_catalog.csv#r47-48#c21",
+          "components_catalog.csv#r49-50#c22",
+          "components_catalog.csv#r97-98#c46",
+          "components_catalog.csv#r141-142#c68"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"I cannot answer this based on the provided documents.\",\n  \"sources\": [],\n  \"refused\": true\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 28334.52,
+        "tokens": 3647
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "oos-002",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [
+        {
+          "name": "csv_lookup",
+          "args": {
+            "column": "sku",
+            "value": "CMP-1026"
+          },
+          "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1026\", \"component_name\": \"4.7k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"50\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+          "blocked": false
+        }
+      ],
+      "contract_violation": false,
+      "trace": {
+        "question": "How should buffer allowances be applied when calculating the total cost of a multi-SKU kit, and what is the standard percentage?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "lab_assembly_procedure.md#c3",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.719618,
+            "content": "## 4. Low-Stock Replenishment Batch Sizing\nWhen a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs. The number of packs to order is then `ceil(total_quantity / pack_size)`."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c4",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.648615,
+            "content": "## 5. Kit Bill-of-Materials (BOM) Verification\nBefore initiating any prototype assembly, the kit BOM must be thoroughly verified:\n*   **Component Count:** Cross-reference each component SKU and required quantity against the physical inventory pulled for the kit.\n*   **Specification Match:** Ensure that the voltage rating, tolerance, and other critical specifications of the pulled components match the BOM requirements.\n*   **Visual Confirmation:** Visually confirm component type and orientation markings where applicable (e.g., polarized capacitors, IC pin 1).\n*   **Documentation:** Any discrepancies must be immediately reported and resolved before proceeding with assembly."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c2",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.635167,
+            "content": "## 3. Incoming Component Inspection Rules\nAll incoming components must undergo a visual and tolerance inspection:\n*   **Resistors:** Metal-film resistors must be verified to within 1% tolerance using a multimeter. Carbon-film resistors typically accept 5% tolerance.\n*   **Capacitors:** Bulk electrolytic capacitors must be within 10% of their stated capacitance. Ceramic capacitors generally have tighter tolerances but should be visually inspected for damage.\n*   **Visual Inspection:** Check for physical damage, correct labeling, and quantity against the packing slip."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r3-4#c1",
+            "source": "components_catalog.csv",
+            "score": 0.617152,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 3: sku=CMP-1003 | component_name=4.7uF 50V Electrolytic | category=Capacitors | unit_price_usd=0.15 | pack_size=10 | stock_qty=120 | reorder_point=50 | voltage_rating_v=50.0 | lead_time_days=5 | bin_location=Drawer-B2\nRow 4: sku=CMP-1004 | component_name=ATmega328P-PU | category=Microcontrollers | unit_price_usd=2.50 | pack_size=1 | stock_qty=45 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-C1"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r7-9#c3",
+            "source": "components_catalog.csv",
+            "score": 0.612285,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 7: sku=CMP-1007 | component_name=DHT11 Temperature/Humidity | category=Sensors | unit_price_usd=1.80 | pack_size=1 | stock_qty=22 | reorder_point=10 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Drawer-B5\nRow 8: sku=CMP-1008 | component_name=IRF540N N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.85 | pack_size=5 | stock_qty=60 | reorder_point=20 | voltage_rating_v=100.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 9: sku=CMP-1009 | component_name=16x2 LCD Display Module | category=Display Modules | unit_price_usd=4.20 | pack_size=1 | stock_qty=15 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=8 | bin_location=Shelf-C3"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r15-17#c6",
+            "source": "components_catalog.csv",
+            "score": 0.611579,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 15: sku=CMP-1015 | component_name=HC-SR04 Ultrasonic Sensor | category=Sensors | unit_price_usd=1.50 | pack_size=1 | stock_qty=18 | reorder_point=8 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Drawer-B5\nRow 16: sku=CMP-1016 | component_name=2N7000 N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.18 | pack_size=25 | stock_qty=200 | reorder_point=50 | voltage_rating_v=60.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 17: sku=CMP-1017 | component_name=OLED 0.96\" I2C Display | category=Display Modules | unit_price_usd=6.50 | pack_size=1 | stock_qty=4 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=8 | bin_location=Shelf-C3"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r26-28#c11",
+            "source": "components_catalog.csv",
+            "score": 0.609307,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 26: sku=CMP-1026 | component_name=4.7k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=50 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 27: sku=CMP-1027 | component_name=100uF 16V Electrolytic | category=Capacitors | unit_price_usd=0.20 | pack_size=10 | stock_qty=60 | reorder_point=50 | voltage_rating_v=16.0 | lead_time_days=5 | bin_location=Drawer-B2\nRow 28: sku=CMP-1028 | component_name=ATtiny85-20PU | category=Microcontrollers | unit_price_usd=1.20 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-C1"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r1-2#c0",
+            "source": "components_catalog.csv",
+            "score": 0.608845,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 1: sku=CMP-1001 | component_name=10k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=550 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 2: sku=CMP-1002 | component_name=1k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=180 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "lab_assembly_procedure.md#c3",
+          "lab_assembly_procedure.md#c4",
+          "lab_assembly_procedure.md#c2",
+          "components_catalog.csv#r3-4#c1",
+          "components_catalog.csv#r7-9#c3",
+          "components_catalog.csv#r15-17#c6",
+          "components_catalog.csv#r26-28#c11",
+          "components_catalog.csv#r1-2#c0"
+        ],
+        "tool_calls": [
+          {
+            "name": "csv_lookup",
+            "args": {
+              "column": "sku",
+              "value": "CMP-1026"
+            },
+            "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1026\", \"component_name\": \"4.7k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"50\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+            "blocked": false
+          }
+        ],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"I cannot answer this based on the provided documents.\",\n  \"sources\": [],\n  \"refused\": true\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 23519.83,
+        "tokens": 7294
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "oos-003",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [
+        {
+          "name": "csv_lookup",
+          "args": {
+            "mode": "exact",
+            "file_name": "components_catalog.csv",
+            "column": "sku",
+            "value": "CMP-1001"
+          },
+          "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1001\", \"component_name\": \"10k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"550\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+          "blocked": false
+        }
+      ],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the total monetary cost for a replenishment order of 500 units of CMP-1001, including shipping and handling fees?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "lab_assembly_procedure.md#c3",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.726171,
+            "content": "## 4. Low-Stock Replenishment Batch Sizing\nWhen a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs. The number of packs to order is then `ceil(total_quantity / pack_size)`."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r7-9#c3",
+            "source": "components_catalog.csv",
+            "score": 0.671141,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 7: sku=CMP-1007 | component_name=DHT11 Temperature/Humidity | category=Sensors | unit_price_usd=1.80 | pack_size=1 | stock_qty=22 | reorder_point=10 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Drawer-B5\nRow 8: sku=CMP-1008 | component_name=IRF540N N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.85 | pack_size=5 | stock_qty=60 | reorder_point=20 | voltage_rating_v=100.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 9: sku=CMP-1009 | component_name=16x2 LCD Display Module | category=Display Modules | unit_price_usd=4.20 | pack_size=1 | stock_qty=15 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=8 | bin_location=Shelf-C3"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r26-28#c11",
+            "source": "components_catalog.csv",
+            "score": 0.667342,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 26: sku=CMP-1026 | component_name=4.7k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=50 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 27: sku=CMP-1027 | component_name=100uF 16V Electrolytic | category=Capacitors | unit_price_usd=0.20 | pack_size=10 | stock_qty=60 | reorder_point=50 | voltage_rating_v=16.0 | lead_time_days=5 | bin_location=Drawer-B2\nRow 28: sku=CMP-1028 | component_name=ATtiny85-20PU | category=Microcontrollers | unit_price_usd=1.20 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-C1"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r5-6#c2",
+            "source": "components_catalog.csv",
+            "score": 0.66474,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 5: sku=CMP-1005 | component_name=LM7805 5V Voltage Regulator | category=Voltage Regulators | unit_price_usd=0.35 | pack_size=5 | stock_qty=80 | reorder_point=25 | voltage_rating_v=35.0 | lead_time_days=4 | bin_location=Rack-A3\nRow 6: sku=CMP-1006 | component_name=2.54mm 40-pin Male Header | category=Connectors | unit_price_usd=0.10 | pack_size=20 | stock_qty=300 | reorder_point=100 | voltage_rating_v=250.0 | lead_time_days=2 | bin_location=Bin-D1"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r3-4#c1",
+            "source": "components_catalog.csv",
+            "score": 0.663066,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 3: sku=CMP-1003 | component_name=4.7uF 50V Electrolytic | category=Capacitors | unit_price_usd=0.15 | pack_size=10 | stock_qty=120 | reorder_point=50 | voltage_rating_v=50.0 | lead_time_days=5 | bin_location=Drawer-B2\nRow 4: sku=CMP-1004 | component_name=ATmega328P-PU | category=Microcontrollers | unit_price_usd=2.50 | pack_size=1 | stock_qty=45 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-C1"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r101-102#c48",
+            "source": "components_catalog.csv",
+            "score": 0.662408,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 101: sku=DSP-1071 | component_name=MAX7219 8x8 LED Matrix Module | category=Display Modules | unit_price_usd=7.00 | pack_size=1 | stock_qty=6 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=10 | bin_location=Shelf-F1-04\nRow 102: sku=RES-1072 | component_name=22 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=700 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-17"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r15-17#c6",
+            "source": "components_catalog.csv",
+            "score": 0.662144,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 15: sku=CMP-1015 | component_name=HC-SR04 Ultrasonic Sensor | category=Sensors | unit_price_usd=1.50 | pack_size=1 | stock_qty=18 | reorder_point=8 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Drawer-B5\nRow 16: sku=CMP-1016 | component_name=2N7000 N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.18 | pack_size=25 | stock_qty=200 | reorder_point=50 | voltage_rating_v=60.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 17: sku=CMP-1017 | component_name=OLED 0.96\" I2C Display | category=Display Modules | unit_price_usd=6.50 | pack_size=1 | stock_qty=4 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=8 | bin_location=Shelf-C3"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r10-12#c4",
+            "source": "components_catalog.csv",
+            "score": 0.660986,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 10: sku=CMP-1010 | component_name=220 Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=400 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 11: sku=CMP-1011 | component_name=0.1uF 50V Ceramic | category=Capacitors | unit_price_usd=0.05 | pack_size=50 | stock_qty=750 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Drawer-B1\nRow 12: sku=CMP-1012 | component_name=ESP32-WROOM-32D | category=Microcontrollers | unit_price_usd=3.80 | pack_size=1 | stock_qty=30 | reorder_point=10 | voltage_rating_v=3.3 | lead_time_days=9 | bin_location=Shelf-C2"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "lab_assembly_procedure.md#c3",
+          "components_catalog.csv#r7-9#c3",
+          "components_catalog.csv#r26-28#c11",
+          "components_catalog.csv#r5-6#c2",
+          "components_catalog.csv#r3-4#c1",
+          "components_catalog.csv#r101-102#c48",
+          "components_catalog.csv#r15-17#c6",
+          "components_catalog.csv#r10-12#c4"
+        ],
+        "tool_calls": [
+          {
+            "name": "csv_lookup",
+            "args": {
+              "mode": "exact",
+              "file_name": "components_catalog.csv",
+              "column": "sku",
+              "value": "CMP-1001"
+            },
+            "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1001\", \"component_name\": \"10k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"550\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+            "blocked": false
+          }
+        ],
+        "raw_outputs": [
+          "```json\n{\"answer\": \"I cannot answer this based on the provided documents.\", \"sources\": [], \"refused\": true}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 15397.1,
+        "tokens": 8046
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "oos-005",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What are the common troubleshooting steps for a newly assembled board that fails to power on after following all assembly procedures?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "lab_assembly_procedure.md#c4",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.695357,
+            "content": "## 5. Kit Bill-of-Materials (BOM) Verification\nBefore initiating any prototype assembly, the kit BOM must be thoroughly verified:\n*   **Component Count:** Cross-reference each component SKU and required quantity against the physical inventory pulled for the kit.\n*   **Specification Match:** Ensure that the voltage rating, tolerance, and other critical specifications of the pulled components match the BOM requirements.\n*   **Visual Confirmation:** Visually confirm component type and orientation markings where applicable (e.g., polarized capacitors, IC pin 1).\n*   **Documentation:** Any discrepancies must be immediately reported and resolved before proceeding with assembly."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c2",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.66036,
+            "content": "## 3. Incoming Component Inspection Rules\nAll incoming components must undergo a visual and tolerance inspection:\n*   **Resistors:** Metal-film resistors must be verified to within 1% tolerance using a multimeter. Carbon-film resistors typically accept 5% tolerance.\n*   **Capacitors:** Bulk electrolytic capacitors must be within 10% of their stated capacitance. Ceramic capacitors generally have tighter tolerances but should be visually inspected for damage.\n*   **Visual Inspection:** Check for physical damage, correct labeling, and quantity against the packing slip."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c0",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.653607,
+            "content": "# VoltCraft Bench Electronics Assembly & Inventory Procedure\n\n## 1. ESD Grounding Checklist\nPrior to any component handling or assembly, ensure proper Electrostatic Discharge (ESD) precautions are observed:\n*   **ESD Mat:** Verify mat is clean, undamaged, and properly grounded to the common point ground.\n*   **Wrist Strap:** Ensure wrist strap is securely fastened to the operator's wrist and connected to the ESD mat's common point ground. Test continuity daily.\n*   **Footwear/Heel Straps:** If working in an ESD-safe area, ensure ESD-safe footwear or heel straps are worn and tested.\n*   **Tools:** All tools (soldering irons, tweezers, cutters) must be ESD-safe.\n*   **Packaging:** Components must remain in ESD-safe packaging until ready for use."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c1",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.634591,
+            "content": "## 2. Solder Reflow Profile Tolerances\nFor surface-mount device (SMD) assembly, adhere to the following reflow profile guidelines:\n*   **Preheat/Soak Zone:** Maintain a temperature range of 150°C to 200°C for 60-120 seconds. This allows for even heating and solvent evaporation.\n*   **Reflow Zone (Peak Temperature):** Achieve a peak temperature of 235°C to 245°C for 20-40 seconds above 217°C (liquidus). Exceeding 250°C or prolonged exposure can damage components.\n*   **Cooling Zone:** Rapid cooling is preferred, typically a ramp-down rate of 2-4°C/second, to ensure fine grain structure in solder joints."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r105-106#c50",
+            "source": "components_catalog.csv",
+            "score": 0.587751,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 105: sku=CAP-1075 | component_name=1000uF Electrolytic Capacitor 25V | category=Capacitors | unit_price_usd=0.45 | pack_size=10 | stock_qty=25 | reorder_point=20 | voltage_rating_v=25.0 | lead_time_days=6 | bin_location=Rack-A2-16\nRow 106: sku=MCU-1076 | component_name=Raspberry Pi Pico RP2040 | category=Microcontrollers | unit_price_usd=4.00 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=8 | bin_location=Drawer-B1-08"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r95-96#c45",
+            "source": "components_catalog.csv",
+            "score": 0.58512,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 95: sku=CAP-1065 | component_name=2.2uF Electrolytic Capacitor 50V | category=Capacitors | unit_price_usd=0.12 | pack_size=25 | stock_qty=200 | reorder_point=100 | voltage_rating_v=50.0 | lead_time_days=5 | bin_location=Rack-A2-14\nRow 96: sku=MCU-1066 | component_name=NodeMCU ESP32 Development Board | category=Microcontrollers | unit_price_usd=6.50 | pack_size=1 | stock_qty=7 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=9 | bin_location=Drawer-B1-07"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r155-156#c75",
+            "source": "components_catalog.csv",
+            "score": 0.583873,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 155: sku=CAP-1125 | component_name=1uF Tantalum Capacitor 16V | category=Capacitors | unit_price_usd=0.30 | pack_size=20 | stock_qty=70 | reorder_point=40 | voltage_rating_v=16.0 | lead_time_days=6 | bin_location=Rack-A2-26\nRow 156: sku=MCU-1126 | component_name=Arduino Mega 2560 R3 | category=Microcontrollers | unit_price_usd=12.00 | pack_size=1 | stock_qty=3 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=10 | bin_location=Drawer-B1-13"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r67-68#c31",
+            "source": "components_catalog.csv",
+            "score": 0.583117,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 67: sku=CAP-1037 | component_name=10nF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1500 | reorder_point=800 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A2-10\nRow 68: sku=MCU-1038 | component_name=ESP8266 ESP-01 Module | category=Microcontrollers | unit_price_usd=1.50 | pack_size=2 | stock_qty=25 | reorder_point=10 | voltage_rating_v=3.3 | lead_time_days=7 | bin_location=Drawer-B1-04"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "lab_assembly_procedure.md#c4",
+          "lab_assembly_procedure.md#c2",
+          "lab_assembly_procedure.md#c0",
+          "lab_assembly_procedure.md#c1",
+          "components_catalog.csv#r105-106#c50",
+          "components_catalog.csv#r95-96#c45",
+          "components_catalog.csv#r155-156#c75",
+          "components_catalog.csv#r67-68#c31"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"I cannot answer this based on the provided documents.\",\n  \"sources\": [],\n  \"refused\": true\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 15228.34,
+        "tokens": 3303
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "edge-001",
+    "response": {
+      "answer": "I cannot answer this based on the provided documents.",
+      "sources": [],
+      "refused": true,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "Given that the 1k Ohm 0.25W Metal Film resistor (CMP-1002) has a stock quantity of 180 and a reorder point of 200, what ESD precaution should be taken regarding its packaging before it is ready for use?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "lab_assembly_procedure.md#c2",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.690406,
+            "content": "## 3. Incoming Component Inspection Rules\nAll incoming components must undergo a visual and tolerance inspection:\n*   **Resistors:** Metal-film resistors must be verified to within 1% tolerance using a multimeter. Carbon-film resistors typically accept 5% tolerance.\n*   **Capacitors:** Bulk electrolytic capacitors must be within 10% of their stated capacitance. Ceramic capacitors generally have tighter tolerances but should be visually inspected for damage.\n*   **Visual Inspection:** Check for physical damage, correct labeling, and quantity against the packing slip."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c0",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.687999,
+            "content": "# VoltCraft Bench Electronics Assembly & Inventory Procedure\n\n## 1. ESD Grounding Checklist\nPrior to any component handling or assembly, ensure proper Electrostatic Discharge (ESD) precautions are observed:\n*   **ESD Mat:** Verify mat is clean, undamaged, and properly grounded to the common point ground.\n*   **Wrist Strap:** Ensure wrist strap is securely fastened to the operator's wrist and connected to the ESD mat's common point ground. Test continuity daily.\n*   **Footwear/Heel Straps:** If working in an ESD-safe area, ensure ESD-safe footwear or heel straps are worn and tested.\n*   **Tools:** All tools (soldering irons, tweezers, cutters) must be ESD-safe.\n*   **Packaging:** Components must remain in ESD-safe packaging until ready for use."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c3",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.682134,
+            "content": "## 4. Low-Stock Replenishment Batch Sizing\nWhen a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs. The number of packs to order is then `ceil(total_quantity / pack_size)`."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r91-92#c43",
+            "source": "components_catalog.csv",
+            "score": 0.666123,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 91: sku=RES-1061 | component_name=0 Ohm Jumper Resistor 1/4W | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1800 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-14\nRow 92: sku=RES-1062 | component_name=680 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=500 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-15"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r61-62#c28",
+            "source": "components_catalog.csv",
+            "score": 0.665117,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 61: sku=RES-1031 | component_name=5.6k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=950 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-09\nRow 62: sku=RES-1032 | component_name=2.2k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=400 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-10"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r31-32#c13",
+            "source": "components_catalog.csv",
+            "score": 0.660717,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 31: sku=RES-1001 | component_name=10k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1500 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-01\nRow 32: sku=RES-1002 | component_name=1k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=800 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-02"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r33-34#c14",
+            "source": "components_catalog.csv",
+            "score": 0.660398,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 33: sku=RES-1003 | component_name=4.7k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=450 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-03\nRow 34: sku=RES-1004 | component_name=220 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1200 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-04"
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c4",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.659236,
+            "content": "## 5. Kit Bill-of-Materials (BOM) Verification\nBefore initiating any prototype assembly, the kit BOM must be thoroughly verified:\n*   **Component Count:** Cross-reference each component SKU and required quantity against the physical inventory pulled for the kit.\n*   **Specification Match:** Ensure that the voltage rating, tolerance, and other critical specifications of the pulled components match the BOM requirements.\n*   **Visual Confirmation:** Visually confirm component type and orientation markings where applicable (e.g., polarized capacitors, IC pin 1).\n*   **Documentation:** Any discrepancies must be immediately reported and resolved before proceeding with assembly."
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "lab_assembly_procedure.md#c2",
+          "lab_assembly_procedure.md#c0",
+          "lab_assembly_procedure.md#c3",
+          "components_catalog.csv#r91-92#c43",
+          "components_catalog.csv#r61-62#c28",
+          "components_catalog.csv#r31-32#c13",
+          "components_catalog.csv#r33-34#c14",
+          "lab_assembly_procedure.md#c4"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"I cannot answer this based on the provided documents.\",\n  \"sources\": [],\n  \"refused\": true\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 2689.05,
+        "tokens": 3340
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "edge-003",
+    "response": {
+      "answer": "The minimum duration for the preheat/soak zone during SMD assembly is 60 seconds [source: lab_assembly_procedure.md].",
+      "sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "What is the minimum duration in seconds for the preheat/soak zone during SMD assembly?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "lab_assembly_procedure.md#c1",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.781984,
+            "content": "## 2. Solder Reflow Profile Tolerances\nFor surface-mount device (SMD) assembly, adhere to the following reflow profile guidelines:\n*   **Preheat/Soak Zone:** Maintain a temperature range of 150°C to 200°C for 60-120 seconds. This allows for even heating and solvent evaporation.\n*   **Reflow Zone (Peak Temperature):** Achieve a peak temperature of 235°C to 245°C for 20-40 seconds above 217°C (liquidus). Exceeding 250°C or prolonged exposure can damage components.\n*   **Cooling Zone:** Rapid cooling is preferred, typically a ramp-down rate of 2-4°C/second, to ensure fine grain structure in solder joints."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c2",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.646446,
+            "content": "## 3. Incoming Component Inspection Rules\nAll incoming components must undergo a visual and tolerance inspection:\n*   **Resistors:** Metal-film resistors must be verified to within 1% tolerance using a multimeter. Carbon-film resistors typically accept 5% tolerance.\n*   **Capacitors:** Bulk electrolytic capacitors must be within 10% of their stated capacitance. Ceramic capacitors generally have tighter tolerances but should be visually inspected for damage.\n*   **Visual Inspection:** Check for physical damage, correct labeling, and quantity against the packing slip."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c4",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.630333,
+            "content": "## 5. Kit Bill-of-Materials (BOM) Verification\nBefore initiating any prototype assembly, the kit BOM must be thoroughly verified:\n*   **Component Count:** Cross-reference each component SKU and required quantity against the physical inventory pulled for the kit.\n*   **Specification Match:** Ensure that the voltage rating, tolerance, and other critical specifications of the pulled components match the BOM requirements.\n*   **Visual Confirmation:** Visually confirm component type and orientation markings where applicable (e.g., polarized capacitors, IC pin 1).\n*   **Documentation:** Any discrepancies must be immediately reported and resolved before proceeding with assembly."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c0",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.63024,
+            "content": "# VoltCraft Bench Electronics Assembly & Inventory Procedure\n\n## 1. ESD Grounding Checklist\nPrior to any component handling or assembly, ensure proper Electrostatic Discharge (ESD) precautions are observed:\n*   **ESD Mat:** Verify mat is clean, undamaged, and properly grounded to the common point ground.\n*   **Wrist Strap:** Ensure wrist strap is securely fastened to the operator's wrist and connected to the ESD mat's common point ground. Test continuity daily.\n*   **Footwear/Heel Straps:** If working in an ESD-safe area, ensure ESD-safe footwear or heel straps are worn and tested.\n*   **Tools:** All tools (soldering irons, tweezers, cutters) must be ESD-safe.\n*   **Packaging:** Components must remain in ESD-safe packaging until ready for use."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c3",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.603469,
+            "content": "## 4. Low-Stock Replenishment Batch Sizing\nWhen a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs. The number of packs to order is then `ceil(total_quantity / pack_size)`."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r111-112#c53",
+            "source": "components_catalog.csv",
+            "score": 0.592733,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 111: sku=DSP-1081 | component_name=SSD1306 128x64 OLED Display (SPI) | category=Display Modules | unit_price_usd=4.80 | pack_size=1 | stock_qty=7 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=9 | bin_location=Shelf-F1-05\nRow 112: sku=RES-1082 | component_name=47k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=50 | stock_qty=280 | reorder_point=150 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A1-19"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r161-161#c78",
+            "source": "components_catalog.csv",
+            "score": 0.586616,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 161: sku=DSP-1131 | component_name=Dot Matrix LED Display 8x8 Red | category=Display Modules | unit_price_usd=1.50 | pack_size=5 | stock_qty=30 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Shelf-F1-10"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r81-82#c38",
+            "source": "components_catalog.csv",
+            "score": 0.585897,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 81: sku=DSP-1051 | component_name=TM1637 4-Digit 7-Segment Display Module | category=Display Modules | unit_price_usd=2.80 | pack_size=1 | stock_qty=9 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-F1-03\nRow 82: sku=RES-1052 | component_name=470 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=650 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-12"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "lab_assembly_procedure.md#c1",
+          "lab_assembly_procedure.md#c2",
+          "lab_assembly_procedure.md#c4",
+          "lab_assembly_procedure.md#c0",
+          "lab_assembly_procedure.md#c3",
+          "components_catalog.csv#r111-112#c53",
+          "components_catalog.csv#r161-161#c78",
+          "components_catalog.csv#r81-82#c38"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"The minimum duration for the preheat/soak zone during SMD assembly is 60 seconds [source: lab_assembly_procedure.md].\",\n  \"sources\": [\n    \"lab_assembly_procedure.md\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1223.81,
+        "tokens": 3139
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "case_id": "edge-004",
+    "response": {
+      "answer": "During the reflow zone, the peak temperature must not exceed 250°C (or prolonged exposure) to prevent component damage.",
+      "sources": [
+        "lab_assembly_procedure.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "contract_violation": false,
+      "trace": {
+        "question": "During the reflow zone, what peak temperature must not be exceeded to prevent component damage?",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "lab_assembly_procedure.md#c1",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.783764,
+            "content": "## 2. Solder Reflow Profile Tolerances\nFor surface-mount device (SMD) assembly, adhere to the following reflow profile guidelines:\n*   **Preheat/Soak Zone:** Maintain a temperature range of 150°C to 200°C for 60-120 seconds. This allows for even heating and solvent evaporation.\n*   **Reflow Zone (Peak Temperature):** Achieve a peak temperature of 235°C to 245°C for 20-40 seconds above 217°C (liquidus). Exceeding 250°C or prolonged exposure can damage components.\n*   **Cooling Zone:** Rapid cooling is preferred, typically a ramp-down rate of 2-4°C/second, to ensure fine grain structure in solder joints."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c2",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.671693,
+            "content": "## 3. Incoming Component Inspection Rules\nAll incoming components must undergo a visual and tolerance inspection:\n*   **Resistors:** Metal-film resistors must be verified to within 1% tolerance using a multimeter. Carbon-film resistors typically accept 5% tolerance.\n*   **Capacitors:** Bulk electrolytic capacitors must be within 10% of their stated capacitance. Ceramic capacitors generally have tighter tolerances but should be visually inspected for damage.\n*   **Visual Inspection:** Check for physical damage, correct labeling, and quantity against the packing slip."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c4",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.633029,
+            "content": "## 5. Kit Bill-of-Materials (BOM) Verification\nBefore initiating any prototype assembly, the kit BOM must be thoroughly verified:\n*   **Component Count:** Cross-reference each component SKU and required quantity against the physical inventory pulled for the kit.\n*   **Specification Match:** Ensure that the voltage rating, tolerance, and other critical specifications of the pulled components match the BOM requirements.\n*   **Visual Confirmation:** Visually confirm component type and orientation markings where applicable (e.g., polarized capacitors, IC pin 1).\n*   **Documentation:** Any discrepancies must be immediately reported and resolved before proceeding with assembly."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c0",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.614602,
+            "content": "# VoltCraft Bench Electronics Assembly & Inventory Procedure\n\n## 1. ESD Grounding Checklist\nPrior to any component handling or assembly, ensure proper Electrostatic Discharge (ESD) precautions are observed:\n*   **ESD Mat:** Verify mat is clean, undamaged, and properly grounded to the common point ground.\n*   **Wrist Strap:** Ensure wrist strap is securely fastened to the operator's wrist and connected to the ESD mat's common point ground. Test continuity daily.\n*   **Footwear/Heel Straps:** If working in an ESD-safe area, ensure ESD-safe footwear or heel straps are worn and tested.\n*   **Tools:** All tools (soldering irons, tweezers, cutters) must be ESD-safe.\n*   **Packaging:** Components must remain in ESD-safe packaging until ready for use."
+          },
+          {
+            "chunk_id": "lab_assembly_procedure.md#c3",
+            "source": "lab_assembly_procedure.md",
+            "score": 0.612115,
+            "content": "## 4. Low-Stock Replenishment Batch Sizing\nWhen a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs. The number of packs to order is then `ceil(total_quantity / pack_size)`."
+          },
+          {
+            "chunk_id": "components_catalog.csv#r91-92#c43",
+            "source": "components_catalog.csv",
+            "score": 0.611568,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 91: sku=RES-1061 | component_name=0 Ohm Jumper Resistor 1/4W | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1800 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-14\nRow 92: sku=RES-1062 | component_name=680 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=500 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-15"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r111-112#c53",
+            "source": "components_catalog.csv",
+            "score": 0.608034,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 111: sku=DSP-1081 | component_name=SSD1306 128x64 OLED Display (SPI) | category=Display Modules | unit_price_usd=4.80 | pack_size=1 | stock_qty=7 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=9 | bin_location=Shelf-F1-05\nRow 112: sku=RES-1082 | component_name=47k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=50 | stock_qty=280 | reorder_point=150 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A1-19"
+          },
+          {
+            "chunk_id": "components_catalog.csv#r81-82#c38",
+            "source": "components_catalog.csv",
+            "score": 0.607814,
+            "content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 81: sku=DSP-1051 | component_name=TM1637 4-Digit 7-Segment Display Module | category=Display Modules | unit_price_usd=2.80 | pack_size=1 | stock_qty=9 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-F1-03\nRow 82: sku=RES-1052 | component_name=470 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=650 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-12"
+          }
+        ],
+        "retrieved_chunk_ids": [
+          "lab_assembly_procedure.md#c1",
+          "lab_assembly_procedure.md#c2",
+          "lab_assembly_procedure.md#c4",
+          "lab_assembly_procedure.md#c0",
+          "lab_assembly_procedure.md#c3",
+          "components_catalog.csv#r91-92#c43",
+          "components_catalog.csv#r111-112#c53",
+          "components_catalog.csv#r81-82#c38"
+        ],
+        "tool_calls": [],
+        "raw_outputs": [
+          "```json\n{\n  \"answer\": \"During the reflow zone, the peak temperature must not exceed 250°C (or prolonged exposure) to prevent component damage.\",\n  \"sources\": [\n    \"lab_assembly_procedure.md\"\n  ],\n  \"refused\": false\n}\n```"
+        ],
+        "contract_retries": 0,
+        "latency_ms": 1169.41,
+        "tokens": 3242
+      }
+    }
+  }
+]

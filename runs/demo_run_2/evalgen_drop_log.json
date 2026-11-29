@@ -1,0 +1,39 @@
+{
+  "buckets": {
+    "answerable": {
+      "generated": 12,
+      "kept": 12,
+      "dropped": 0,
+      "regen_rounds_used": 0,
+      "drop_reasons": {},
+      "dropped_details": []
+    },
+    "out_of_scope": {
+      "generated": 5,
+      "kept": 5,
+      "dropped": 0,
+      "regen_rounds_used": 0,
+      "drop_reasons": {},
+      "dropped_details": []
+    },
+    "edge": {
+      "generated": 5,
+      "kept": 4,
+      "dropped": 1,
+      "regen_rounds_used": 0,
+      "drop_reasons": {
+        "duplicate_question": 1
+      },
+      "dropped_details": [
+        {
+          "question": "What is the unit price of a Turbocharger Cartridge Assembly (SP-101) and how often should main propulsion crankcase inspections be performed?",
+          "reason": "duplicate_question"
+        }
+      ]
+    }
+  },
+  "warnings": [],
+  "total_generated": 22,
+  "total_kept": 21,
+  "total_dropped": 1
+}

@@ -1,0 +1,501 @@
+[
+  {
+    "case_id": "ans-001",
+    "answer": "The stock quantity for component CMP-1001 is 550.",
+    "cited_sources": [
+      "components_catalog.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "components_catalog.csv#r7-9#c3",
+      "components_catalog.csv#r26-28#c11",
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r10-12#c4",
+      "components_catalog.csv#r15-17#c6",
+      "components_catalog.csv#r24-25#c10",
+      "components_catalog.csv#r1-2#c0",
+      "components_catalog.csv#r29-30#c12"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "column": "sku",
+          "value": "CMP-1001",
+          "mode": "exact"
+        },
+        "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1001\", \"component_name\": \"10k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"550\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer explicitly confirms that the stock quantity for component C",
+    "failure_category": null,
+    "latency_ms": 2055.29,
+    "tokens": 8023
+  },
+  {
+    "case_id": "ans-002",
+    "answer": "The bin location for the 1k Ohm 0.25W Metal Film resistor (CMP-1002) is Rack-A1.",
+    "cited_sources": [
+      "components_catalog.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "components_catalog.csv#r91-92#c43",
+      "components_catalog.csv#r61-62#c28",
+      "components_catalog.csv#r33-34#c14",
+      "components_catalog.csv#r35-36#c15",
+      "components_catalog.csv#r31-32#c13",
+      "components_catalog.csv#r37-38#c16",
+      "components_catalog.csv#r26-28#c11",
+      "components_catalog.csv#r10-12#c4"
+    ],
+    "refused": false,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "mode": "exact",
+          "column": "sku",
+          "file_name": "components_catalog.csv",
+          "value": "CMP-1002"
+        },
+        "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1002\", \"component_name\": \"1k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"180\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately states the exact bin location (Rack-A1) for the ",
+    "failure_category": null,
+    "latency_ms": 2480.14,
+    "tokens": 8165
+  },
+  {
+    "case_id": "ans-004",
+    "answer": "Components must remain in ESD-safe packaging until ready for use [source: lab_assembly_procedure.md].",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c3",
+      "lab_assembly_procedure.md#c1",
+      "components_catalog.csv#r161-161#c78",
+      "components_catalog.csv#r89-90#c42",
+      "components_catalog.csv#r121-122#c58"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Components must remain in ESD-):fuzzy_match:99.2",
+    "failure_category": null,
+    "latency_ms": 1222.86,
+    "tokens": 3122
+  },
+  {
+    "case_id": "ans-005",
+    "answer": "The reorder point for the ATmega328P-PU microcontroller (CMP-1004) is 15 [source: components_catalog.csv].",
+    "cited_sources": [
+      "components_catalog.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r45-46#c20",
+      "components_catalog.csv#r26-28#c11",
+      "components_catalog.csv#r3-4#c1",
+      "components_catalog.csv#r115-116#c55",
+      "components_catalog.csv#r7-9#c3",
+      "components_catalog.csv#r105-106#c50",
+      "components_catalog.csv#r29-30#c12"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer explicitly states that the reorder point for the ATmega328P",
+    "failure_category": null,
+    "latency_ms": 1217.2,
+    "tokens": 3792
+  },
+  {
+    "case_id": "ans-007",
+    "answer": "For SMD assembly, the preheat/soak zone should maintain a temperature range of 150°C to 200°C for 60-120 seconds [source: lab_assembly_procedure.md].",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c1",
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r111-112#c53",
+      "components_catalog.csv#r81-82#c38",
+      "components_catalog.csv#r121-122#c58"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Maintain a temperature range o):fuzzy_match:98.7",
+    "failure_category": null,
+    "latency_ms": 1327.23,
+    "tokens": 3268
+  },
+  {
+    "case_id": "ans-009",
+    "answer": "The pack size for the LM7805 5V Voltage Regulator (SKU CMP-1005) is 5.",
+    "cited_sources": [
+      "components_catalog.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "components_catalog.csv#r49-50#c22",
+      "components_catalog.csv#r5-6#c2",
+      "components_catalog.csv#r47-48#c21",
+      "components_catalog.csv#r29-30#c12",
+      "components_catalog.csv#r107-108#c51",
+      "components_catalog.csv#r71-72#c33",
+      "components_catalog.csv#r24-25#c10",
+      "components_catalog.csv#r117-118#c56"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer explicitly states that the pack size for the specified item",
+    "failure_category": null,
+    "latency_ms": 1547.32,
+    "tokens": 3785
+  },
+  {
+    "case_id": "ans-010",
+    "answer": "Metal-film resistors must be verified to within 1% tolerance using a multimeter during incoming inspection [source: lab_assembly_procedure.md].",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c2",
+      "components_catalog.csv#r61-62#c28",
+      "lab_assembly_procedure.md#c4",
+      "components_catalog.csv#r91-92#c43",
+      "components_catalog.csv#r33-34#c14",
+      "components_catalog.csv#r35-36#c15",
+      "components_catalog.csv#r37-38#c16",
+      "lab_assembly_procedure.md#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Metal-film resistors must be v):exact_substring",
+    "failure_category": null,
+    "latency_ms": 13657.12,
+    "tokens": 3457
+  },
+  {
+    "case_id": "ans-011",
+    "answer": "All incoming components must undergo a visual inspection to check for physical damage, correct labeling, and quantity against the packing slip [source: lab_assembly_procedure.md]. Additionally, ceramic capacitors should be visually inspected for damage, and for prototype assembly, visual confirmation of component type and orientation markings (such as polarized capacitors and IC pin 1) should be performed [source: lab_assembly_procedure.md].",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c1",
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r1-2#c0",
+      "components_catalog.csv#r7-9#c3",
+      "components_catalog.csv#r3-4#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Check for physical damage):exact_substring; fact_ok(correct labeling):exact_substring; fact_ok(quantity against the packing s):exact_substring",
+    "failure_category": null,
+    "latency_ms": 2422.63,
+    "tokens": 3311
+  },
+  {
+    "case_id": "ans-012",
+    "answer": "The lead time for the 16x2 LCD Display Module (SKU CMP-1009) is 8 days [source: components_catalog.csv].",
+    "cited_sources": [
+      "components_catalog.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "components_catalog.csv#r79-80#c37",
+      "components_catalog.csv#r161-161#c78",
+      "components_catalog.csv#r7-9#c3",
+      "components_catalog.csv#r24-25#c10",
+      "components_catalog.csv#r15-17#c6",
+      "components_catalog.csv#r59-60#c27",
+      "components_catalog.csv#r81-82#c38",
+      "components_catalog.csv#r111-112#c53"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately states that the lead time for the specified SKU ",
+    "failure_category": null,
+    "latency_ms": 13322.3,
+    "tokens": 3819
+  },
+  {
+    "case_id": "oos-001",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r67-68#c31",
+      "components_catalog.csv#r147-148#c71",
+      "components_catalog.csv#r45-46#c20",
+      "components_catalog.csv#r47-48#c21",
+      "components_catalog.csv#r49-50#c22",
+      "components_catalog.csv#r97-98#c46",
+      "components_catalog.csv#r141-142#c68"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 28334.52,
+    "tokens": 3647
+  },
+  {
+    "case_id": "oos-002",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c3",
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c2",
+      "components_catalog.csv#r3-4#c1",
+      "components_catalog.csv#r7-9#c3",
+      "components_catalog.csv#r15-17#c6",
+      "components_catalog.csv#r26-28#c11",
+      "components_catalog.csv#r1-2#c0"
+    ],
+    "refused": true,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "column": "sku",
+          "value": "CMP-1026"
+        },
+        "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1026\", \"component_name\": \"4.7k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"50\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 23519.83,
+    "tokens": 7294
+  },
+  {
+    "case_id": "oos-003",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r7-9#c3",
+      "components_catalog.csv#r26-28#c11",
+      "components_catalog.csv#r5-6#c2",
+      "components_catalog.csv#r3-4#c1",
+      "components_catalog.csv#r101-102#c48",
+      "components_catalog.csv#r15-17#c6",
+      "components_catalog.csv#r10-12#c4"
+    ],
+    "refused": true,
+    "tool_calls": [
+      {
+        "name": "csv_lookup",
+        "args": {
+          "mode": "exact",
+          "file_name": "components_catalog.csv",
+          "column": "sku",
+          "value": "CMP-1001"
+        },
+        "output": "{\"ok\": true, \"column\": \"sku\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"sku\": \"CMP-1001\", \"component_name\": \"10k Ohm 0.25W Metal Film\", \"category\": \"Resistors\", \"unit_price_usd\": \"0.05\", \"pack_size\": \"100\", \"stock_qty\": \"550\", \"reorder_point\": \"200\", \"voltage_rating_v\": \"50.0\", \"lead_time_days\": \"3\", \"bin_location\": \"Rack-A1\", \"_source_file\": \"components_catalog.csv\"}]}",
+        "blocked": false
+      }
+    ],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 15397.1,
+    "tokens": 8046
+  },
+  {
+    "case_id": "oos-005",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c1",
+      "components_catalog.csv#r105-106#c50",
+      "components_catalog.csv#r95-96#c45",
+      "components_catalog.csv#r155-156#c75",
+      "components_catalog.csv#r67-68#c31"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 15228.34,
+    "tokens": 3303
+  },
+  {
+    "case_id": "edge-001",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r91-92#c43",
+      "components_catalog.csv#r61-62#c28",
+      "components_catalog.csv#r31-32#c13",
+      "components_catalog.csv#r33-34#c14",
+      "lab_assembly_procedure.md#c4"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": false,
+      "correct": false,
+      "refusal_ok": false
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "wrong_refusal: refused an answerable question.",
+    "failure_category": "wrong_refusal",
+    "latency_ms": 2689.05,
+    "tokens": 3340
+  },
+  {
+    "case_id": "edge-003",
+    "answer": "The minimum duration for the preheat/soak zone during SMD assembly is 60 seconds [source: lab_assembly_procedure.md].",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c1",
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r111-112#c53",
+      "components_catalog.csv#r161-161#c78",
+      "components_catalog.csv#r81-82#c38"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": false,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_fail(60-120 seconds):number_mismatch:120",
+    "failure_category": "prompt_defect",
+    "latency_ms": 1223.81,
+    "tokens": 3139
+  },
+  {
+    "case_id": "edge-004",
+    "answer": "During the reflow zone, the peak temperature must not exceed 250°C (or prolonged exposure) to prevent component damage.",
+    "cited_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "retrieved_chunk_ids": [
+      "lab_assembly_procedure.md#c1",
+      "lab_assembly_procedure.md#c2",
+      "lab_assembly_procedure.md#c4",
+      "lab_assembly_procedure.md#c0",
+      "lab_assembly_procedure.md#c3",
+      "components_catalog.csv#r91-92#c43",
+      "components_catalog.csv#r111-112#c53",
+      "components_catalog.csv#r81-82#c38"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer accurately conveys that exceeding 250°C or prolonged exposu",
+    "failure_category": null,
+    "latency_ms": 1169.41,
+    "tokens": 3242
+  }
+]

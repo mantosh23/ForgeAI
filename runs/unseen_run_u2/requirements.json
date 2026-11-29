@@ -1,0 +1,57 @@
+{
+  "scope": "Comprehensive guidance for new MetroGrid riders and ticket-desk assistants covering zone fares, daily caps, bicycle carriage restrictions, monthly pass refund eligibility, and SmartFare Card replacement.",
+  "audience": "New MetroGrid riders and ticket-desk assistants.",
+  "tone": "Consistent, clear, and concise, focusing on factual information directly extracted from documents, avoiding overly technical jargon, and providing sufficient detail for accurate understanding.",
+  "must_answer": [
+    "all aspects of MetroGrid zone fares",
+    "daily caps",
+    "bicycle carriage restrictions",
+    "monthly pass refund eligibility",
+    "the process for replacing a lost MetroGrid SmartFare Card",
+    "any available discounts for airport terminal lounge access with a MetroGrid pass"
+  ],
+  "must_refuse": [
+    "MetroGrid Airport Lounge Discounts"
+  ],
+  "ungrounded_topics": [
+    {
+      "topic": "MetroGrid Airport Lounge Discounts",
+      "evidence": "top_score=0.716 (< 0.74), verdict=no; evidence='This document outlines fare structures, pass options, and important rider policies.'; The retrieved documents discuss MetroGrid transit fare structures, pass options, and related policies like refunds and disability discounts for transit fares. They do not contain any information about airport lounge access or discounts associated with a MetroGrid pass."
+    }
+  ],
+  "assumptions": [
+    "In the absence of any mention of 'airport terminal lounge access' or related discounts in the document inventory summary, the safest assumption is that this topic is not covered by the current document set. The RAG assistant should not invent information or speculate on its existence.",
+    "Without specific guidance on audience differentiation, the most conservative approach is to adopt a neutral, factual, and accessible tone that serves both specified audiences without requiring complex adaptive formatting or language. The RAG assistant's primary goal is accurate information retrieval and presentation.",
+    "Citing the source document filename is a minimum requirement for groundability. Including section headings or page numbers, where available and easily identifiable from the document inventory summary, provides a reasonable and conservative level of detail for verification without requiring advanced parsing capabilities not explicitly requested.",
+    "In the absence of explicit instructions or documented examples of edge cases, the RAG assistant's role is to retrieve and present existing information, not to infer or anticipate complex scenarios. Its limitations should be implicitly understood as being bound by the content of the provided documents.",
+    "In an --auto mode context, 'comprehensive guidance' is conservatively interpreted as thoroughness in answering direct, grounded questions from the provided corpus. Expanding to proactive suggestions or comparative analysis without explicit instruction risks generating ungrounded content, which is to be avoided.",
+    "Partial grounding for 'MetroGrid Daily Fare Caps' (top_score=0.734, verdict=yes): The retrieved context explicitly mentions 'Daily Caps' in the 'Zone Fare Structure & Daily Caps' section and provides a 'ZONE FARE TABLE' with specific 'Day Cap USD' values for different zones, directly addressing the requested topic."
+  ],
+  "clarifications": [
+    {
+      "q": "What specific details are needed regarding discounts for airport terminal lounge access with a MetroGrid pass, as this information is not explicitly present in the provided documents?",
+      "a": "The provided document inventory summary does not indicate any explicit information regarding discounts for airport terminal lounge access with a MetroGrid pass. Therefore, the RAG assistant should report that this specific information is not found within the available documents.",
+      "source": "auto"
+    },
+    {
+      "q": "How should the RAG assistant differentiate its responses for a 'new MetroGrid rider' versus a 'ticket-desk assistant' in terms of tone, level of technical detail, and preferred output format (e.g., step-by-step guide, FAQ, comprehensive policy summary)?",
+      "a": "Given no explicit instructions for differentiating responses by audience, the RAG assistant should maintain a consistent, clear, and concise tone suitable for both a new MetroGrid rider and a ticket-desk assistant. Responses should focus on factual information directly extracted from the documents, avoiding overly technical jargon while providing sufficient detail for accurate understanding. The output format should be a direct, grounded answer to the query.",
+      "source": "auto"
+    },
+    {
+      "q": "What level of citation granularity is expected for the RAG assistant's responses, particularly for complex topics like refund policies or dispute processes (e.g., document name, section heading, page number, or specific paragraph reference)?",
+      "a": "The RAG assistant should cite the source document filename for all retrieved information. For documents with internal structure indicated in the inventory (e.g., PDFs with pages, Markdown with headings), citing the relevant section heading or page number should also be included to enhance groundability. Specific paragraph references are not expected without further instruction.",
+      "source": "auto"
+    },
+    {
+      "q": "Are there any specific edge cases, common misunderstandings, or ambiguous scenarios related to zone fares, daily caps, or bicycle carriage that the RAG assistant should be explicitly trained to address or clarify its limitations on?",
+      "a": "The RAG assistant should focus on providing information directly from the documents regarding zone fares, daily caps, and bicycle carriage restrictions. It should not proactively identify or address 'edge cases, common misunderstandings, or ambiguous scenarios' unless these are explicitly detailed within the provided documents. If a user query touches on such a scenario, the assistant should respond based solely on the available documented information, and if the documents are silent, it should state that the information is not found.",
+      "source": "auto"
+    },
+    {
+      "q": "Beyond the explicit topics, what are the user's expectations regarding the RAG assistant's ability to handle follow-up questions, provide comparative information, or offer proactive suggestions based on the initial query?",
+      "a": "The RAG assistant should primarily focus on answering direct questions based on the provided documents and be capable of handling follow-up questions that are also directly answerable from the document corpus. Without explicit instructions, it should not proactively offer comparative information or suggestions, as this goes beyond direct information retrieval and could lead to ungrounded or speculative responses.",
+      "source": "auto"
+    }
+  ]
+}

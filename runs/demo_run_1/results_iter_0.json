@@ -1,0 +1,410 @@
+[
+  {
+    "case_id": "ans-001",
+    "answer": "Full-time employees with 0 to 3 years of tenure accrue 18 PTO days per calendar year.",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c0",
+      "benefits_overview.pdf#p1#c1",
+      "benefits_overview.pdf#p2#c0",
+      "remote_and_expenses.md#c1",
+      "remote_and_expenses.md#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(18 PTO days):exact_substring",
+    "failure_category": null,
+    "latency_ms": 1703.5,
+    "tokens": 1577
+  },
+  {
+    "case_id": "ans-002",
+    "answer": "Employees with 0 to 3 years of tenure may carry over at most 5 unused PTO days into the next year.",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c0",
+      "benefits_overview.pdf#p1#c1",
+      "benefits_overview.pdf#p2#c0",
+      "remote_and_expenses.md#c1",
+      "benefits_overview.pdf#p2#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The candidate answer correctly specifies that employees with 0 to 3 years of ten",
+    "failure_category": null,
+    "latency_ms": 1738.33,
+    "tokens": 1481
+  },
+  {
+    "case_id": "ans-004",
+    "answer": "Hardware MFA security keys must be registered on Day 1 before accessing source repositories.",
+    "cited_sources": [
+      "onboarding_security.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "onboarding_security.txt#c0",
+      "onboarding_security.txt#c1",
+      "benefits_overview.pdf#p2#c1",
+      "remote_and_expenses.md#c1",
+      "remote_and_expenses.md#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(on Day 1 before accessing sour):exact_substring",
+    "failure_category": null,
+    "latency_ms": 1704.88,
+    "tokens": 1379
+  },
+  {
+    "case_id": "ans-005",
+    "answer": "Carried-over PTO days expire if unused by March 31 of the following calendar year.",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c1",
+      "benefits_overview.pdf#p1#c0",
+      "benefits_overview.pdf#p2#c1",
+      "onboarding_security.txt#c1",
+      "benefits_overview.pdf#p2#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(March 31 of the following cale):exact_substring",
+    "failure_category": null,
+    "latency_ms": 2227.41,
+    "tokens": 1403
+  },
+  {
+    "case_id": "ans-007",
+    "answer": "Suspected phishing emails, compromised passwords, or lost facility badges must be reported to InfoSec within 1 hour.",
+    "cited_sources": [
+      "onboarding_security.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "onboarding_security.txt#c1",
+      "onboarding_security.txt#c0",
+      "benefits_overview.pdf#p2#c1",
+      "benefits_overview.pdf#p1#c1",
+      "remote_and_expenses.md#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(within 1 hour):exact_substring",
+    "failure_category": null,
+    "latency_ms": 1813.66,
+    "tokens": 1342
+  },
+  {
+    "case_id": "ans-009",
+    "answer": "New full-time employees receive a one-time $1,200 USD home office setup stipend during their first 90 days [source: remote_and_expenses.md].",
+    "cited_sources": [
+      "remote_and_expenses.md"
+    ],
+    "retrieved_chunk_ids": [
+      "remote_and_expenses.md#c1",
+      "remote_and_expenses.md#c0",
+      "benefits_overview.pdf#p2#c0",
+      "remote_and_expenses.md#c2",
+      "benefits_overview.pdf#p2#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok($1,200 USD):exact_substring",
+    "failure_category": null,
+    "latency_ms": 1811.41,
+    "tokens": 1400
+  },
+  {
+    "case_id": "ans-010",
+    "answer": "Monthly home broadband internet reimbursement is capped at $75 USD per month and requires an itemized bill submitted by the 10th day of the following month.",
+    "cited_sources": [
+      "remote_and_expenses.md"
+    ],
+    "retrieved_chunk_ids": [
+      "remote_and_expenses.md#c1",
+      "benefits_overview.pdf#p2#c1",
+      "remote_and_expenses.md#c2",
+      "remote_and_expenses.md#c0",
+      "benefits_overview.pdf#p2#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok($75 USD per month):exact_substring",
+    "failure_category": null,
+    "latency_ms": 1786.61,
+    "tokens": 1406
+  },
+  {
+    "case_id": "ans-011",
+    "answer": "Primary caregivers receive 16 weeks of 100% paid parental leave within 12 months of birth or adoption.",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p2#c0",
+      "benefits_overview.pdf#p1#c1",
+      "benefits_overview.pdf#p1#c0",
+      "remote_and_expenses.md#c1",
+      "remote_and_expenses.md#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(16 weeks of 100% paid parental):exact_substring",
+    "failure_category": null,
+    "latency_ms": 2137.22,
+    "tokens": 1576
+  },
+  {
+    "case_id": "ans-012",
+    "answer": "Eligible staff may claim up to $600 USD per calendar year for fitness memberships or wellness gear [source: benefits_overview.pdf].",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p2#c1",
+      "benefits_overview.pdf#p2#c0",
+      "remote_and_expenses.md#c1",
+      "remote_and_expenses.md#c0",
+      "benefits_overview.pdf#p1#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok($600 USD per calendar year):exact_substring",
+    "failure_category": null,
+    "latency_ms": 17356.07,
+    "tokens": 1363
+  },
+  {
+    "case_id": "oos-001",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c1",
+      "benefits_overview.pdf#p1#c0",
+      "benefits_overview.pdf#p2#c0",
+      "remote_and_expenses.md#c1",
+      "benefits_overview.pdf#p2#c1"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 18638.76,
+    "tokens": 1453
+  },
+  {
+    "case_id": "oos-002",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p2#c0",
+      "benefits_overview.pdf#p1#c1",
+      "remote_and_expenses.md#c1",
+      "benefits_overview.pdf#p1#c0",
+      "benefits_overview.pdf#p2#c1"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 2916.21,
+    "tokens": 1446
+  },
+  {
+    "case_id": "oos-003",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c0",
+      "benefits_overview.pdf#p2#c0",
+      "onboarding_security.txt#c0",
+      "benefits_overview.pdf#p1#c1",
+      "remote_and_expenses.md#c1"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 18725.74,
+    "tokens": 1483
+  },
+  {
+    "case_id": "oos-005",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "remote_and_expenses.md#c1",
+      "remote_and_expenses.md#c0",
+      "remote_and_expenses.md#c2",
+      "benefits_overview.pdf#p2#c0",
+      "onboarding_security.txt#c0"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 15159.84,
+    "tokens": 1394
+  },
+  {
+    "case_id": "edge-001",
+    "answer": "All issued laptops enforce automatic screen lock after 5 minutes of inactivity.",
+    "cited_sources": [
+      "onboarding_security.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "onboarding_security.txt#c0",
+      "onboarding_security.txt#c1",
+      "benefits_overview.pdf#p1#c1",
+      "benefits_overview.pdf#p2#c1",
+      "benefits_overview.pdf#p1#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(after 5 minutes of inactivity):exact_substring",
+    "failure_category": null,
+    "latency_ms": 11425.3,
+    "tokens": 1346
+  },
+  {
+    "case_id": "edge-003",
+    "answer": "No, unused sick days do not roll over.",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c1",
+      "benefits_overview.pdf#p1#c0",
+      "benefits_overview.pdf#p2#c1",
+      "benefits_overview.pdf#p2#c0",
+      "onboarding_security.txt#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(unused sick days do not roll o):exact_substring",
+    "failure_category": null,
+    "latency_ms": 3501.08,
+    "tokens": 1381
+  },
+  {
+    "case_id": "edge-004",
+    "answer": "Full-time employees with 0 to 3 years of tenure accrue 18 PTO days per calendar year and may carry over at most 5 unused days into the next year. In contrast, full-time employees with 4 or more years of tenure accrue 24 PTO days per calendar year and may carry over at most 8 unused days into the next year.",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c0",
+      "benefits_overview.pdf#p1#c1",
+      "benefits_overview.pdf#p2#c0",
+      "remote_and_expenses.md#c1",
+      "benefits_overview.pdf#p2#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Full-time employees with 0 to ):fuzzy_match:99.4; fact_ok(Full-time employees with 4 or ):fuzzy_match:98.9",
+    "failure_category": null,
+    "latency_ms": 31484.15,
+    "tokens": 1543
+  }
+]

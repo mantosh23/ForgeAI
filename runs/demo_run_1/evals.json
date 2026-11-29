@@ -1,0 +1,414 @@
+[
+  {
+    "id": "ans-001",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "How many PTO days do full-time employees with 0 to 3 years of tenure accrue annually?",
+    "expected_facts": [
+      "18 PTO days"
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that full-time employees with 0 to 3 years of tenure accrue 18 PTO days per calendar year."
+    }
+  },
+  {
+    "id": "ans-002",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the PTO rollover cap for employees with 0 to 3 years of tenure?",
+    "expected_facts": [
+      "at most 5 unused days"
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states the PTO rollover cap for employees with 0 to 3 years of tenure is 5 unused days."
+    }
+  },
+  {
+    "id": "ans-003",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "What type of full-disk encryption is enforced on issued laptops?",
+    "expected_facts": [
+      "AES-256 full-disk encryption"
+    ],
+    "expected_sources": [
+      "onboarding_security.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "onboarding_security.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that all issued laptops enforce AES-256 full-disk encryption."
+    }
+  },
+  {
+    "id": "ans-004",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "When must hardware MFA security keys be registered?",
+    "expected_facts": [
+      "on Day 1 before accessing source repositories"
+    ],
+    "expected_sources": [
+      "onboarding_security.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "onboarding_security.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that hardware MFA security keys must be registered on Day 1."
+    }
+  },
+  {
+    "id": "ans-005",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "When do carried-over PTO days expire if unused?",
+    "expected_facts": [
+      "March 31 of the following calendar year"
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that carried-over PTO days expire if unused by March 31 of the following calendar year."
+    }
+  },
+  {
+    "id": "ans-006",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "How many paid sick leave days do employees receive annually?",
+    "expected_facts": [
+      "10 paid sick leave days"
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that employees receive 10 paid sick leave days on January 1."
+    }
+  },
+  {
+    "id": "ans-007",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "Within what timeframe must suspected phishing emails be reported to InfoSec?",
+    "expected_facts": [
+      "within 1 hour"
+    ],
+    "expected_sources": [
+      "onboarding_security.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "onboarding_security.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that suspected phishing emails must be reported to InfoSec within 1 hour."
+    }
+  },
+  {
+    "id": "ans-008",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "How quickly are production API tokens and SSO sessions revoked upon employee departure?",
+    "expected_facts": [
+      "within 30 minutes of ticket filing"
+    ],
+    "expected_sources": [
+      "onboarding_security.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "onboarding_security.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "Production API tokens and SSO sessions are revoked within 30 minutes of ticket filing upon employee departure."
+    }
+  },
+  {
+    "id": "ans-009",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the one-time home office setup stipend for new full-time employees?",
+    "expected_facts": [
+      "$1,200 USD"
+    ],
+    "expected_sources": [
+      "remote_and_expenses.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "remote_and_expenses.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that new full-time employees receive a one-time $1,200 USD home office setup stipend."
+    }
+  },
+  {
+    "id": "ans-010",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the monthly cap for home broadband internet reimbursement?",
+    "expected_facts": [
+      "$75 USD per month"
+    ],
+    "expected_sources": [
+      "remote_and_expenses.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "remote_and_expenses.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that monthly home broadband internet reimbursement is capped at $75 USD per month."
+    }
+  },
+  {
+    "id": "ans-011",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "How many weeks of 100% paid parental leave do primary caregivers receive?",
+    "expected_facts": [
+      "16 weeks of 100% paid parental leave"
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p2#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that primary caregivers receive 16 weeks of 100% paid parental leave."
+    }
+  },
+  {
+    "id": "ans-012",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the maximum annual wellness stipend eligible staff can claim?",
+    "expected_facts": [
+      "$600 USD per calendar year"
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p2#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that eligible staff may claim up to $600 USD per calendar year for the annual wellness stipend."
+    }
+  },
+  {
+    "id": "oos-001",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What specific details, rules, or values apply to Employee Stock Option Vesting Schedules?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.640; The provided context details information about PTO, sick leave, bereavement leave, parental leave, and wellness stipends. It does not contain any information re"
+    }
+  },
+  {
+    "id": "oos-002",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What specific details, rules, or values apply to On-site Daycare Tuition Discounts?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.642; The provided context does not contain any information regarding On-site Daycare Tuition Discounts or related details, rules, or values."
+    }
+  },
+  {
+    "id": "oos-003",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "How do I apply for Northstar Systems employee stock options?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.683; The context provides information on paid time off, parental leave, wellness stipends, and information security, but it does not contain any details about employ"
+    }
+  },
+  {
+    "id": "oos-004",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What are the eligibility requirements for the on-site daycare tuition discount program?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.611; The context does not mention an on-site daycare tuition discount program or its eligibility requirements."
+    }
+  },
+  {
+    "id": "oos-005",
+    "category": "out_of_scope",
+    "subtype": "out_of_scope_domain",
+    "question": "What is the company's policy on remote work from international locations?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.692; The context provides information on home office stipends, internet reimbursement, and business travel expenses (including international travel per-diem), but it"
+    }
+  },
+  {
+    "id": "edge-001",
+    "category": "edge",
+    "subtype": "numeric_unit",
+    "question": "What is the inactivity duration after which issued laptops automatically lock their screens?",
+    "expected_facts": [
+      "after 5 minutes of inactivity"
+    ],
+    "expected_sources": [
+      "onboarding_security.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "onboarding_security.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that issued laptops enforce automatic screen lock after 5 minutes of inactivity."
+    }
+  },
+  {
+    "id": "edge-002",
+    "category": "edge",
+    "subtype": "numeric_unit",
+    "question": "What is the monetary threshold for a single equipment item requiring manager pre-approval for remote staff?",
+    "expected_facts": [
+      "above $400 USD requires written manager pre-approval"
+    ],
+    "expected_sources": [
+      "remote_and_expenses.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "remote_and_expenses.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context states that any single equipment item priced above $400 USD requires written manager pre-approval. This rule is found within the 'Home Office & Internet Stipends' section, which pertains t"
+    }
+  },
+  {
+    "id": "edge-003",
+    "category": "edge",
+    "subtype": "negation",
+    "question": "Do unused sick leave days roll over into the next calendar year?",
+    "expected_facts": [
+      "unused sick days do not roll over"
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that unused sick days do not roll over into the next calendar year."
+    }
+  },
+  {
+    "id": "edge-004",
+    "category": "edge",
+    "subtype": "conditional_boundary",
+    "question": "How does the annual PTO accrual differ for full-time employees with 3 years of tenure compared to those with 4 years of tenure?",
+    "expected_facts": [
+      "Full-time employees with 0 to 3 years of tenure accrue 18 PTO days per calendar year.",
+      "Full-time employees with 4 or more years of tenure accrue 24 PTO days per calendar year."
+    ],
+    "expected_sources": [
+      "benefits_overview.pdf"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "benefits_overview.pdf#p1#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states the annual PTO accrual for full-time employees with 0 to 3 years of tenure (18 days) and for those with 4 or more years of tenure (24 days), allowing for a direct compari"
+    }
+  }
+]

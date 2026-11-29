@@ -1,0 +1,222 @@
+{
+  "artifact_version": 2,
+  "run_id": "demo_run_1",
+  "started_at": "2026-11-29T14:04:25.059076+00:00",
+  "completed_at": "2026-11-29T14:09:30.582173+00:00",
+  "brief_sha256": "7a2ef17d3e469e8d",
+  "docs_dir": "examples/demo_1_workplace_policy/docs",
+  "cache_enabled": false,
+  "auto": true,
+  "approve": true,
+  "hard_evals": false,
+  "degraded_start": false,
+  "baselines_enabled": true,
+  "max_iter": 3,
+  "resume": false,
+  "models": {
+    "generator": "models/gemini-2.5-flash",
+    "agent": "models/gemini-3.5-flash-lite",
+    "judge": "models/gemini-3.5-flash",
+    "embedding": "models/gemini-embedding-001"
+  },
+  "config": {
+    "google_api_key": "***",
+    "generator_model": "models/gemini-2.5-flash",
+    "agent_model": "models/gemini-3.5-flash-lite",
+    "judge_model": "models/gemini-3.5-flash",
+    "embedding_model": "models/gemini-embedding-001",
+    "rpm": 30,
+    "concurrency": 4,
+    "timeout_seconds": 60.0,
+    "max_retries": 3,
+    "max_structured_retries": 3,
+    "max_llm_calls": 300,
+    "max_tokens": 500000,
+    "max_wall_seconds": 1800.0,
+    "cache_dir": ".forgeai_cache",
+    "bypass_cache": true,
+    "runs_dir": "runs",
+    "seed": 42,
+    "holdout_frac": 0.25,
+    "no_holdout": false,
+    "repeat_eval": 1,
+    "repeat_patch_threshold": 0.9,
+    "baseline_discrimination_threshold": 0.2
+  },
+  "wall_clock_seconds": 305.518,
+  "usage": {
+    "llm_calls": 87,
+    "embedding_calls": 34,
+    "input_tokens": 70735,
+    "output_tokens": 38842,
+    "total_tokens": 109577,
+    "elapsed_seconds": 293.737,
+    "cache_hits": 0
+  },
+  "budget": {
+    "max_llm_calls": 300,
+    "max_tokens": 500000,
+    "max_wall_seconds": 1800.0,
+    "llm_calls_used": 87,
+    "tokens_used": 109577,
+    "budget_exhausted": false
+  },
+  "stop_reason": "Zero failures remaining.",
+  "agent_versions_count": 1,
+  "final_score": 1.0,
+  "eval_split": {
+    "seed": 42,
+    "holdout_frac": 0.25,
+    "no_holdout": false,
+    "tiny_fallback": false,
+    "dev_ids": [
+      "ans-001",
+      "ans-002",
+      "ans-004",
+      "ans-005",
+      "ans-007",
+      "ans-009",
+      "ans-010",
+      "ans-011",
+      "ans-012",
+      "oos-001",
+      "oos-002",
+      "oos-003",
+      "oos-005",
+      "edge-001",
+      "edge-003",
+      "edge-004"
+    ],
+    "holdout_ids": [
+      "ans-003",
+      "ans-006",
+      "ans-008",
+      "oos-004",
+      "edge-002"
+    ],
+    "warnings": []
+  },
+  "holdout_summary": {
+    "v0_overall_score": 1.0,
+    "final_overall_score": 1.0,
+    "dev_holdout_gap": 0.0
+  },
+  "stage_profile": [
+    {
+      "stage": "intake",
+      "iteration": null,
+      "duration_seconds": 40.517,
+      "llm_calls": 3,
+      "embedding_calls": 0,
+      "total_tokens": 11226,
+      "summary": "extracted 11 must_answer, 1 must_refuse, 5 clarification(s)"
+    },
+    {
+      "stage": "groundability",
+      "iteration": null,
+      "duration_seconds": 27.382,
+      "llm_calls": 12,
+      "embedding_calls": 12,
+      "total_tokens": 15924,
+      "summary": "checked 11 topic(s): supported=6, partial=3, ungrounded=2"
+    },
+    {
+      "stage": "generate",
+      "iteration": null,
+      "duration_seconds": 13.593,
+      "llm_calls": 2,
+      "embedding_calls": 1,
+      "total_tokens": 5465,
+      "summary": "generated 'northstar-benefits-assistant' (v0), tools=none, top_k=5"
+    },
+    {
+      "stage": "evalgen",
+      "iteration": null,
+      "duration_seconds": 94.583,
+      "llm_calls": 25,
+      "embedding_calls": 5,
+      "total_tokens": 32884,
+      "summary": "validated 21 evals, dropped 3 (dev=16, holdout=5)"
+    },
+    {
+      "stage": "run_evals",
+      "iteration": 0,
+      "duration_seconds": 53.675,
+      "llm_calls": 16,
+      "embedding_calls": 12,
+      "total_tokens": 22973,
+      "summary": "iter 0: evaluated 16 case(s), reused 0 cached case(s)"
+    },
+    {
+      "stage": "judge",
+      "iteration": 0,
+      "duration_seconds": 2.888,
+      "llm_calls": 1,
+      "embedding_calls": 0,
+      "total_tokens": 565,
+      "summary": "iter 0: dev score=1.0000 (pass=1.0000)"
+    },
+    {
+      "stage": "eval_holdout",
+      "iteration": null,
+      "duration_seconds": 5.679,
+      "llm_calls": 5,
+      "embedding_calls": 4,
+      "total_tokens": 7113,
+      "summary": "holdout v0=1.0000 final=1.0000 (5 cases)"
+    },
+    {
+      "stage": "report",
+      "iteration": null,
+      "duration_seconds": 67.158,
+      "llm_calls": 23,
+      "embedding_calls": 0,
+      "total_tokens": 13427,
+      "summary": "wrote scorecard.md and report.md (score=1.0000)"
+    }
+  ],
+  "call_profile": {
+    "agent:runner": {
+      "count": 42,
+      "total_seconds": 41.685,
+      "mean_seconds": 0.992,
+      "wait_seconds": 256.457,
+      "mean_wait_seconds": 6.106
+    },
+    "embedding:embed_query": {
+      "count": 32,
+      "total_seconds": 21.29,
+      "mean_seconds": 0.665,
+      "wait_seconds": 37.983,
+      "mean_wait_seconds": 1.187
+    },
+    "embedding:embed_texts": {
+      "count": 2,
+      "total_seconds": 1.527,
+      "mean_seconds": 0.764,
+      "wait_seconds": 0.0,
+      "mean_wait_seconds": 0.0
+    },
+    "generator:structured": {
+      "count": 42,
+      "total_seconds": 203.93,
+      "mean_seconds": 4.855,
+      "wait_seconds": 57.273,
+      "mean_wait_seconds": 1.364
+    },
+    "generator:text": {
+      "count": 1,
+      "total_seconds": 9.376,
+      "mean_seconds": 9.376,
+      "wait_seconds": 2.368,
+      "mean_wait_seconds": 2.368
+    },
+    "judge:structured": {
+      "count": 2,
+      "total_seconds": 5.666,
+      "mean_seconds": 2.833,
+      "wait_seconds": 1.092,
+      "mean_wait_seconds": 0.546
+    }
+  }
+}

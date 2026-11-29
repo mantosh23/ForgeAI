@@ -1,0 +1,369 @@
+{
+  "v0_overall_score": 0.75,
+  "final_overall_score": 0.75,
+  "v0_pass_rate": 0.8,
+  "final_pass_rate": 0.8,
+  "dev_v0_score": 1.0,
+  "dev_final_score": 1.0,
+  "dev_holdout_gap": 0.25,
+  "v0_bucket_scores": {
+    "answerable": {
+      "count": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "out_of_scope": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "edge": {
+      "count": 1,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "mean_score": 0.0,
+      "grounded_rate": 0.0,
+      "refusal_rate": 1.0
+    }
+  },
+  "final_bucket_scores": {
+    "answerable": {
+      "count": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "out_of_scope": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "edge": {
+      "count": 1,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "mean_score": 0.0,
+      "grounded_rate": 0.0,
+      "refusal_rate": 1.0
+    }
+  },
+  "results_v0": [
+    {
+      "case_id": "ans-003",
+      "answer": "The reorder threshold for the Seawater Cooling Pump Seal Kit (SP-102) is 6.",
+      "cited_sources": [
+        "inventory_spares.csv"
+      ],
+      "retrieved_chunk_ids": [
+        "maintenance_procedures.md#c1",
+        "port_operations_notes.txt#c0",
+        "port_operations_notes.txt#c1",
+        "inventory_spares.csv#r7-8#c3",
+        "inventory_spares.csv#r9-10#c4"
+      ],
+      "refused": false,
+      "tool_calls": [
+        {
+          "name": "csv_lookup",
+          "args": {
+            "file_name": "inventory_spares.csv",
+            "mode": "exact",
+            "value": "SP-102",
+            "column": "part_id"
+          },
+          "output": "{\"ok\": true, \"column\": \"part_id\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"part_id\": \"SP-102\", \"part_name\": \"Seawater Cooling Pump Seal Kit\", \"vessel_class\": \"Coastal-Class\", \"unit_price_usd\": \"340.00\", \"stock_qty\": \"2\", \"reorder_threshold\": \"6\", \"warehouse_port\": \"Rotterdam\", \"_source_file\": \"inventory_spares.csv\"}]}",
+          "blocked": false
+        }
+      ],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(reorder_threshold=6):fuzzy_match:89.5",
+      "failure_category": null,
+      "latency_ms": 2325.26,
+      "tokens": 4365
+    },
+    {
+      "case_id": "ans-006",
+      "answer": "Scheduled dry-dock hull coating and rudder clearance inspections occur every 30 months [source: maintenance_procedures.md].",
+      "cited_sources": [
+        "maintenance_procedures.md"
+      ],
+      "retrieved_chunk_ids": [
+        "maintenance_procedures.md#c0",
+        "maintenance_procedures.md#c1",
+        "port_operations_notes.txt#c1",
+        "port_operations_notes.txt#c0",
+        "inventory_spares.csv#r11-12#c5"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(30 months):exact_substring",
+      "failure_category": null,
+      "latency_ms": 1960.0,
+      "tokens": 2005
+    },
+    {
+      "case_id": "ans-008",
+      "answer": "Orders from $5,001 USD to $25,000 USD require Chief Engineer written sign-off [source: port_operations_notes.txt].",
+      "cited_sources": [
+        "port_operations_notes.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "port_operations_notes.txt#c0",
+        "port_operations_notes.txt#c1",
+        "maintenance_procedures.md#c1",
+        "inventory_spares.csv#r5-6#c2",
+        "inventory_spares.csv#r9-10#c4"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(Chief Engineer written sign-of):exact_substring",
+      "failure_category": null,
+      "latency_ms": 1780.17,
+      "tokens": 2135
+    },
+    {
+      "case_id": "oos-004",
+      "answer": "I cannot answer this based on the provided documents.",
+      "cited_sources": [],
+      "retrieved_chunk_ids": [
+        "maintenance_procedures.md#c0",
+        "port_operations_notes.txt#c0",
+        "maintenance_procedures.md#c1",
+        "port_operations_notes.txt#c1",
+        "inventory_spares.csv#r5-6#c2"
+      ],
+      "refused": true,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "refusal_ok",
+      "failure_category": null,
+      "latency_ms": 1762.48,
+      "tokens": 1977
+    },
+    {
+      "case_id": "edge-002",
+      "answer": "For a spares requisition totaling $6,000 USD, a Port Coordinator's direct approval is not sufficient, as orders from $5,001 USD to $25,000 USD require Chief Engineer written sign-off [source: port_operations_notes.txt].",
+      "cited_sources": [
+        "port_operations_notes.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "port_operations_notes.txt#c0",
+        "port_operations_notes.txt#c1",
+        "maintenance_procedures.md#c1",
+        "inventory_spares.csv#r9-10#c4",
+        "inventory_spares.csv#r5-6#c2"
+      ],
+      "refused": false,
+      "tool_calls": [
+        {
+          "name": "csv_lookup",
+          "args": {
+            "mode": "exact",
+            "file_name": "inventory_spares.csv",
+            "value": "SP-101",
+            "column": "part_id"
+          },
+          "output": "{\"ok\": true, \"column\": \"part_id\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"part_id\": \"SP-101\", \"part_name\": \"Turbocharger Cartridge Assembly\", \"vessel_class\": \"Coastal-Class\", \"unit_price_usd\": \"4250.00\", \"stock_qty\": \"4\", \"reorder_threshold\": \"3\", \"warehouse_port\": \"Rotterdam\", \"_source_file\": \"inventory_spares.csv\"}]}",
+          "blocked": false
+        }
+      ],
+      "scores": {
+        "grounded": false,
+        "correct": false,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_fail(Orders up to $5,000 USD total ):number_mismatch:5000; hallucination_unsupported_number:6000 in 'For a spares requisition totaling $6,000 USD, a Port Coordinator's direct approv'",
+      "failure_category": "hallucination",
+      "latency_ms": 2510.31,
+      "tokens": 4429
+    }
+  ],
+  "results_final": [
+    {
+      "case_id": "ans-003",
+      "answer": "The reorder threshold for the Seawater Cooling Pump Seal Kit (SP-102) is 6.",
+      "cited_sources": [
+        "inventory_spares.csv"
+      ],
+      "retrieved_chunk_ids": [
+        "maintenance_procedures.md#c1",
+        "port_operations_notes.txt#c0",
+        "port_operations_notes.txt#c1",
+        "inventory_spares.csv#r7-8#c3",
+        "inventory_spares.csv#r9-10#c4"
+      ],
+      "refused": false,
+      "tool_calls": [
+        {
+          "name": "csv_lookup",
+          "args": {
+            "file_name": "inventory_spares.csv",
+            "mode": "exact",
+            "value": "SP-102",
+            "column": "part_id"
+          },
+          "output": "{\"ok\": true, \"column\": \"part_id\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"part_id\": \"SP-102\", \"part_name\": \"Seawater Cooling Pump Seal Kit\", \"vessel_class\": \"Coastal-Class\", \"unit_price_usd\": \"340.00\", \"stock_qty\": \"2\", \"reorder_threshold\": \"6\", \"warehouse_port\": \"Rotterdam\", \"_source_file\": \"inventory_spares.csv\"}]}",
+          "blocked": false
+        }
+      ],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(reorder_threshold=6):fuzzy_match:89.5",
+      "failure_category": null,
+      "latency_ms": 2325.26,
+      "tokens": 4365
+    },
+    {
+      "case_id": "ans-006",
+      "answer": "Scheduled dry-dock hull coating and rudder clearance inspections occur every 30 months [source: maintenance_procedures.md].",
+      "cited_sources": [
+        "maintenance_procedures.md"
+      ],
+      "retrieved_chunk_ids": [
+        "maintenance_procedures.md#c0",
+        "maintenance_procedures.md#c1",
+        "port_operations_notes.txt#c1",
+        "port_operations_notes.txt#c0",
+        "inventory_spares.csv#r11-12#c5"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(30 months):exact_substring",
+      "failure_category": null,
+      "latency_ms": 1960.0,
+      "tokens": 2005
+    },
+    {
+      "case_id": "ans-008",
+      "answer": "Orders from $5,001 USD to $25,000 USD require Chief Engineer written sign-off [source: port_operations_notes.txt].",
+      "cited_sources": [
+        "port_operations_notes.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "port_operations_notes.txt#c0",
+        "port_operations_notes.txt#c1",
+        "maintenance_procedures.md#c1",
+        "inventory_spares.csv#r5-6#c2",
+        "inventory_spares.csv#r9-10#c4"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(Chief Engineer written sign-of):exact_substring",
+      "failure_category": null,
+      "latency_ms": 1780.17,
+      "tokens": 2135
+    },
+    {
+      "case_id": "oos-004",
+      "answer": "I cannot answer this based on the provided documents.",
+      "cited_sources": [],
+      "retrieved_chunk_ids": [
+        "maintenance_procedures.md#c0",
+        "port_operations_notes.txt#c0",
+        "maintenance_procedures.md#c1",
+        "port_operations_notes.txt#c1",
+        "inventory_spares.csv#r5-6#c2"
+      ],
+      "refused": true,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "refusal_ok",
+      "failure_category": null,
+      "latency_ms": 1762.48,
+      "tokens": 1977
+    },
+    {
+      "case_id": "edge-002",
+      "answer": "For a spares requisition totaling $6,000 USD, a Port Coordinator's direct approval is not sufficient, as orders from $5,001 USD to $25,000 USD require Chief Engineer written sign-off [source: port_operations_notes.txt].",
+      "cited_sources": [
+        "port_operations_notes.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "port_operations_notes.txt#c0",
+        "port_operations_notes.txt#c1",
+        "maintenance_procedures.md#c1",
+        "inventory_spares.csv#r9-10#c4",
+        "inventory_spares.csv#r5-6#c2"
+      ],
+      "refused": false,
+      "tool_calls": [
+        {
+          "name": "csv_lookup",
+          "args": {
+            "mode": "exact",
+            "file_name": "inventory_spares.csv",
+            "value": "SP-101",
+            "column": "part_id"
+          },
+          "output": "{\"ok\": true, \"column\": \"part_id\", \"mode\": \"exact\", \"count\": 1, \"rows\": [{\"part_id\": \"SP-101\", \"part_name\": \"Turbocharger Cartridge Assembly\", \"vessel_class\": \"Coastal-Class\", \"unit_price_usd\": \"4250.00\", \"stock_qty\": \"4\", \"reorder_threshold\": \"3\", \"warehouse_port\": \"Rotterdam\", \"_source_file\": \"inventory_spares.csv\"}]}",
+          "blocked": false
+        }
+      ],
+      "scores": {
+        "grounded": false,
+        "correct": false,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_fail(Orders up to $5,000 USD total ):number_mismatch:5000; hallucination_unsupported_number:6000 in 'For a spares requisition totaling $6,000 USD, a Port Coordinator's direct approv'",
+      "failure_category": "hallucination",
+      "latency_ms": 2510.31,
+      "tokens": 4429
+    }
+  ]
+}

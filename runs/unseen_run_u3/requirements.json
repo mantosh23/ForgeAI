@@ -1,0 +1,54 @@
+{
+  "scope": "Manage component inventory and assembly procedures for a VoltCraft Bench Electronics Lab.",
+  "audience": "Technicians and inventory clerks in an electronics lab.",
+  "tone": "Precise and technical for procedures (ESD, reflow soldering); clear and operational for inventory management; detailed enough to be actionable.",
+  "must_answer": [
+    "Perform SKU and bin location lookups.",
+    "Identify components below their reorder point.",
+    "Calculate costs for multi-SKU kits, including pack counts and Bill-of-Materials (BOM) information.",
+    "Calculate costs for replenishment orders, including pack counts.",
+    "Provide information on strict ESD and reflow soldering protocols."
+  ],
+  "must_refuse": [
+    "Inquiries regarding hazardous lithium waste courier haulage permit fees.",
+    "Define, quantify, or apply 'buffer allowances' in cost calculations."
+  ],
+  "ungrounded_topics": [],
+  "assumptions": [
+    "The user brief describes tasks typical for electronics technicians or inventory clerks in a lab setting, implying a need for precise, technical language for procedures (ESD, reflow) and clear, operational language for inventory management.",
+    "The user brief mentions 'buffer allowances' but the provided document inventory summary does not contain any definition, quantification, or application rules for these allowances. Therefore, the assistant cannot incorporate them into calculations without additional information.",
+    "The presence of a 'Kit Bill-of-Materials (BOM) Verification' section in `lab_assembly_procedure.md` implies that BOM data for specific kits (SKUs and quantities) exists and will be accessible to the assistant for cost calculations, subject to full indexed verification in the groundability stage.",
+    "In an automated requirements intake with no human present, the safest and most reliable approach is to default to concise, grounded responses, using step-by-step instructions for procedural tasks, and always citing the source filename for traceability and verification.",
+    "In the absence of specific instructions for handling general out-of-scope or unanswerable questions, the safest and most conservative operational behavior is to explicitly state that the information is not available within the system's defined scope or documents, consistent with the rule against inventing facts or providing ungrounded answers.",
+    "Partial grounding for 'SKU and Bin Location Lookups' (top_score=0.724, verdict=yes): The retrieved context explicitly lists 'sku' and 'bin_location' as columns in the `components_catalog.csv` and provides specific values for these fields in each row, directly supporting the ability to perform lookups for both.",
+    "Partial grounding for 'Calculate Multi-SKU Kit Costs' (top_score=0.693, verdict=yes): The context provides unit prices and pack sizes for individual SKUs, mentions Kit Bill-of-Materials (BOM) and component counts for kits, and includes a kitting buffer fee. This information is sufficient to calculate multi-SKU kit costs.",
+    "Partial grounding for 'Calculate Replenishment Order Costs' (top_score=0.766, verdict=partial): The retrieved context provides detailed instructions for calculating the *quantity* of items and the *number of packs* to order, including buffer fees and waste allowances applied to quantities. However, it does not contain any information regarding the monetary *costs* associated with these replenishment orders, such as unit prices or total order costs."
+  ],
+  "clarifications": [
+    {
+      "q": "What is the expected technical expertise level of the primary users of this assistant (e.g., engineers, technicians, inventory clerks), and how should this influence the assistant's language and level of detail in responses?",
+      "a": "The primary users are expected to be technicians or inventory clerks working in an electronics lab. The assistant's language should be precise and technical when discussing procedures like ESD and reflow soldering, and clear and operational for inventory management tasks. Responses should be detailed enough to be actionable without being overly academic.",
+      "source": "auto"
+    },
+    {
+      "q": "When performing cost calculations for multi-SKU kits or replenishment orders, how should 'buffer allowances' be defined, quantified, and applied in the calculations?",
+      "a": "The assistant cannot define, quantify, or apply 'buffer allowances' in cost calculations as this information is not provided in the user brief or document inventory summary. This requires further explicit definition or policy rules.",
+      "source": "auto"
+    },
+    {
+      "q": "For calculating costs of 'multi-SKU kits,' where will the assistant obtain the Bill-of-Materials (BOM) information (i.e., which specific SKUs and their quantities) for each kit?",
+      "a": "The assistant will obtain Bill-of-Materials (BOM) information from an indexed source, which is indicated by the 'Kit Bill-of-Materials (BOM) Verification' section in `lab_assembly_procedure.md`.",
+      "source": "auto"
+    },
+    {
+      "q": "What is the preferred response format for the assistant (e.g., concise answers, step-by-step instructions, conversational, direct quotes), and what level of citation granularity is expected for information derived from the documents?",
+      "a": "The assistant should provide concise, grounded answers, using step-by-step instructions for procedural queries. All information derived from documents should include citations to the source filename.",
+      "source": "auto"
+    },
+    {
+      "q": "Beyond the specified hazardous lithium waste inquiries, how should the assistant handle other questions that are outside its defined scope or cannot be answered by the provided documents?",
+      "a": "The assistant should state that the question is outside its defined scope or cannot be answered by the provided documents, and politely refuse to provide an ungrounded response.",
+      "source": "auto"
+    }
+  ]
+}

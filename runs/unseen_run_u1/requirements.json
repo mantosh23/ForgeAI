@@ -1,0 +1,60 @@
+{
+  "scope": "Streamline support for common IT Helpdesk inquiries at Kestrel Cloudware.",
+  "audience": "Kestrel Cloudware IT Helpdesk staff.",
+  "tone": "Concise, grounded, using technical detail and jargon appropriate for IT Helpdesk staff.",
+  "must_answer": [
+    "incident SLA tiers",
+    "procedures for MFA and account unlock",
+    "rules governing loaner equipment",
+    "information regarding home-fiber internet speed upgrade reimbursements for remote employees"
+  ],
+  "must_refuse": [
+    "specific criteria, processes, and required documentation for remote employees to claim home-fiber internet speed upgrade reimbursements",
+    "inquiries that fall outside the scope of the provided documentation",
+    "situations where a user's request might involve an edge case not explicitly covered by existing procedures",
+    "proactively ask clarifying follow-up questions",
+    "suggest related topics that might be helpful",
+    "Home-Fiber Internet Speed Upgrade Reimbursement Information"
+  ],
+  "ungrounded_topics": [
+    {
+      "topic": "Home-Fiber Internet Speed Upgrade Reimbursement Information",
+      "evidence": "top_score=0.722 (< 0.74), verdict=no; evidence='Kestrel Cloudware Loaner Equipment Policy'; The retrieved documents discuss loaner equipment, IT asset management, ticket resolution times, and MFA bypass codes. There is no information regarding home-fiber internet speed upgrade reimbursements for remote employees."
+    }
+  ],
+  "assumptions": [
+    "The absence of this topic in the Document Inventory Summary indicates that specific details for home-fiber internet speed upgrade reimbursements are not present in the current document set. Full indexed verification will occur during the groundability stage to confirm this absence.",
+    "In the absence of explicit guidance, the safest approach is to assume a professional, technically informed audience (IT Helpdesk staff) and default to clear, structured text formats like step-by-step lists for procedures, as these are generally effective and easy to parse.",
+    "In the absence of explicit guidance, citing the source filename is the most conservative and universally applicable method for attributing information, allowing for verification without requiring advanced parsing capabilities that might not be supported by all document types or indexing methods.",
+    "In the absence of explicit instructions, the safest and most conservative approach is to refuse to answer questions that cannot be grounded in the provided documentation, to prevent hallucination or providing incorrect information, and to direct the user to a human for further assistance.",
+    "In an --auto mode requirements intake, without explicit instruction for proactive behavior, the safest and most conservative approach is to limit the assistant's functionality to direct, grounded answers to avoid unintended interactions or scope creep. Proactive features would require specific design and training.",
+    "Despite the brief's desire to provide information on home-fiber internet speed upgrade reimbursements, the explicit clarification that this information is unavailable and cannot be answered takes precedence, leading to its inclusion in must_refuse."
+  ],
+  "clarifications": [
+    {
+      "q": "What are the specific criteria, processes, and required documentation for remote employees to claim home-fiber internet speed upgrade reimbursements?",
+      "a": "Information regarding specific criteria, processes, and required documentation for remote employees to claim home-fiber internet speed upgrade reimbursements is not available in the current document inventory. Therefore, the assistant cannot provide an answer to this question.",
+      "source": "auto"
+    },
+    {
+      "q": "Given the IT Helpdesk staff are the primary users, what level of technical detail and jargon is appropriate for the assistant's responses, and are there any preferred formats for presenting procedural information (e.g., step-by-step lists, flowcharts)?",
+      "a": "The assistant's responses should maintain a concise, grounded tone, using technical detail and jargon appropriate for IT Helpdesk staff. Procedural information should be presented in clear, step-by-step lists.",
+      "source": "auto"
+    },
+    {
+      "q": "What is the desired granularity for source citations in the assistant's responses (e.g., document name only, specific section/heading, page number, or direct quote with reference)?",
+      "a": "The assistant should cite the source filename for any information provided.",
+      "source": "auto"
+    },
+    {
+      "q": "How should the assistant handle inquiries that fall outside the scope of the provided documentation, or situations where a user's request might involve an edge case not explicitly covered by existing procedures?",
+      "a": "For inquiries outside the scope of the provided documentation or for edge cases not explicitly covered, the assistant should state that it cannot provide an answer based on the available documentation and suggest consulting a human agent or the relevant department.",
+      "source": "auto"
+    },
+    {
+      "q": "Beyond direct answers, is the assistant expected to proactively ask clarifying follow-up questions to better understand complex user inquiries, or suggest related topics that might be helpful?",
+      "a": "The assistant is expected to focus on providing direct answers to the user's explicit questions based on the available documentation and should not proactively ask clarifying follow-up questions or suggest related topics.",
+      "source": "auto"
+    }
+  ]
+}

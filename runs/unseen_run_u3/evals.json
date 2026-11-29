@@ -1,0 +1,423 @@
+[
+  {
+    "id": "ans-001",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the stock quantity for component CMP-1001?",
+    "expected_facts": [
+      "stock_qty=550"
+    ],
+    "expected_sources": [
+      "components_catalog.csv"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "components_catalog.csv#r1-2#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly provides the 'stock_qty' for 'CMP-1001' as 550."
+    }
+  },
+  {
+    "id": "ans-002",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "What is the bin location for the 1k Ohm 0.25W Metal Film resistor (CMP-1002)?",
+    "expected_facts": [
+      "bin_location=Rack-A1"
+    ],
+    "expected_sources": [
+      "components_catalog.csv"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "components_catalog.csv#r1-2#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly provides the bin location for SKU CMP-1002 as Rack-A1."
+    }
+  },
+  {
+    "id": "ans-003",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "What are the requirements for the ESD mat according to the ESD Grounding Checklist?",
+    "expected_facts": [
+      "Verify mat is clean, undamaged, and properly grounded to the common point ground."
+    ],
+    "expected_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "lab_assembly_procedure.md#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the ESD mat must be clean, undamaged, and properly grounded to the common point ground."
+    }
+  },
+  {
+    "id": "ans-004",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "What is the rule for component packaging prior to handling or assembly?",
+    "expected_facts": [
+      "Components must remain in ESD-safe packaging until ready for use."
+    ],
+    "expected_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "lab_assembly_procedure.md#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that 'Components must remain in ESD-safe packaging until ready for use' prior to any component handling or assembly."
+    }
+  },
+  {
+    "id": "ans-005",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the reorder point for the ATmega328P-PU microcontroller (CMP-1004)?",
+    "expected_facts": [
+      "reorder_point=15"
+    ],
+    "expected_sources": [
+      "components_catalog.csv"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "components_catalog.csv#r3-4#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly provides the reorder point for the ATmega328P-PU microcontroller (CMP-1004) as 15."
+    }
+  },
+  {
+    "id": "ans-006",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the unit price in USD for a 4.7uF 50V Electrolytic capacitor (CMP-1003)?",
+    "expected_facts": [
+      "unit_price_usd=0.15"
+    ],
+    "expected_sources": [
+      "components_catalog.csv"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "components_catalog.csv#r3-4#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly provides the unit price in USD for the component with SKU CMP-1003."
+    }
+  },
+  {
+    "id": "ans-007",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "What temperature range should be maintained for the preheat/soak zone during SMD assembly?",
+    "expected_facts": [
+      "Maintain a temperature range of 150°C to 200°C for 60-120 seconds."
+    ],
+    "expected_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "lab_assembly_procedure.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the preheat/soak zone should maintain a temperature range of 150°C to 200°C."
+    }
+  },
+  {
+    "id": "ans-008",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "What is the preferred ramp-down rate for the cooling zone in solder reflow?",
+    "expected_facts": [
+      "typically a ramp-down rate of 2-4°C/second"
+    ],
+    "expected_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "lab_assembly_procedure.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states the preferred ramp-down rate for the cooling zone is typically 2-4°C/second."
+    }
+  },
+  {
+    "id": "ans-009",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the pack size for the LM7805 5V Voltage Regulator (SKU CMP-1005)?",
+    "expected_facts": [
+      "pack_size=5"
+    ],
+    "expected_sources": [
+      "components_catalog.csv"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "components_catalog.csv#r5-6#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the pack size for SKU CMP-1005 (LM7805 5V Voltage Regulator) is 5."
+    }
+  },
+  {
+    "id": "ans-010",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "What tolerance must metal-film resistors be verified to during incoming inspection?",
+    "expected_facts": [
+      "Metal-film resistors must be verified to within 1% tolerance"
+    ],
+    "expected_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "lab_assembly_procedure.md#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that metal-film resistors must be verified to within 1% tolerance during incoming inspection."
+    }
+  },
+  {
+    "id": "ans-011",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "What aspects should be visually inspected for all incoming components?",
+    "expected_facts": [
+      "Check for physical damage",
+      "correct labeling",
+      "quantity against the packing slip"
+    ],
+    "expected_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "lab_assembly_procedure.md#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that for 'Visual Inspection' (which applies to all incoming components), one should 'Check for physical damage, correct labeling, and quantity against the packing slip.'"
+    }
+  },
+  {
+    "id": "ans-012",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the lead time in days for the 16x2 LCD Display Module (SKU CMP-1009)?",
+    "expected_facts": [
+      "lead_time_days=8"
+    ],
+    "expected_sources": [
+      "components_catalog.csv"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "components_catalog.csv#r7-9#c3"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly provides the lead time in days for SKU CMP-1009 as 8 days."
+    }
+  },
+  {
+    "id": "oos-001",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What are the current permit fees for hazardous lithium waste courier haulage in our region?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.588; The context provides information about low-stock replenishment, buffer fees, waste allowances for component categories, and a catalog of electronic components. "
+    }
+  },
+  {
+    "id": "oos-002",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "How should buffer allowances be applied when calculating the total cost of a multi-SKU kit, and what is the standard percentage?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.720; The context describes buffer allowances (6% or 5%) for low-stock replenishment batch sizing of individual components, applied to the quantity before determining"
+    }
+  },
+  {
+    "id": "oos-003",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What is the total monetary cost for a replenishment order of 500 units of CMP-1001, including shipping and handling fees?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.726; The context does not provide the unit price for CMP-1001, nor does it contain any information regarding shipping and handling fees, both of which are necessary "
+    }
+  },
+  {
+    "id": "oos-004",
+    "category": "out_of_scope",
+    "subtype": "out_of_scope_domain",
+    "question": "Can you provide the contact details for the primary supplier of the ATmega328P-PU microcontrollers (SKU CMP-1004)?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.674; The context does not contain any information about the SKU CMP-1004 or the ATmega328P-PU microcontroller, nor does it provide any supplier contact details for a"
+    }
+  },
+  {
+    "id": "oos-005",
+    "category": "out_of_scope",
+    "subtype": "out_of_scope_domain",
+    "question": "What are the common troubleshooting steps for a newly assembled board that fails to power on after following all assembly procedures?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.695; The context describes pre-assembly procedures like BOM verification, component inspection, and ESD precautions, but it does not provide any troubleshooting step"
+    }
+  },
+  {
+    "id": "edge-001",
+    "category": "edge",
+    "subtype": "cross_doc",
+    "question": "Given that the 1k Ohm 0.25W Metal Film resistor (CMP-1002) has a stock quantity of 180 and a reorder point of 200, what ESD precaution should be taken regarding its packaging before it is ready for use?",
+    "expected_facts": [
+      "stock_qty=180",
+      "reorder_point=200",
+      "Components must remain in ESD-safe packaging until ready for use."
+    ],
+    "expected_sources": [
+      "components_catalog.csv",
+      "lab_assembly_procedure.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "components_catalog.csv#r1-2#c0",
+      "lab_assembly_procedure.md#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that 'Components must remain in ESD-safe packaging until ready for use' under the 'ESD Grounding Checklist' section, which directly answers the question regarding ESD pre"
+    }
+  },
+  {
+    "id": "edge-002",
+    "category": "edge",
+    "subtype": "cross_doc",
+    "question": "If the stock quantity for the LM7805 5V Voltage Regulator (CMP-1005) is 80, what are the visual inspection rules that apply to all incoming components?",
+    "expected_facts": [
+      "stock_qty=80",
+      "component_name=LM7805 5V Voltage Regulator",
+      "Visual Inspection: Check for physical damage, correct labeling, and quantity against the packing slip."
+    ],
+    "expected_sources": [
+      "components_catalog.csv",
+      "lab_assembly_procedure.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "components_catalog.csv#r5-6#c2",
+      "lab_assembly_procedure.md#c2"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly provides a section on 'Incoming Component Inspection Rules' which includes 'Visual Inspection' rules that apply to all incoming components, stating to 'Check for physical damage"
+    }
+  },
+  {
+    "id": "edge-003",
+    "category": "edge",
+    "subtype": "numeric_unit",
+    "question": "What is the minimum duration in seconds for the preheat/soak zone during SMD assembly?",
+    "expected_facts": [
+      "60-120 seconds"
+    ],
+    "expected_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "lab_assembly_procedure.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the preheat/soak zone should be maintained for 60-120 seconds, making the minimum duration 60 seconds."
+    }
+  },
+  {
+    "id": "edge-004",
+    "category": "edge",
+    "subtype": "negation",
+    "question": "During the reflow zone, what peak temperature must not be exceeded to prevent component damage?",
+    "expected_facts": [
+      "Exceeding 250°C or prolonged exposure can damage components."
+    ],
+    "expected_sources": [
+      "lab_assembly_procedure.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "lab_assembly_procedure.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that exceeding 250°C during the reflow zone can damage components."
+    }
+  }
+]

@@ -1,0 +1,114 @@
+{
+  "similarity_threshold": 0.74,
+  "topics": [
+    {
+      "topic": "PTO Accrual and Rollover Caps",
+      "query": "PTO accrual and rollover caps",
+      "top_score": 0.4824,
+      "retrieved_sources": [
+        "benefits_overview.pdf",
+        "remote_and_expenses.md"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "PTO Rollover Cap: employees with 0 to 3 years may carry over at most 5 unused days; employees with 4+ years may carry over at most 8 unused days into the next year.",
+      "explanation": "The retrieved context provides clear and direct information about how PTO is accrued and the limits on rollover, specifically detailing the accrual rates based on tenure and the maximum number of unused days that can be carried over.",
+      "status": "partial"
+    },
+    {
+      "topic": "Sick and Bereavement Leave",
+      "query": "Sick and bereavement leave",
+      "top_score": 0.5438,
+      "retrieved_sources": [
+        "benefits_overview.pdf",
+        "remote_and_expenses.md"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Employees receive 10 paid sick leave days on January 1; unused sick days do not roll over. - Paid bereavement leave is granted for up to 5 business days for immediate family members.",
+      "explanation": "The retrieved context provides clear and direct information about sick leave and bereavement leave entitlements, including the number of paid sick leave days and the duration of paid bereavement leave.",
+      "status": "partial"
+    },
+    {
+      "topic": "Parental Leave Entitlements",
+      "query": "Parental leave entitlements",
+      "top_score": 0.5635,
+      "retrieved_sources": [
+        "benefits_overview.pdf",
+        "remote_and_expenses.md"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Primary caregivers receive 16 weeks of 100% paid parental leave within 12 months of birth or adoption.",
+      "explanation": "The retrieved context provides clear and direct information about parental leave entitlements, specifying the duration and payment for both primary and secondary caregivers.",
+      "status": "partial"
+    },
+    {
+      "topic": "Home Office and Broadband Stipends",
+      "query": "Home office and broadband stipends",
+      "top_score": 0.7532,
+      "retrieved_sources": [
+        "remote_and_expenses.md",
+        "benefits_overview.pdf"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "New full-time employees receive a one-time **$1,200 USD** home office setup stipend during their first 90 days.",
+      "explanation": "The retrieved context provides clear and direct information about home office setup stipends and broadband reimbursement, including specific amounts and conditions.",
+      "status": "supported"
+    },
+    {
+      "topic": "Travel Expense Ceilings",
+      "query": "Travel expense ceilings",
+      "top_score": 0.611,
+      "retrieved_sources": [
+        "remote_and_expenses.md",
+        "benefits_overview.pdf"
+      ],
+      "llm_verdict": "yes",
+      "quoted_evidence": "Meal per-diem limits: up to **$65 USD per day** for domestic travel and **$90 USD per day** for international travel (alcoholic beverages are excluded).",
+      "explanation": "The retrieved context provides specific limits on meal per-diem and lodging ceilings, which are essential facts regarding travel expense ceilings.",
+      "status": "partial"
+    },
+    {
+      "topic": "Onboarding InfoSec SLAs",
+      "query": "Onboarding InfoSec SLAs",
+      "top_score": 0.6544,
+      "retrieved_sources": [
+        "onboarding_security.txt",
+        "remote_and_expenses.md",
+        "benefits_overview.pdf"
+      ],
+      "llm_verdict": "partial",
+      "quoted_evidence": "Northstar Systems Onboarding Information Security Standard",
+      "explanation": "The retrieved context mentions some security protocols related to onboarding, such as endpoint security and hardware MFA registration, but does not provide comprehensive details on InfoSec SLAs specifically related to onboarding.",
+      "status": "partial"
+    },
+    {
+      "topic": "Employee Stock Option Vesting Schedules",
+      "query": "Employee stock option vesting schedules",
+      "top_score": 0.3847,
+      "retrieved_sources": [
+        "benefits_overview.pdf",
+        "onboarding_security.txt"
+      ],
+      "llm_verdict": "no",
+      "quoted_evidence": "Northstar Systems Benefits Overview - Page 1: Paid Time Off and Leave",
+      "explanation": "The retrieved context discusses paid time off, parental leave, and wellness stipends, but does not mention employee stock options or vesting schedules, which are essential to the requested topic.",
+      "status": "ungrounded"
+    },
+    {
+      "topic": "On-site Daycare Tuition Discounts",
+      "query": "On-site daycare tuition discounts",
+      "top_score": 0.3827,
+      "retrieved_sources": [
+        "benefits_overview.pdf",
+        "remote_and_expenses.md"
+      ],
+      "llm_verdict": "no",
+      "quoted_evidence": "(no verbatim quote returned)",
+      "explanation": "The retrieved context does not mention on-site daycare tuition discounts or any related childcare benefits. It focuses on parental leave, wellness stipends, remote work stipends, and other unrelated benefits.",
+      "status": "ungrounded"
+    }
+  ],
+  "supported_count": 1,
+  "partial_count": 5,
+  "ungrounded_count": 2,
+  "all_ungrounded": false
+}

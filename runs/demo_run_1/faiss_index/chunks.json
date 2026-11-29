@@ -1,0 +1,91 @@
+[
+  {
+    "page_content": "Northstar Systems Benefits Overview - Page 1: Paid Time Off and Leave\nAnnual Paid Time Off (PTO) Accrual:\n- Full-time employees with 0 to 3 years of tenure accrue 18 PTO days per calendar year.\n- Full-time employees with 4 or more years of tenure accrue 24 PTO days per calendar year.\n- PTO Rollover Cap: employees with 0 to 3 years may carry over at most 5 unused days;\n  employees with 4+ years may carry over at most 8 unused days into the next year.",
+    "metadata": {
+      "source": "benefits_overview.pdf",
+      "filename": "benefits_overview.pdf",
+      "format": "pdf",
+      "page": 1,
+      "total_pages": 2,
+      "chunk_id": "benefits_overview.pdf#p1#c0"
+    }
+  },
+  {
+    "page_content": "- Carried-over PTO days expire if unused by March 31 of the following calendar year.\nSick Leave and Bereavement:\n- Employees receive 10 paid sick leave days on January 1; unused sick days do not roll over.\n- Paid bereavement leave is granted for up to 5 business days for immediate family members.",
+    "metadata": {
+      "source": "benefits_overview.pdf",
+      "filename": "benefits_overview.pdf",
+      "format": "pdf",
+      "page": 1,
+      "total_pages": 2,
+      "chunk_id": "benefits_overview.pdf#p1#c1"
+    }
+  },
+  {
+    "page_content": "Northstar Systems Benefits Overview - Page 2: Parental Leave and Wellness\nParental Leave Entitlements:\n- Primary caregivers receive 16 weeks of 100% paid parental leave within 12 months of birth or adoption.\n- Secondary caregivers receive 8 weeks of 100% paid parental leave within 12 months of birth or adoption.\nAnnual Wellness Stipend:\n- Eligible staff may claim up to $600 USD per calendar year for fitness memberships or wellness gear.",
+    "metadata": {
+      "source": "benefits_overview.pdf",
+      "filename": "benefits_overview.pdf",
+      "format": "pdf",
+      "page": 2,
+      "total_pages": 2,
+      "chunk_id": "benefits_overview.pdf#p2#c0"
+    }
+  },
+  {
+    "page_content": "- Wellness reimbursement receipts must be uploaded within 45 calendar days of purchase.",
+    "metadata": {
+      "source": "benefits_overview.pdf",
+      "filename": "benefits_overview.pdf",
+      "format": "pdf",
+      "page": 2,
+      "total_pages": 2,
+      "chunk_id": "benefits_overview.pdf#p2#c1"
+    }
+  },
+  {
+    "page_content": "Northstar Systems Onboarding Information Security Standard\n\nEndpoint Security:\n- All issued laptops enforce AES-256 full-disk encryption and automatic screen lock after 5 minutes of inactivity.\n- Hardware MFA security keys must be registered on Day 1 before accessing source repositories.",
+    "metadata": {
+      "source": "onboarding_security.txt",
+      "filename": "onboarding_security.txt",
+      "format": "txt",
+      "chunk_id": "onboarding_security.txt#c0"
+    }
+  },
+  {
+    "page_content": "Incident Reporting & Offboarding SLAs:\n- Suspected phishing emails, compromised passwords, or lost facility badges must be reported to InfoSec within 1 hour.\n- Upon employee departure or role transfer, production API tokens and SSO sessions are revoked within 30 minutes of ticket filing.",
+    "metadata": {
+      "source": "onboarding_security.txt",
+      "filename": "onboarding_security.txt",
+      "format": "txt",
+      "chunk_id": "onboarding_security.txt#c1"
+    }
+  },
+  {
+    "page_content": "# Remote Work Stipends & Travel Expenses",
+    "metadata": {
+      "source": "remote_and_expenses.md",
+      "filename": "remote_and_expenses.md",
+      "format": "md",
+      "chunk_id": "remote_and_expenses.md#c0"
+    }
+  },
+  {
+    "page_content": "## Home Office & Internet Stipends\n- New full-time employees receive a one-time **$1,200 USD** home office setup stipend during their first 90 days.\n- Returning remote staff receive a **$300 USD** ergonomic refresh budget every 24 months.\n- Any single equipment item priced above **$400 USD** requires written manager pre-approval.\n- Monthly home broadband internet reimbursement is capped at **$75 USD per month** and requires an itemized bill submitted by the 10th day of the following month.",
+    "metadata": {
+      "source": "remote_and_expenses.md",
+      "filename": "remote_and_expenses.md",
+      "format": "md",
+      "chunk_id": "remote_and_expenses.md#c1"
+    }
+  },
+  {
+    "page_content": "## Business Travel & Meal Reimbursements\n- Meal per-diem limits: up to **$65 USD per day** for domestic travel and **$90 USD per day** for international travel (alcoholic beverages are excluded).\n- Lodging ceilings: **$260 USD per night** in Tier-1 metro cities and **$185 USD per night** in standard locations.\n- Expense claims must be submitted within **30 calendar days** of trip completion; submissions after 30 days require VP of Finance sign-off.",
+    "metadata": {
+      "source": "remote_and_expenses.md",
+      "filename": "remote_and_expenses.md",
+      "format": "md",
+      "chunk_id": "remote_and_expenses.md#c2"
+    }
+  }
+]

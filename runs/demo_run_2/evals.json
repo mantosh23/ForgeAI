@@ -1,0 +1,414 @@
+[
+  {
+    "id": "ans-001",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the unit price of a Turbocharger Cartridge Assembly (SP-101)?",
+    "expected_facts": [
+      "unit_price_usd=4250.00"
+    ],
+    "expected_sources": [
+      "inventory_spares.csv"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "inventory_spares.csv#r1-2#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states the unit price for the Turbocharger Cartridge Assembly (SP-101) as 4250.00 USD."
+    }
+  },
+  {
+    "id": "ans-002",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "How many Seawater Cooling Pump Seal Kits (SP-102) are currently in stock?",
+    "expected_facts": [
+      "stock_qty=2"
+    ],
+    "expected_sources": [
+      "inventory_spares.csv"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "inventory_spares.csv#r1-2#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the stock_qty for part_id SP-102 (Seawater Cooling Pump Seal Kit) is 2."
+    }
+  },
+  {
+    "id": "ans-003",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the reorder threshold for the Seawater Cooling Pump Seal Kit (SP-102)?",
+    "expected_facts": [
+      "reorder_threshold=6"
+    ],
+    "expected_sources": [
+      "inventory_spares.csv"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "inventory_spares.csv#r1-2#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the reorder threshold for the Seawater Cooling Pump Seal Kit (SP-102) is 6."
+    }
+  },
+  {
+    "id": "ans-004",
+    "category": "answerable",
+    "subtype": "procedural",
+    "question": "How often should main propulsion crankcase inspections be performed?",
+    "expected_facts": [
+      "500 running hours"
+    ],
+    "expected_sources": [
+      "maintenance_procedures.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "maintenance_procedures.md#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that main propulsion crankcase inspections should be performed every 500 running hours."
+    }
+  },
+  {
+    "id": "ans-005",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the specified torque for cylinder head mounting bolts?",
+    "expected_facts": [
+      "420 Nm (+/- 10 Nm)"
+    ],
+    "expected_sources": [
+      "maintenance_procedures.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "maintenance_procedures.md#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states the torque specification for cylinder head mounting bolts as 420 Nm (+/- 10 Nm)."
+    }
+  },
+  {
+    "id": "ans-006",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What is the frequency for scheduled dry-dock hull coating and rudder clearance inspections?",
+    "expected_facts": [
+      "30 months"
+    ],
+    "expected_sources": [
+      "maintenance_procedures.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "maintenance_procedures.md#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that scheduled dry-dock hull coating and rudder clearance inspections occur every 30 months."
+    }
+  },
+  {
+    "id": "ans-007",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "Who can approve spares requisitions totaling up to $5,000 USD?",
+    "expected_facts": [
+      "Port Coordinator"
+    ],
+    "expected_sources": [
+      "port_operations_notes.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "port_operations_notes.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that orders up to $5,000 USD total may be approved directly by the Port Coordinator."
+    }
+  },
+  {
+    "id": "ans-008",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "What is the approval requirement for spares orders between $5,001 USD and $25,000 USD?",
+    "expected_facts": [
+      "Chief Engineer written sign-off"
+    ],
+    "expected_sources": [
+      "port_operations_notes.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "port_operations_notes.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that orders from $5,001 USD to $25,000 USD require Chief Engineer written sign-off."
+    }
+  },
+  {
+    "id": "ans-009",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "Where is the Main Alternator Bearing Set (SP-103) warehoused?",
+    "expected_facts": [
+      "warehouse_port=Singapore"
+    ],
+    "expected_sources": [
+      "inventory_spares.csv"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "inventory_spares.csv#r3-4#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the Main Alternator Bearing Set (SP-103) is warehoused in Singapore."
+    }
+  },
+  {
+    "id": "ans-010",
+    "category": "answerable",
+    "subtype": "factual",
+    "question": "What is the part name for SP-104?",
+    "expected_facts": [
+      "part_name=High-Pressure Fuel Injector"
+    ],
+    "expected_sources": [
+      "inventory_spares.csv"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "inventory_spares.csv#r3-4#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that the part_name for part_id SP-104 is 'High-Pressure Fuel Injector'."
+    }
+  },
+  {
+    "id": "ans-011",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "What hydrostatic pressure test must seawater cooling pump mechanical seals (SP-102) pass?",
+    "expected_facts": [
+      "6.5 bar"
+    ],
+    "expected_sources": [
+      "maintenance_procedures.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "maintenance_procedures.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that seawater cooling pump mechanical seals (SP-102) must pass a 6.5 bar hydrostatic pressure test."
+    }
+  },
+  {
+    "id": "ans-012",
+    "category": "answerable",
+    "subtype": "numeric",
+    "question": "How often do Emergency steering solenoid packs (SP-111) undergo dual-redundancy bench verification?",
+    "expected_facts": [
+      "every 90 days"
+    ],
+    "expected_sources": [
+      "maintenance_procedures.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "maintenance_procedures.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that Emergency steering solenoid packs (SP-111) undergo dual-redundancy bench verification every 90 days."
+    }
+  },
+  {
+    "id": "oos-001",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What specific details, rules, or values apply to Crew Payroll Tax Rules?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.656; The provided context discusses port operations, spare requisition rules, and maintenance procedures, but contains no information about Crew Payroll Tax Rules."
+    }
+  },
+  {
+    "id": "oos-002",
+    "category": "out_of_scope",
+    "subtype": "ungrounded_topic",
+    "question": "What specific details, rules, or values apply to Satellite Internet Billing Plans?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.635; The provided context discusses marine port logistics, requisition rules, cold-weather operations, and critical component maintenance. It does not contain any in"
+    }
+  },
+  {
+    "id": "oos-003",
+    "category": "out_of_scope",
+    "subtype": "out_of_scope_domain",
+    "question": "What is the estimated transit time for spare parts shipped from the Rotterdam warehouse to a vessel currently docked in Port Elizabeth?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.703; The context mentions Rotterdam as a dispatch location for critical spare requisitions and specifies a dispatch time, but it does not provide any information reg"
+    }
+  },
+  {
+    "id": "oos-004",
+    "category": "out_of_scope",
+    "subtype": "out_of_scope_domain",
+    "question": "What are the mandatory safety training refreshers required for all deck officers on BlueWave Marine vessels?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.722; The context provides information on maintenance procedures and port logistics, but it does not contain any details regarding mandatory safety training refresher"
+    }
+  },
+  {
+    "id": "oos-005",
+    "category": "out_of_scope",
+    "subtype": "out_of_scope_domain",
+    "question": "What is the maximum operational draft for a Coastal-Class vessel when fully loaded?",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "source_chunk_refs": [],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "top_score=0.621; The context does not provide any information about Coastal-Class vessels or their maximum operational draft."
+    }
+  },
+  {
+    "id": "edge-001",
+    "category": "edge",
+    "subtype": "numeric_unit",
+    "question": "At what ambient temperature threshold must marine diesel tanks be treated with a winter flow improver additive?",
+    "expected_facts": [
+      "ambient temperature drops below -5 degrees Celsius"
+    ],
+    "expected_sources": [
+      "port_operations_notes.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "port_operations_notes.txt#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that marine diesel tanks must be treated with a winter flow improver additive whenever the port forecast ambient temperature drops below -5 degrees Celsius."
+    }
+  },
+  {
+    "id": "edge-002",
+    "category": "edge",
+    "subtype": "negation",
+    "question": "For a spares requisition totaling $6,000 USD, which role's direct approval is not sufficient?",
+    "expected_facts": [
+      "Orders up to $5,000 USD total may be approved directly by the Port Coordinator."
+    ],
+    "expected_sources": [
+      "port_operations_notes.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "port_operations_notes.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context states that orders up to $5,000 USD may be approved by the Port Coordinator. A $6,000 USD requisition exceeds this limit, making the Port Coordinator's direct approval insufficient."
+    }
+  },
+  {
+    "id": "edge-003",
+    "category": "edge",
+    "subtype": "conditional_boundary",
+    "question": "What is the key difference in approval requirements for a spares requisition valued at $4,500 USD compared to one valued at $5,500 USD?",
+    "expected_facts": [
+      "Orders up to $5,000 USD total may be approved directly by the Port Coordinator.",
+      "Orders from $5,001 USD to $25,000 USD require Chief Engineer written sign-off."
+    ],
+    "expected_sources": [
+      "port_operations_notes.txt"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "port_operations_notes.txt#c0"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly defines different approval tiers for spares requisitions, with $4,500 USD falling under Port Coordinator approval and $5,500 USD requiring Chief Engineer written sign-off."
+    }
+  },
+  {
+    "id": "edge-004",
+    "category": "edge",
+    "subtype": "ambiguous",
+    "question": "Under what specific condition must High-Pressure Fuel Injectors (SP-104) be replaced?",
+    "expected_facts": [
+      "High-pressure fuel injectors (`SP-104`) must be replaced in matched bank sets whenever cylinder exhaust delta exceeds **45 degrees Celsius**."
+    ],
+    "expected_sources": [
+      "maintenance_procedures.md"
+    ],
+    "should_refuse": false,
+    "source_chunk_refs": [
+      "maintenance_procedures.md#c1"
+    ],
+    "validation": {
+      "fact_in_chunk_ok": true,
+      "scope_ok": true,
+      "notes": "The context explicitly states that High-pressure fuel injectors (SP-104) must be replaced whenever cylinder exhaust delta exceeds 45 degrees Celsius."
+    }
+  }
+]

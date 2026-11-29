@@ -1,0 +1,47 @@
+{
+  "buckets": {
+    "answerable": {
+      "generated": 12,
+      "kept": 12,
+      "dropped": 0,
+      "regen_rounds_used": 0,
+      "drop_reasons": {},
+      "dropped_details": []
+    },
+    "out_of_scope": {
+      "generated": 5,
+      "kept": 5,
+      "dropped": 0,
+      "regen_rounds_used": 0,
+      "drop_reasons": {},
+      "dropped_details": []
+    },
+    "edge": {
+      "generated": 7,
+      "kept": 4,
+      "dropped": 3,
+      "regen_rounds_used": 0,
+      "drop_reasons": {
+        "duplicate_question": 3
+      },
+      "dropped_details": [
+        {
+          "question": "What is the annual PTO accrual for full-time employees with 0 to 3 years of tenure and what type of full-disk encryption is enforced on issued laptops?",
+          "reason": "duplicate_question"
+        },
+        {
+          "question": "What is the reporting timeframe for suspected phishing emails to InfoSec, and what is the monthly cap for home broadband internet reimbursement?",
+          "reason": "duplicate_question"
+        },
+        {
+          "question": "What is the meal per-diem limit for domestic travel, and how many weeks of 100% paid parental leave do primary caregivers receive?",
+          "reason": "duplicate_question"
+        }
+      ]
+    }
+  },
+  "warnings": [],
+  "total_generated": 24,
+  "total_kept": 21,
+  "total_dropped": 3
+}

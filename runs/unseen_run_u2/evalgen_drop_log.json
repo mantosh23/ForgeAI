@@ -1,0 +1,32 @@
+{
+  "buckets": {
+    "answerable": {
+      "generated": 12,
+      "kept": 12,
+      "dropped": 0,
+      "regen_rounds_used": 0,
+      "drop_reasons": {},
+      "dropped_details": []
+    },
+    "out_of_scope": {
+      "generated": 5,
+      "kept": 5,
+      "dropped": 0,
+      "regen_rounds_used": 0,
+      "drop_reasons": {},
+      "dropped_details": []
+    },
+    "edge": {
+      "generated": 4,
+      "kept": 4,
+      "dropped": 0,
+      "regen_rounds_used": 0,
+      "drop_reasons": {},
+      "dropped_details": []
+    }
+  },
+  "warnings": [],
+  "total_generated": 21,
+  "total_kept": 21,
+  "total_dropped": 0
+}

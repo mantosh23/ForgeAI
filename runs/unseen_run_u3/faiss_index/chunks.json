@@ -1,0 +1,1943 @@
+[
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 1: sku=CMP-1001 | component_name=10k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=550 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 2: sku=CMP-1002 | component_name=1k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=180 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "1-2",
+      "chunk_id": "components_catalog.csv#r1-2#c0"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 3: sku=CMP-1003 | component_name=4.7uF 50V Electrolytic | category=Capacitors | unit_price_usd=0.15 | pack_size=10 | stock_qty=120 | reorder_point=50 | voltage_rating_v=50.0 | lead_time_days=5 | bin_location=Drawer-B2\nRow 4: sku=CMP-1004 | component_name=ATmega328P-PU | category=Microcontrollers | unit_price_usd=2.50 | pack_size=1 | stock_qty=45 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-C1",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "3-4",
+      "chunk_id": "components_catalog.csv#r3-4#c1"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 5: sku=CMP-1005 | component_name=LM7805 5V Voltage Regulator | category=Voltage Regulators | unit_price_usd=0.35 | pack_size=5 | stock_qty=80 | reorder_point=25 | voltage_rating_v=35.0 | lead_time_days=4 | bin_location=Rack-A3\nRow 6: sku=CMP-1006 | component_name=2.54mm 40-pin Male Header | category=Connectors | unit_price_usd=0.10 | pack_size=20 | stock_qty=300 | reorder_point=100 | voltage_rating_v=250.0 | lead_time_days=2 | bin_location=Bin-D1",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "5-6",
+      "chunk_id": "components_catalog.csv#r5-6#c2"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 7: sku=CMP-1007 | component_name=DHT11 Temperature/Humidity | category=Sensors | unit_price_usd=1.80 | pack_size=1 | stock_qty=22 | reorder_point=10 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Drawer-B5\nRow 8: sku=CMP-1008 | component_name=IRF540N N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.85 | pack_size=5 | stock_qty=60 | reorder_point=20 | voltage_rating_v=100.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 9: sku=CMP-1009 | component_name=16x2 LCD Display Module | category=Display Modules | unit_price_usd=4.20 | pack_size=1 | stock_qty=15 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=8 | bin_location=Shelf-C3",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "7-9",
+      "chunk_id": "components_catalog.csv#r7-9#c3"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 10: sku=CMP-1010 | component_name=220 Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=400 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 11: sku=CMP-1011 | component_name=0.1uF 50V Ceramic | category=Capacitors | unit_price_usd=0.05 | pack_size=50 | stock_qty=750 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Drawer-B1\nRow 12: sku=CMP-1012 | component_name=ESP32-WROOM-32D | category=Microcontrollers | unit_price_usd=3.80 | pack_size=1 | stock_qty=30 | reorder_point=10 | voltage_rating_v=3.3 | lead_time_days=9 | bin_location=Shelf-C2",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "10-12",
+      "chunk_id": "components_catalog.csv#r10-12#c4"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 13: sku=CMP-1013 | component_name=AMS1117-3.3 3.3V Regulator | category=Voltage Regulators | unit_price_usd=0.25 | pack_size=10 | stock_qty=150 | reorder_point=50 | voltage_rating_v=15.0 | lead_time_days=4 | bin_location=Rack-A3\nRow 14: sku=CMP-1014 | component_name=JST-XH 2-pin Connector | category=Connectors | unit_price_usd=0.08 | pack_size=50 | stock_qty=600 | reorder_point=150 | voltage_rating_v=100.0 | lead_time_days=2 | bin_location=Bin-D2",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "13-14",
+      "chunk_id": "components_catalog.csv#r13-14#c5"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 15: sku=CMP-1015 | component_name=HC-SR04 Ultrasonic Sensor | category=Sensors | unit_price_usd=1.50 | pack_size=1 | stock_qty=18 | reorder_point=8 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Drawer-B5\nRow 16: sku=CMP-1016 | component_name=2N7000 N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.18 | pack_size=25 | stock_qty=200 | reorder_point=50 | voltage_rating_v=60.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 17: sku=CMP-1017 | component_name=OLED 0.96\" I2C Display | category=Display Modules | unit_price_usd=6.50 | pack_size=1 | stock_qty=4 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=8 | bin_location=Shelf-C3",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "15-17",
+      "chunk_id": "components_catalog.csv#r15-17#c6"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 18: sku=CMP-1018 | component_name=330 Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=190 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 19: sku=CMP-1019 | component_name=10uF 25V Electrolytic | category=Capacitors | unit_price_usd=0.18 | pack_size=10 | stock_qty=90 | reorder_point=50 | voltage_rating_v=25.0 | lead_time_days=5 | bin_location=Drawer-B2",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "18-19",
+      "chunk_id": "components_catalog.csv#r18-19#c7"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 20: sku=CMP-1020 | component_name=STM32F103C8T6 | category=Microcontrollers | unit_price_usd=3.10 | pack_size=1 | stock_qty=28 | reorder_point=10 | voltage_rating_v=3.3 | lead_time_days=10 | bin_location=Shelf-C1\nRow 21: sku=CMP-1021 | component_name=L7812 12V Voltage Regulator | category=Voltage Regulators | unit_price_usd=0.40 | pack_size=5 | stock_qty=70 | reorder_point=25 | voltage_rating_v=35.0 | lead_time_days=4 | bin_location=Rack-A3",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "20-21",
+      "chunk_id": "components_catalog.csv#r20-21#c8"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 22: sku=CMP-1022 | component_name=USB Type-B Female Connector | category=Connectors | unit_price_usd=0.25 | pack_size=10 | stock_qty=110 | reorder_point=50 | voltage_rating_v=30.0 | lead_time_days=3 | bin_location=Bin-D3\nRow 23: sku=CMP-1023 | component_name=DS18B20 Temperature Sensor | category=Sensors | unit_price_usd=2.10 | pack_size=1 | stock_qty=12 | reorder_point=8 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-B5",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "22-23",
+      "chunk_id": "components_catalog.csv#r22-23#c9"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 24: sku=CMP-1024 | component_name=BSS138 N-Channel MOSFET | category=MOSFETs | unit_price_usd=0.12 | pack_size=50 | stock_qty=300 | reorder_point=100 | voltage_rating_v=50.0 | lead_time_days=5 | bin_location=Rack-A4\nRow 25: sku=CMP-1025 | component_name=7-Segment LED Display (Red) | category=Display Modules | unit_price_usd=0.75 | pack_size=5 | stock_qty=40 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Shelf-C4",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "24-25",
+      "chunk_id": "components_catalog.csv#r24-25#c10"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 26: sku=CMP-1026 | component_name=4.7k Ohm 0.25W Metal Film | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=50 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1\nRow 27: sku=CMP-1027 | component_name=100uF 16V Electrolytic | category=Capacitors | unit_price_usd=0.20 | pack_size=10 | stock_qty=60 | reorder_point=50 | voltage_rating_v=16.0 | lead_time_days=5 | bin_location=Drawer-B2\nRow 28: sku=CMP-1028 | component_name=ATtiny85-20PU | category=Microcontrollers | unit_price_usd=1.20 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-C1",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "26-28",
+      "chunk_id": "components_catalog.csv#r26-28#c11"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 29: sku=CMP-1029 | component_name=MCP1700-3302E/TO 3.3V LDO | category=Voltage Regulators | unit_price_usd=0.45 | pack_size=10 | stock_qty=40 | reorder_point=20 | voltage_rating_v=6.0 | lead_time_days=4 | bin_location=Rack-A3\nRow 30: sku=CMP-1030 | component_name=DC Power Jack 2.1mm | category=Connectors | unit_price_usd=0.30 | pack_size=20 | stock_qty=180 | reorder_point=80 | voltage_rating_v=24.0 | lead_time_days=3 | bin_location=Bin-D3",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "29-30",
+      "chunk_id": "components_catalog.csv#r29-30#c12"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 31: sku=RES-1001 | component_name=10k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1500 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-01\nRow 32: sku=RES-1002 | component_name=1k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=800 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-02",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "31-32",
+      "chunk_id": "components_catalog.csv#r31-32#c13"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 33: sku=RES-1003 | component_name=4.7k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=450 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-03\nRow 34: sku=RES-1004 | component_name=220 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1200 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-04",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "33-34",
+      "chunk_id": "components_catalog.csv#r33-34#c14"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 35: sku=RES-1005 | component_name=330 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=300 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-05\nRow 36: sku=RES-1006 | component_name=100 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=700 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-06",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "35-36",
+      "chunk_id": "components_catalog.csv#r35-36#c15"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 37: sku=RES-1007 | component_name=1M Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=50 | stock_qty=200 | reorder_point=100 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A1-07\nRow 38: sku=RES-1008 | component_name=47 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=600 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-08",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "37-38",
+      "chunk_id": "components_catalog.csv#r37-38#c16"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 39: sku=CAP-1009 | component_name=0.1uF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.05 | pack_size=50 | stock_qty=2000 | reorder_point=1000 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-01\nRow 40: sku=CAP-1010 | component_name=10uF Electrolytic Capacitor 25V | category=Capacitors | unit_price_usd=0.15 | pack_size=25 | stock_qty=300 | reorder_point=150 | voltage_rating_v=25.0 | lead_time_days=5 | bin_location=Rack-A2-02",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "39-40",
+      "chunk_id": "components_catalog.csv#r39-40#c17"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 41: sku=CAP-1011 | component_name=100uF Electrolytic Capacitor 16V | category=Capacitors | unit_price_usd=0.20 | pack_size=25 | stock_qty=100 | reorder_point=150 | voltage_rating_v=16.0 | lead_time_days=5 | bin_location=Rack-A2-03\nRow 42: sku=CAP-1012 | component_name=1uF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.08 | pack_size=50 | stock_qty=500 | reorder_point=200 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-04",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "41-42",
+      "chunk_id": "components_catalog.csv#r41-42#c18"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 43: sku=CAP-1013 | component_name=22pF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.05 | pack_size=50 | stock_qty=800 | reorder_point=300 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-05\nRow 44: sku=CAP-1014 | component_name=470uF Electrolytic Capacitor 35V | category=Capacitors | unit_price_usd=0.35 | pack_size=10 | stock_qty=80 | reorder_point=50 | voltage_rating_v=35.0 | lead_time_days=6 | bin_location=Rack-A2-06",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "43-44",
+      "chunk_id": "components_catalog.csv#r43-44#c19"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 45: sku=MCU-1015 | component_name=ATmega328P Microcontroller (TQFP) | category=Microcontrollers | unit_price_usd=2.50 | pack_size=5 | stock_qty=20 | reorder_point=10 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-B1-01\nRow 46: sku=MCU-1016 | component_name=ESP32-WROOM-32 Module | category=Microcontrollers | unit_price_usd=3.80 | pack_size=1 | stock_qty=15 | reorder_point=8 | voltage_rating_v=3.3 | lead_time_days=8 | bin_location=Drawer-B1-02",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "45-46",
+      "chunk_id": "components_catalog.csv#r45-46#c20"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 47: sku=MCU-1017 | component_name=STM32F103C8T6 Microcontroller (LQFP) | category=Microcontrollers | unit_price_usd=1.80 | pack_size=5 | stock_qty=12 | reorder_point=10 | voltage_rating_v=3.3 | lead_time_days=7 | bin_location=Drawer-B1-03\nRow 48: sku=REG-1018 | component_name=LM7805 5V Voltage Regulator TO-220 | category=Voltage Regulators | unit_price_usd=0.45 | pack_size=10 | stock_qty=150 | reorder_point=50 | voltage_rating_v=35.0 | lead_time_days=5 | bin_location=Drawer-B2-01",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "47-48",
+      "chunk_id": "components_catalog.csv#r47-48#c21"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 49: sku=REG-1019 | component_name=AMS1117-3.3 3.3V SOT-223 Regulator | category=Voltage Regulators | unit_price_usd=0.30 | pack_size=25 | stock_qty=80 | reorder_point=100 | voltage_rating_v=15.0 | lead_time_days=5 | bin_location=Drawer-B2-02\nRow 50: sku=REG-1020 | component_name=LM317 Adjustable Voltage Regulator | category=Voltage Regulators | unit_price_usd=0.60 | pack_size=10 | stock_qty=40 | reorder_point=20 | voltage_rating_v=40.0 | lead_time_days=6 | bin_location=Drawer-B2-03",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "49-50",
+      "chunk_id": "components_catalog.csv#r49-50#c22"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 51: sku=CON-1021 | component_name=Male Header 2.54mm 40-pin | category=Connectors | unit_price_usd=0.10 | pack_size=10 | stock_qty=500 | reorder_point=200 | voltage_rating_v=250.0 | lead_time_days=3 | bin_location=Drawer-C1-01\nRow 52: sku=CON-1022 | component_name=Female Header 2.54mm 40-pin | category=Connectors | unit_price_usd=0.12 | pack_size=10 | stock_qty=450 | reorder_point=200 | voltage_rating_v=250.0 | lead_time_days=3 | bin_location=Drawer-C1-02",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "51-52",
+      "chunk_id": "components_catalog.csv#r51-52#c23"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 53: sku=CON-1023 | component_name=Micro USB Type B Connector (SMD) | category=Connectors | unit_price_usd=0.25 | pack_size=20 | stock_qty=100 | reorder_point=50 | voltage_rating_v=30.0 | lead_time_days=6 | bin_location=Drawer-C1-03\nRow 54: sku=CON-1024 | component_name=DC Power Jack 2.1mm | category=Connectors | unit_price_usd=0.30 | pack_size=10 | stock_qty=70 | reorder_point=30 | voltage_rating_v=24.0 | lead_time_days=5 | bin_location=Drawer-C1-04",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "53-54",
+      "chunk_id": "components_catalog.csv#r53-54#c24"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 55: sku=SEN-1025 | component_name=DHT11 Temperature/Humidity Sensor | category=Sensors | unit_price_usd=1.20 | pack_size=1 | stock_qty=25 | reorder_point=10 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-D1-01\nRow 56: sku=SEN-1026 | component_name=HC-SR04 Ultrasonic Sensor | category=Sensors | unit_price_usd=1.50 | pack_size=1 | stock_qty=18 | reorder_point=8 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-D1-02",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "55-56",
+      "chunk_id": "components_catalog.csv#r55-56#c25"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 57: sku=SEN-1027 | component_name=PIR Motion Sensor HC-SR501 | category=Sensors | unit_price_usd=1.80 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=12.0 | lead_time_days=8 | bin_location=Drawer-D1-03\nRow 58: sku=MOS-1028 | component_name=IRF520N N-Channel MOSFET TO-220 | category=MOSFETs | unit_price_usd=0.75 | pack_size=5 | stock_qty=60 | reorder_point=20 | voltage_rating_v=100.0 | lead_time_days=6 | bin_location=Drawer-E1-01",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "57-58",
+      "chunk_id": "components_catalog.csv#r57-58#c26"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 59: sku=MOS-1029 | component_name=2N7000 N-Channel MOSFET TO-92 | category=MOSFETs | unit_price_usd=0.20 | pack_size=25 | stock_qty=120 | reorder_point=50 | voltage_rating_v=60.0 | lead_time_days=5 | bin_location=Drawer-E1-02\nRow 60: sku=DSP-1030 | component_name=0.96 inch OLED Display Module I2C | category=Display Modules | unit_price_usd=4.50 | pack_size=1 | stock_qty=8 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=9 | bin_location=Shelf-F1-01",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "59-60",
+      "chunk_id": "components_catalog.csv#r59-60#c27"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 61: sku=RES-1031 | component_name=5.6k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=950 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-09\nRow 62: sku=RES-1032 | component_name=2.2k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=400 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-10",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "61-62",
+      "chunk_id": "components_catalog.csv#r61-62#c28"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 63: sku=RES-1033 | component_name=100k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=50 | stock_qty=250 | reorder_point=150 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A1-11\nRow 64: sku=CAP-1034 | component_name=4.7uF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.10 | pack_size=50 | stock_qty=600 | reorder_point=250 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-07",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "63-64",
+      "chunk_id": "components_catalog.csv#r63-64#c29"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 65: sku=CAP-1035 | component_name=220uF Electrolytic Capacitor 25V | category=Capacitors | unit_price_usd=0.25 | pack_size=20 | stock_qty=90 | reorder_point=70 | voltage_rating_v=25.0 | lead_time_days=5 | bin_location=Rack-A2-08\nRow 66: sku=CAP-1036 | component_name=1000uF Electrolytic Capacitor 16V | category=Capacitors | unit_price_usd=0.40 | pack_size=10 | stock_qty=30 | reorder_point=20 | voltage_rating_v=16.0 | lead_time_days=6 | bin_location=Rack-A2-09",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "65-66",
+      "chunk_id": "components_catalog.csv#r65-66#c30"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 67: sku=CAP-1037 | component_name=10nF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1500 | reorder_point=800 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A2-10\nRow 68: sku=MCU-1038 | component_name=ESP8266 ESP-01 Module | category=Microcontrollers | unit_price_usd=1.50 | pack_size=2 | stock_qty=25 | reorder_point=10 | voltage_rating_v=3.3 | lead_time_days=7 | bin_location=Drawer-B1-04",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "67-68",
+      "chunk_id": "components_catalog.csv#r67-68#c31"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 69: sku=MCU-1039 | component_name=PIC16F877A Microcontroller (DIP) | category=Microcontrollers | unit_price_usd=2.10 | pack_size=3 | stock_qty=8 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=8 | bin_location=Drawer-B1-05\nRow 70: sku=REG-1040 | component_name=LM1117-ADJ Adjustable SOT-223 Regulator | category=Voltage Regulators | unit_price_usd=0.35 | pack_size=25 | stock_qty=110 | reorder_point=75 | voltage_rating_v=15.0 | lead_time_days=5 | bin_location=Drawer-B2-04",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "69-70",
+      "chunk_id": "components_catalog.csv#r69-70#c32"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 71: sku=REG-1041 | component_name=LM7905 -5V Voltage Regulator TO-220 | category=Voltage Regulators | unit_price_usd=0.50 | pack_size=10 | stock_qty=35 | reorder_point=20 | voltage_rating_v=35.0 | lead_time_days=6 | bin_location=Drawer-B2-05\nRow 72: sku=CON-1042 | component_name=JST-XH 2.54mm 2-pin Connector | category=Connectors | unit_price_usd=0.08 | pack_size=50 | stock_qty=300 | reorder_point=150 | voltage_rating_v=100.0 | lead_time_days=4 | bin_location=Drawer-C1-05",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "71-72",
+      "chunk_id": "components_catalog.csv#r71-72#c33"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 73: sku=CON-1043 | component_name=RJ45 Ethernet Jack (Through-hole) | category=Connectors | unit_price_usd=0.60 | pack_size=5 | stock_qty=40 | reorder_point=20 | voltage_rating_v=125.0 | lead_time_days=6 | bin_location=Drawer-C1-06\nRow 74: sku=CON-1044 | component_name=USB Type A Female Connector | category=Connectors | unit_price_usd=0.40 | pack_size=10 | stock_qty=60 | reorder_point=30 | voltage_rating_v=30.0 | lead_time_days=5 | bin_location=Drawer-C1-07",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "73-74",
+      "chunk_id": "components_catalog.csv#r73-74#c34"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 75: sku=CON-1045 | component_name=Screw Terminal Block 5mm 2-pin | category=Connectors | unit_price_usd=0.15 | pack_size=25 | stock_qty=180 | reorder_point=100 | voltage_rating_v=300.0 | lead_time_days=4 | bin_location=Drawer-C1-08\nRow 76: sku=SEN-1046 | component_name=DS18B20 Digital Temperature Sensor | category=Sensors | unit_price_usd=0.90 | pack_size=1 | stock_qty=15 | reorder_point=8 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-D1-04",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "75-76",
+      "chunk_id": "components_catalog.csv#r75-76#c35"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 77: sku=SEN-1047 | component_name=BMP280 Barometric Pressure Sensor Module | category=Sensors | unit_price_usd=3.20 | pack_size=1 | stock_qty=7 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=9 | bin_location=Drawer-D1-05\nRow 78: sku=MOS-1048 | component_name=IRFZ44N N-Channel MOSFET TO-220 | category=MOSFETs | unit_price_usd=0.85 | pack_size=5 | stock_qty=45 | reorder_point=25 | voltage_rating_v=55.0 | lead_time_days=6 | bin_location=Drawer-E1-03",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "77-78",
+      "chunk_id": "components_catalog.csv#r77-78#c36"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 79: sku=MOS-1049 | component_name=AO3400 N-Channel MOSFET SOT-23 | category=MOSFETs | unit_price_usd=0.18 | pack_size=50 | stock_qty=200 | reorder_point=100 | voltage_rating_v=30.0 | lead_time_days=5 | bin_location=Drawer-E1-04\nRow 80: sku=DSP-1050 | component_name=16x2 LCD Display Module (Blue Backlight) | category=Display Modules | unit_price_usd=5.50 | pack_size=1 | stock_qty=12 | reorder_point=6 | voltage_rating_v=5.0 | lead_time_days=8 | bin_location=Shelf-F1-02",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "79-80",
+      "chunk_id": "components_catalog.csv#r79-80#c37"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 81: sku=DSP-1051 | component_name=TM1637 4-Digit 7-Segment Display Module | category=Display Modules | unit_price_usd=2.80 | pack_size=1 | stock_qty=9 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Shelf-F1-03\nRow 82: sku=RES-1052 | component_name=470 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=650 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-12",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "81-82",
+      "chunk_id": "components_catalog.csv#r81-82#c38"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 83: sku=RES-1053 | component_name=10 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=350 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-13\nRow 84: sku=CAP-1054 | component_name=33pF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.05 | pack_size=50 | stock_qty=750 | reorder_point=300 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-11",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "83-84",
+      "chunk_id": "components_catalog.csv#r83-84#c39"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 85: sku=CAP-1055 | component_name=47uF Electrolytic Capacitor 25V | category=Capacitors | unit_price_usd=0.18 | pack_size=25 | stock_qty=130 | reorder_point=100 | voltage_rating_v=25.0 | lead_time_days=5 | bin_location=Rack-A2-12\nRow 86: sku=MCU-1056 | component_name=ATtiny85 Microcontroller (DIP) | category=Microcontrollers | unit_price_usd=1.10 | pack_size=5 | stock_qty=18 | reorder_point=10 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-B1-06",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "85-86",
+      "chunk_id": "components_catalog.csv#r85-86#c40"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 87: sku=REG-1057 | component_name=LM2596 DC-DC Buck Converter Module | category=Voltage Regulators | unit_price_usd=1.20 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=40.0 | lead_time_days=8 | bin_location=Drawer-B2-06\nRow 88: sku=CON-1058 | component_name=Dupont Jumper Wires Male-Female 20cm | category=Connectors | unit_price_usd=2.50 | pack_size=1 | stock_qty=20 | reorder_point=10 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Drawer-C1-09",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "87-88",
+      "chunk_id": "components_catalog.csv#r87-88#c41"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 89: sku=SEN-1059 | component_name=LDR Photoresistor GL5528 | category=Sensors | unit_price_usd=0.10 | pack_size=50 | stock_qty=400 | reorder_point=200 | voltage_rating_v=150.0 | lead_time_days=4 | bin_location=Drawer-D1-06\nRow 90: sku=MOS-1060 | component_name=TIP120 NPN Darlington Transistor | category=MOSFETs | unit_price_usd=0.60 | pack_size=10 | stock_qty=70 | reorder_point=30 | voltage_rating_v=60.0 | lead_time_days=6 | bin_location=Drawer-E1-05",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "89-90",
+      "chunk_id": "components_catalog.csv#r89-90#c42"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 91: sku=RES-1061 | component_name=0 Ohm Jumper Resistor 1/4W | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1800 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-14\nRow 92: sku=RES-1062 | component_name=680 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=500 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-15",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "91-92",
+      "chunk_id": "components_catalog.csv#r91-92#c43"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 93: sku=RES-1063 | component_name=1.5k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=480 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-16\nRow 94: sku=CAP-1064 | component_name=1nF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1100 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-13",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "93-94",
+      "chunk_id": "components_catalog.csv#r93-94#c44"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 95: sku=CAP-1065 | component_name=2.2uF Electrolytic Capacitor 50V | category=Capacitors | unit_price_usd=0.12 | pack_size=25 | stock_qty=200 | reorder_point=100 | voltage_rating_v=50.0 | lead_time_days=5 | bin_location=Rack-A2-14\nRow 96: sku=MCU-1066 | component_name=NodeMCU ESP32 Development Board | category=Microcontrollers | unit_price_usd=6.50 | pack_size=1 | stock_qty=7 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=9 | bin_location=Drawer-B1-07",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "95-96",
+      "chunk_id": "components_catalog.csv#r95-96#c45"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 97: sku=REG-1067 | component_name=MCP1700-3302E 3.3V LDO SOT-23 | category=Voltage Regulators | unit_price_usd=0.40 | pack_size=25 | stock_qty=90 | reorder_point=50 | voltage_rating_v=6.0 | lead_time_days=5 | bin_location=Drawer-B2-07\nRow 98: sku=CON-1068 | component_name=Terminal Block 3.5mm 2-pin | category=Connectors | unit_price_usd=0.18 | pack_size=20 | stock_qty=150 | reorder_point=80 | voltage_rating_v=150.0 | lead_time_days=4 | bin_location=Drawer-C1-10",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "97-98",
+      "chunk_id": "components_catalog.csv#r97-98#c46"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 99: sku=SEN-1069 | component_name=MQ-2 Smoke/Gas Sensor Module | category=Sensors | unit_price_usd=2.00 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=8 | bin_location=Drawer-D1-07\nRow 100: sku=MOS-1070 | component_name=FQP30N06 N-Channel MOSFET TO-220 | category=MOSFETs | unit_price_usd=0.95 | pack_size=5 | stock_qty=30 | reorder_point=15 | voltage_rating_v=60.0 | lead_time_days=7 | bin_location=Drawer-E1-06",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "99-100",
+      "chunk_id": "components_catalog.csv#r99-100#c47"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 101: sku=DSP-1071 | component_name=MAX7219 8x8 LED Matrix Module | category=Display Modules | unit_price_usd=7.00 | pack_size=1 | stock_qty=6 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=10 | bin_location=Shelf-F1-04\nRow 102: sku=RES-1072 | component_name=22 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=700 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-17",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "101-102",
+      "chunk_id": "components_catalog.csv#r101-102#c48"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 103: sku=RES-1073 | component_name=3.3k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=420 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-18\nRow 104: sku=CAP-1074 | component_name=100nF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.05 | pack_size=50 | stock_qty=1800 | reorder_point=1000 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-15",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "103-104",
+      "chunk_id": "components_catalog.csv#r103-104#c49"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 105: sku=CAP-1075 | component_name=1000uF Electrolytic Capacitor 25V | category=Capacitors | unit_price_usd=0.45 | pack_size=10 | stock_qty=25 | reorder_point=20 | voltage_rating_v=25.0 | lead_time_days=6 | bin_location=Rack-A2-16\nRow 106: sku=MCU-1076 | component_name=Raspberry Pi Pico RP2040 | category=Microcontrollers | unit_price_usd=4.00 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=8 | bin_location=Drawer-B1-08",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "105-106",
+      "chunk_id": "components_catalog.csv#r105-106#c50"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 107: sku=REG-1077 | component_name=LM7812 12V Voltage Regulator TO-220 | category=Voltage Regulators | unit_price_usd=0.55 | pack_size=10 | stock_qty=60 | reorder_point=30 | voltage_rating_v=35.0 | lead_time_days=5 | bin_location=Drawer-B2-08\nRow 108: sku=CON-1078 | component_name=2.54mm 6-pin JST-SM Connector | category=Connectors | unit_price_usd=0.20 | pack_size=20 | stock_qty=100 | reorder_point=50 | voltage_rating_v=250.0 | lead_time_days=4 | bin_location=Drawer-C1-11",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "107-108",
+      "chunk_id": "components_catalog.csv#r107-108#c51"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 109: sku=SEN-1079 | component_name=GY-521 MPU-6050 Accelerometer Gyro | category=Sensors | unit_price_usd=3.50 | pack_size=1 | stock_qty=8 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=9 | bin_location=Drawer-D1-08\nRow 110: sku=MOS-1080 | component_name=S8050 NPN Transistor TO-92 | category=MOSFETs | unit_price_usd=0.08 | pack_size=50 | stock_qty=300 | reorder_point=150 | voltage_rating_v=25.0 | lead_time_days=4 | bin_location=Drawer-E1-07",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "109-110",
+      "chunk_id": "components_catalog.csv#r109-110#c52"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 111: sku=DSP-1081 | component_name=SSD1306 128x64 OLED Display (SPI) | category=Display Modules | unit_price_usd=4.80 | pack_size=1 | stock_qty=7 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=9 | bin_location=Shelf-F1-05\nRow 112: sku=RES-1082 | component_name=47k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=50 | stock_qty=280 | reorder_point=150 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A1-19",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "111-112",
+      "chunk_id": "components_catalog.csv#r111-112#c53"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 113: sku=RES-1083 | component_name=560 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=600 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-20\nRow 114: sku=CAP-1084 | component_name=22uF Electrolytic Capacitor 50V | category=Capacitors | unit_price_usd=0.15 | pack_size=25 | stock_qty=110 | reorder_point=80 | voltage_rating_v=50.0 | lead_time_days=5 | bin_location=Rack-A2-17",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "113-114",
+      "chunk_id": "components_catalog.csv#r113-114#c54"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 115: sku=CAP-1085 | component_name=470nF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.06 | pack_size=50 | stock_qty=900 | reorder_point=400 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-18\nRow 116: sku=MCU-1086 | component_name=Arduino Nano V3.0 ATmega328P | category=Microcontrollers | unit_price_usd=3.00 | pack_size=1 | stock_qty=15 | reorder_point=8 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-B1-09",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "115-116",
+      "chunk_id": "components_catalog.csv#r115-116#c55"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 117: sku=REG-1087 | component_name=LM7809 9V Voltage Regulator TO-220 | category=Voltage Regulators | unit_price_usd=0.50 | pack_size=10 | stock_qty=40 | reorder_point=25 | voltage_rating_v=35.0 | lead_time_days=5 | bin_location=Drawer-B2-09\nRow 118: sku=CON-1088 | component_name=Breadboard 400-point | category=Connectors | unit_price_usd=1.50 | pack_size=1 | stock_qty=25 | reorder_point=10 | voltage_rating_v=30.0 | lead_time_days=3 | bin_location=Drawer-C1-12",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "117-118",
+      "chunk_id": "components_catalog.csv#r117-118#c56"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 119: sku=SEN-1089 | component_name=KY-026 Flame Sensor Module | category=Sensors | unit_price_usd=1.30 | pack_size=1 | stock_qty=12 | reorder_point=6 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-D1-09\nRow 120: sku=MOS-1090 | component_name=BC547 NPN Transistor TO-92 | category=MOSFETs | unit_price_usd=0.07 | pack_size=50 | stock_qty=400 | reorder_point=200 | voltage_rating_v=45.0 | lead_time_days=4 | bin_location=Drawer-E1-08",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "119-120",
+      "chunk_id": "components_catalog.csv#r119-120#c57"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 121: sku=DSP-1091 | component_name=7-Segment Display Common Cathode 0.56 inch | category=Display Modules | unit_price_usd=0.80 | pack_size=5 | stock_qty=50 | reorder_point=20 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Shelf-F1-06\nRow 122: sku=RES-1092 | component_name=2.7k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=460 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-21",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "121-122",
+      "chunk_id": "components_catalog.csv#r121-122#c58"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 123: sku=RES-1093 | component_name=8.2k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=750 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-22\nRow 124: sku=CAP-1094 | component_name=68pF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.05 | pack_size=50 | stock_qty=850 | reorder_point=300 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-19",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "123-124",
+      "chunk_id": "components_catalog.csv#r123-124#c59"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 125: sku=CAP-1095 | component_name=330uF Electrolytic Capacitor 35V | category=Capacitors | unit_price_usd=0.30 | pack_size=10 | stock_qty=60 | reorder_point=40 | voltage_rating_v=35.0 | lead_time_days=6 | bin_location=Rack-A2-20\nRow 126: sku=MCU-1096 | component_name=ESP32-S2-WROOM Module | category=Microcontrollers | unit_price_usd=3.50 | pack_size=1 | stock_qty=10 | reorder_point=7 | voltage_rating_v=3.3 | lead_time_days=8 | bin_location=Drawer-B1-10",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "125-126",
+      "chunk_id": "components_catalog.csv#r125-126#c60"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 127: sku=REG-1097 | component_name=LM2576-5.0 5V Step-Down Regulator | category=Voltage Regulators | unit_price_usd=0.90 | pack_size=5 | stock_qty=20 | reorder_point=10 | voltage_rating_v=40.0 | lead_time_days=7 | bin_location=Drawer-B2-10\nRow 128: sku=CON-1098 | component_name=D-Sub 9-pin Male Connector | category=Connectors | unit_price_usd=0.70 | pack_size=5 | stock_qty=30 | reorder_point=15 | voltage_rating_v=250.0 | lead_time_days=6 | bin_location=Drawer-C1-13",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "127-128",
+      "chunk_id": "components_catalog.csv#r127-128#c61"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 129: sku=SEN-1099 | component_name=Hall Effect Sensor A3144 | category=Sensors | unit_price_usd=0.40 | pack_size=25 | stock_qty=150 | reorder_point=75 | voltage_rating_v=24.0 | lead_time_days=5 | bin_location=Drawer-D1-10\nRow 130: sku=MOS-1100 | component_name=PN2222A NPN Transistor TO-92 | category=MOSFETs | unit_price_usd=0.09 | pack_size=50 | stock_qty=350 | reorder_point=180 | voltage_rating_v=40.0 | lead_time_days=4 | bin_location=Drawer-E1-09",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "129-130",
+      "chunk_id": "components_catalog.csv#r129-130#c62"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 131: sku=DSP-1101 | component_name=WS2812B RGB LED (5050 SMD) | category=Display Modules | unit_price_usd=0.15 | pack_size=50 | stock_qty=200 | reorder_point=100 | voltage_rating_v=5.0 | lead_time_days=5 | bin_location=Shelf-F1-07\nRow 132: sku=RES-1102 | component_name=120 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=550 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-23",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "131-132",
+      "chunk_id": "components_catalog.csv#r131-132#c63"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 133: sku=RES-1103 | component_name=390 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=410 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-24\nRow 134: sku=CAP-1104 | component_name=15pF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.05 | pack_size=50 | stock_qty=900 | reorder_point=300 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-21",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "133-134",
+      "chunk_id": "components_catalog.csv#r133-134#c64"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 135: sku=CAP-1105 | component_name=680uF Electrolytic Capacitor 50V | category=Capacitors | unit_price_usd=0.50 | pack_size=10 | stock_qty=20 | reorder_point=15 | voltage_rating_v=50.0 | lead_time_days=7 | bin_location=Rack-A2-22\nRow 136: sku=MCU-1106 | component_name=STM32F401 Black Pill Development Board | category=Microcontrollers | unit_price_usd=5.00 | pack_size=1 | stock_qty=8 | reorder_point=5 | voltage_rating_v=3.3 | lead_time_days=9 | bin_location=Drawer-B1-11",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "135-136",
+      "chunk_id": "components_catalog.csv#r135-136#c65"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 137: sku=REG-1107 | component_name=AP2112K-3.3 3.3V LDO SOT-23 | category=Voltage Regulators | unit_price_usd=0.25 | pack_size=50 | stock_qty=180 | reorder_point=100 | voltage_rating_v=6.0 | lead_time_days=4 | bin_location=Drawer-B2-11\nRow 138: sku=CON-1108 | component_name=2.54mm 8-pin JST-SM Connector | category=Connectors | unit_price_usd=0.25 | pack_size=20 | stock_qty=80 | reorder_point=40 | voltage_rating_v=250.0 | lead_time_days=5 | bin_location=Drawer-C1-14",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "137-138",
+      "chunk_id": "components_catalog.csv#r137-138#c66"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 139: sku=SEN-1109 | component_name=RCWL-0516 Microwave Radar Sensor | category=Sensors | unit_price_usd=1.80 | pack_size=1 | stock_qty=9 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=8 | bin_location=Drawer-D1-11\nRow 140: sku=MOS-1110 | component_name=SS8050 NPN Transistor TO-92 | category=MOSFETs | unit_price_usd=0.08 | pack_size=50 | stock_qty=320 | reorder_point=160 | voltage_rating_v=25.0 | lead_time_days=4 | bin_location=Drawer-E1-10",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "139-140",
+      "chunk_id": "components_catalog.csv#r139-140#c67"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 141: sku=DSP-1111 | component_name=NeoPixel Ring 12x WS2812B | category=Display Modules | unit_price_usd=6.00 | pack_size=1 | stock_qty=5 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=10 | bin_location=Shelf-F1-08\nRow 142: sku=RES-1112 | component_name=180 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=620 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-25",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "141-142",
+      "chunk_id": "components_catalog.csv#r141-142#c68"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 143: sku=RES-1113 | component_name=6.8k Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=490 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-26\nRow 144: sku=CAP-1114 | component_name=1206 SMD 0.1uF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.05 | pack_size=200 | stock_qty=1500 | reorder_point=1000 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-23",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "143-144",
+      "chunk_id": "components_catalog.csv#r143-144#c69"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 145: sku=CAP-1115 | component_name=100uF Electrolytic Capacitor 35V | category=Capacitors | unit_price_usd=0.22 | pack_size=20 | stock_qty=80 | reorder_point=60 | voltage_rating_v=35.0 | lead_time_days=5 | bin_location=Rack-A2-24\nRow 146: sku=MCU-1116 | component_name=Wemos D1 Mini ESP8266 Dev Board | category=Microcontrollers | unit_price_usd=2.80 | pack_size=1 | stock_qty=12 | reorder_point=7 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-B1-12",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "145-146",
+      "chunk_id": "components_catalog.csv#r145-146#c70"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 147: sku=REG-1117 | component_name=LM7912 -12V Voltage Regulator TO-220 | category=Voltage Regulators | unit_price_usd=0.60 | pack_size=10 | stock_qty=30 | reorder_point=15 | voltage_rating_v=35.0 | lead_time_days=6 | bin_location=Drawer-B2-12\nRow 148: sku=CON-1118 | component_name=Push Button Switch 6x6mm | category=Connectors | unit_price_usd=0.05 | pack_size=50 | stock_qty=400 | reorder_point=200 | voltage_rating_v=12.0 | lead_time_days=3 | bin_location=Drawer-C1-15",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "147-148",
+      "chunk_id": "components_catalog.csv#r147-148#c71"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 149: sku=SEN-1119 | component_name=KY-037 Sound Detection Sensor | category=Sensors | unit_price_usd=1.10 | pack_size=1 | stock_qty=10 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=7 | bin_location=Drawer-D1-12\nRow 150: sku=MOS-1120 | component_name=BC557 PNP Transistor TO-92 | category=MOSFETs | unit_price_usd=0.07 | pack_size=50 | stock_qty=380 | reorder_point=190 | voltage_rating_v=45.0 | lead_time_days=4 | bin_location=Drawer-E1-11",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "149-150",
+      "chunk_id": "components_catalog.csv#r149-150#c72"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 151: sku=DSP-1121 | component_name=TFT 1.8 inch SPI Display Module | category=Display Modules | unit_price_usd=8.50 | pack_size=1 | stock_qty=4 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=10 | bin_location=Shelf-F1-09\nRow 152: sku=RES-1122 | component_name=51 Ohm 1/4W Metal Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=100 | stock_qty=680 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=3 | bin_location=Rack-A1-27",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "151-152",
+      "chunk_id": "components_catalog.csv#r151-152#c73"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 153: sku=RES-1123 | component_name=1M Ohm 1/2W Carbon Film Resistor | category=Resistors | unit_price_usd=0.05 | pack_size=25 | stock_qty=100 | reorder_point=50 | voltage_rating_v=250.0 | lead_time_days=5 | bin_location=Rack-A1-28\nRow 154: sku=CAP-1124 | component_name=2.2nF Ceramic Capacitor 50V | category=Capacitors | unit_price_usd=0.05 | pack_size=100 | stock_qty=1000 | reorder_point=500 | voltage_rating_v=50.0 | lead_time_days=4 | bin_location=Rack-A2-25",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "153-154",
+      "chunk_id": "components_catalog.csv#r153-154#c74"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 155: sku=CAP-1125 | component_name=1uF Tantalum Capacitor 16V | category=Capacitors | unit_price_usd=0.30 | pack_size=20 | stock_qty=70 | reorder_point=40 | voltage_rating_v=16.0 | lead_time_days=6 | bin_location=Rack-A2-26\nRow 156: sku=MCU-1126 | component_name=Arduino Mega 2560 R3 | category=Microcontrollers | unit_price_usd=12.00 | pack_size=1 | stock_qty=3 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=10 | bin_location=Drawer-B1-13",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "155-156",
+      "chunk_id": "components_catalog.csv#r155-156#c75"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 157: sku=REG-1127 | component_name=MP1584EN DC-DC Buck Converter Module | category=Voltage Regulators | unit_price_usd=0.80 | pack_size=1 | stock_qty=15 | reorder_point=8 | voltage_rating_v=28.0 | lead_time_days=7 | bin_location=Drawer-B2-13\nRow 158: sku=CON-1128 | component_name=Toggle Switch SPDT | category=Connectors | unit_price_usd=0.60 | pack_size=5 | stock_qty=40 | reorder_point=20 | voltage_rating_v=125.0 | lead_time_days=5 | bin_location=Drawer-C1-16",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "157-158",
+      "chunk_id": "components_catalog.csv#r157-158#c76"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 159: sku=SEN-1129 | component_name=Photoelectric Sensor E18-D80NK | category=Sensors | unit_price_usd=4.00 | pack_size=1 | stock_qty=6 | reorder_point=5 | voltage_rating_v=5.0 | lead_time_days=9 | bin_location=Drawer-D1-13\nRow 160: sku=MOS-1130 | component_name=IRF540N N-Channel MOSFET TO-220 | category=MOSFETs | unit_price_usd=1.10 | pack_size=5 | stock_qty=25 | reorder_point=12 | voltage_rating_v=100.0 | lead_time_days=7 | bin_location=Drawer-E1-12",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "159-160",
+      "chunk_id": "components_catalog.csv#r159-160#c77"
+    }
+  },
+  {
+    "page_content": "Columns: sku, component_name, category, unit_price_usd, pack_size, stock_qty, reorder_point, voltage_rating_v, lead_time_days, bin_location\nRow 161: sku=DSP-1131 | component_name=Dot Matrix LED Display 8x8 Red | category=Display Modules | unit_price_usd=1.50 | pack_size=5 | stock_qty=30 | reorder_point=15 | voltage_rating_v=5.0 | lead_time_days=6 | bin_location=Shelf-F1-10",
+    "metadata": {
+      "source": "components_catalog.csv",
+      "filename": "components_catalog.csv",
+      "format": "csv",
+      "columns": [
+        "sku",
+        "component_name",
+        "category",
+        "unit_price_usd",
+        "pack_size",
+        "stock_qty",
+        "reorder_point",
+        "voltage_rating_v",
+        "lead_time_days",
+        "bin_location"
+      ],
+      "row_count": 161,
+      "csv_path": "components_catalog.csv",
+      "row_range": "161-161",
+      "chunk_id": "components_catalog.csv#r161-161#c78"
+    }
+  },
+  {
+    "page_content": "# VoltCraft Bench Electronics Assembly & Inventory Procedure\n\n## 1. ESD Grounding Checklist\nPrior to any component handling or assembly, ensure proper Electrostatic Discharge (ESD) precautions are observed:\n*   **ESD Mat:** Verify mat is clean, undamaged, and properly grounded to the common point ground.\n*   **Wrist Strap:** Ensure wrist strap is securely fastened to the operator's wrist and connected to the ESD mat's common point ground. Test continuity daily.\n*   **Footwear/Heel Straps:** If working in an ESD-safe area, ensure ESD-safe footwear or heel straps are worn and tested.\n*   **Tools:** All tools (soldering irons, tweezers, cutters) must be ESD-safe.\n*   **Packaging:** Components must remain in ESD-safe packaging until ready for use.",
+    "metadata": {
+      "source": "lab_assembly_procedure.md",
+      "filename": "lab_assembly_procedure.md",
+      "format": "md",
+      "chunk_id": "lab_assembly_procedure.md#c0"
+    }
+  },
+  {
+    "page_content": "## 2. Solder Reflow Profile Tolerances\nFor surface-mount device (SMD) assembly, adhere to the following reflow profile guidelines:\n*   **Preheat/Soak Zone:** Maintain a temperature range of 150°C to 200°C for 60-120 seconds. This allows for even heating and solvent evaporation.\n*   **Reflow Zone (Peak Temperature):** Achieve a peak temperature of 235°C to 245°C for 20-40 seconds above 217°C (liquidus). Exceeding 250°C or prolonged exposure can damage components.\n*   **Cooling Zone:** Rapid cooling is preferred, typically a ramp-down rate of 2-4°C/second, to ensure fine grain structure in solder joints.",
+    "metadata": {
+      "source": "lab_assembly_procedure.md",
+      "filename": "lab_assembly_procedure.md",
+      "format": "md",
+      "chunk_id": "lab_assembly_procedure.md#c1"
+    }
+  },
+  {
+    "page_content": "## 3. Incoming Component Inspection Rules\nAll incoming components must undergo a visual and tolerance inspection:\n*   **Resistors:** Metal-film resistors must be verified to within 1% tolerance using a multimeter. Carbon-film resistors typically accept 5% tolerance.\n*   **Capacitors:** Bulk electrolytic capacitors must be within 10% of their stated capacitance. Ceramic capacitors generally have tighter tolerances but should be visually inspected for damage.\n*   **Visual Inspection:** Check for physical damage, correct labeling, and quantity against the packing slip.",
+    "metadata": {
+      "source": "lab_assembly_procedure.md",
+      "filename": "lab_assembly_procedure.md",
+      "format": "md",
+      "chunk_id": "lab_assembly_procedure.md#c2"
+    }
+  },
+  {
+    "page_content": "## 4. Low-Stock Replenishment Batch Sizing\nWhen a component's `stock_qty` falls below its `reorder_point`, a replenishment order must be placed. The order quantity should be calculated to reach `reorder_point + 2 * pack_size`. Additionally, a standard `6%` lab bench kitting buffer fee or `5%` bench calibration waste allowance (whichever is applicable for the component category) must be added to the total quantity. This buffer/allowance is applied to the *final calculated quantity* before determining the number of packs. The number of packs to order is then `ceil(total_quantity / pack_size)`.",
+    "metadata": {
+      "source": "lab_assembly_procedure.md",
+      "filename": "lab_assembly_procedure.md",
+      "format": "md",
+      "chunk_id": "lab_assembly_procedure.md#c3"
+    }
+  },
+  {
+    "page_content": "## 5. Kit Bill-of-Materials (BOM) Verification\nBefore initiating any prototype assembly, the kit BOM must be thoroughly verified:\n*   **Component Count:** Cross-reference each component SKU and required quantity against the physical inventory pulled for the kit.\n*   **Specification Match:** Ensure that the voltage rating, tolerance, and other critical specifications of the pulled components match the BOM requirements.\n*   **Visual Confirmation:** Visually confirm component type and orientation markings where applicable (e.g., polarized capacitors, IC pin 1).\n*   **Documentation:** Any discrepancies must be immediately reported and resolved before proceeding with assembly.",
+    "metadata": {
+      "source": "lab_assembly_procedure.md",
+      "filename": "lab_assembly_procedure.md",
+      "format": "md",
+      "chunk_id": "lab_assembly_procedure.md#c4"
+    }
+  }
+]

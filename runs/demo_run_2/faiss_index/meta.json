@@ -1,0 +1,10 @@
+{
+  "warnings": [],
+  "docs_root": "examples/demo_2_maritime_ops/docs",
+  "csv_paths": [
+    "inventory_spares.csv"
+  ],
+  "chunk_size": 500,
+  "chunk_overlap": 60,
+  "has_index": true
+}

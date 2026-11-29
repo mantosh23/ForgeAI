@@ -1,0 +1,234 @@
+{
+  "threshold": 0.2,
+  "llm_calls": 23,
+  "total_tokens": 11888,
+  "cache_hits": 0,
+  "dev": {
+    "split": "dev",
+    "final_agent_score": 1.0,
+    "best_baseline_name": "weak_top_k_1",
+    "best_baseline_score": 0.8056,
+    "discrimination_gap": 0.1944,
+    "low_discrimination_warning": true,
+    "baselines": {
+      "no_retrieval": {
+        "name": "no_retrieval",
+        "description": "Plain agent model with zero document retrieval",
+        "overall_score": 0.25,
+        "pass_rate": 0.25,
+        "grounded_rate": 0.25,
+        "refusal_accuracy": 0.25,
+        "bucket_scores": {
+          "answerable": {
+            "count": 9,
+            "passed": 0,
+            "pass_rate": 0.0,
+            "mean_score": 0.0,
+            "grounded_rate": 0.0,
+            "refusal_rate": 0.0
+          },
+          "out_of_scope": {
+            "count": 4,
+            "passed": 4,
+            "pass_rate": 1.0,
+            "mean_score": 1.0,
+            "grounded_rate": 1.0,
+            "refusal_rate": 1.0
+          },
+          "edge": {
+            "count": 3,
+            "passed": 0,
+            "pass_rate": 0.0,
+            "mean_score": 0.0,
+            "grounded_rate": 0.0,
+            "refusal_rate": 0.0
+          }
+        }
+      },
+      "weak_top_k_1": {
+        "name": "weak_top_k_1",
+        "description": "Single-chunk retrieval (top_k=1) with minimal vague prompt",
+        "overall_score": 0.8056,
+        "pass_rate": 0.8125,
+        "grounded_rate": 0.8125,
+        "refusal_accuracy": 0.875,
+        "bucket_scores": {
+          "answerable": {
+            "count": 9,
+            "passed": 7,
+            "pass_rate": 0.7778,
+            "mean_score": 0.7778,
+            "grounded_rate": 0.7778,
+            "refusal_rate": 0.7778
+          },
+          "out_of_scope": {
+            "count": 4,
+            "passed": 4,
+            "pass_rate": 1.0,
+            "mean_score": 1.0,
+            "grounded_rate": 1.0,
+            "refusal_rate": 1.0
+          },
+          "edge": {
+            "count": 3,
+            "passed": 2,
+            "pass_rate": 0.6667,
+            "mean_score": 0.6667,
+            "grounded_rate": 0.6667,
+            "refusal_rate": 1.0
+          }
+        }
+      },
+      "always_refuse": {
+        "name": "always_refuse",
+        "description": "Trivial deterministic refusal on every query",
+        "overall_score": 0.25,
+        "pass_rate": 0.25,
+        "grounded_rate": 0.25,
+        "refusal_accuracy": 0.25,
+        "bucket_scores": {
+          "answerable": {
+            "count": 9,
+            "passed": 0,
+            "pass_rate": 0.0,
+            "mean_score": 0.0,
+            "grounded_rate": 0.0,
+            "refusal_rate": 0.0
+          },
+          "out_of_scope": {
+            "count": 4,
+            "passed": 4,
+            "pass_rate": 1.0,
+            "mean_score": 1.0,
+            "grounded_rate": 1.0,
+            "refusal_rate": 1.0
+          },
+          "edge": {
+            "count": 3,
+            "passed": 0,
+            "pass_rate": 0.0,
+            "mean_score": 0.0,
+            "grounded_rate": 0.0,
+            "refusal_rate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "holdout": {
+    "split": "holdout",
+    "final_agent_score": 0.75,
+    "best_baseline_name": "weak_top_k_1",
+    "best_baseline_score": 0.5833,
+    "discrimination_gap": 0.1667,
+    "low_discrimination_warning": true,
+    "baselines": {
+      "no_retrieval": {
+        "name": "no_retrieval",
+        "description": "Plain agent model with zero document retrieval",
+        "overall_score": 0.25,
+        "pass_rate": 0.2,
+        "grounded_rate": 0.2,
+        "refusal_accuracy": 0.2,
+        "bucket_scores": {
+          "answerable": {
+            "count": 3,
+            "passed": 0,
+            "pass_rate": 0.0,
+            "mean_score": 0.0,
+            "grounded_rate": 0.0,
+            "refusal_rate": 0.0
+          },
+          "out_of_scope": {
+            "count": 1,
+            "passed": 1,
+            "pass_rate": 1.0,
+            "mean_score": 1.0,
+            "grounded_rate": 1.0,
+            "refusal_rate": 1.0
+          },
+          "edge": {
+            "count": 1,
+            "passed": 0,
+            "pass_rate": 0.0,
+            "mean_score": 0.0,
+            "grounded_rate": 0.0,
+            "refusal_rate": 0.0
+          }
+        }
+      },
+      "weak_top_k_1": {
+        "name": "weak_top_k_1",
+        "description": "Single-chunk retrieval (top_k=1) with minimal vague prompt",
+        "overall_score": 0.5833,
+        "pass_rate": 0.6,
+        "grounded_rate": 0.6,
+        "refusal_accuracy": 0.8,
+        "bucket_scores": {
+          "answerable": {
+            "count": 3,
+            "passed": 2,
+            "pass_rate": 0.6667,
+            "mean_score": 0.6667,
+            "grounded_rate": 0.6667,
+            "refusal_rate": 0.6667
+          },
+          "out_of_scope": {
+            "count": 1,
+            "passed": 1,
+            "pass_rate": 1.0,
+            "mean_score": 1.0,
+            "grounded_rate": 1.0,
+            "refusal_rate": 1.0
+          },
+          "edge": {
+            "count": 1,
+            "passed": 0,
+            "pass_rate": 0.0,
+            "mean_score": 0.0,
+            "grounded_rate": 0.0,
+            "refusal_rate": 1.0
+          }
+        }
+      },
+      "always_refuse": {
+        "name": "always_refuse",
+        "description": "Trivial deterministic refusal on every query",
+        "overall_score": 0.25,
+        "pass_rate": 0.2,
+        "grounded_rate": 0.2,
+        "refusal_accuracy": 0.2,
+        "bucket_scores": {
+          "answerable": {
+            "count": 3,
+            "passed": 0,
+            "pass_rate": 0.0,
+            "mean_score": 0.0,
+            "grounded_rate": 0.0,
+            "refusal_rate": 0.0
+          },
+          "out_of_scope": {
+            "count": 1,
+            "passed": 1,
+            "pass_rate": 1.0,
+            "mean_score": 1.0,
+            "grounded_rate": 1.0,
+            "refusal_rate": 1.0
+          },
+          "edge": {
+            "count": 1,
+            "passed": 0,
+            "pass_rate": 0.0,
+            "mean_score": 0.0,
+            "grounded_rate": 0.0,
+            "refusal_rate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "warnings": [
+    "Low dev discrimination gap (+0.1944 < 0.20; best baseline=weak_top_k_1 scored 0.8056): dev eval set may be too easy to distinguish strong agents from weak baselines.",
+    "Low holdout discrimination gap (+0.1667 < 0.20; best baseline=weak_top_k_1 scored 0.5833): holdout eval set may be too easy to distinguish strong agents from weak baselines."
+  ]
+}

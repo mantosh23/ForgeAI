@@ -1,0 +1,276 @@
+{
+  "artifact_version": 2,
+  "run_id": "unseen_run_u3",
+  "started_at": "2026-11-29T11:54:42.511194+00:00",
+  "completed_at": "2026-11-29T12:01:13.070515+00:00",
+  "brief_sha256": "47321b95e417a282",
+  "docs_dir": "examples/u3_electronics_component_kit/docs",
+  "cache_enabled": false,
+  "auto": true,
+  "approve": false,
+  "hard_evals": false,
+  "degraded_start": false,
+  "baselines_enabled": true,
+  "max_iter": 3,
+  "resume": false,
+  "models": {
+    "generator": "models/gemini-2.5-flash",
+    "agent": "models/gemini-3.5-flash-lite",
+    "judge": "models/gemini-3.5-flash",
+    "embedding": "models/gemini-embedding-001"
+  },
+  "config": {
+    "google_api_key": "***",
+    "generator_model": "models/gemini-2.5-flash",
+    "agent_model": "models/gemini-3.5-flash-lite",
+    "judge_model": "models/gemini-3.5-flash",
+    "embedding_model": "models/gemini-embedding-001",
+    "rpm": 30,
+    "concurrency": 4,
+    "timeout_seconds": 60.0,
+    "max_retries": 3,
+    "max_structured_retries": 3,
+    "max_llm_calls": 300,
+    "max_tokens": 500000,
+    "max_wall_seconds": 1800.0,
+    "cache_dir": ".forgeai_cache",
+    "bypass_cache": true,
+    "runs_dir": "runs",
+    "seed": 42,
+    "holdout_frac": 0.25,
+    "no_holdout": false,
+    "repeat_eval": 1,
+    "repeat_patch_threshold": 0.9,
+    "baseline_discrimination_threshold": 0.2
+  },
+  "wall_clock_seconds": 390.555,
+  "usage": {
+    "llm_calls": 139,
+    "embedding_calls": 34,
+    "input_tokens": 231328,
+    "output_tokens": 43027,
+    "total_tokens": 274355,
+    "elapsed_seconds": 384.353,
+    "cache_hits": 0
+  },
+  "budget": {
+    "max_llm_calls": 300,
+    "max_tokens": 500000,
+    "max_wall_seconds": 1800.0,
+    "llm_calls_used": 139,
+    "tokens_used": 274355,
+    "budget_exhausted": false
+  },
+  "stop_reason": "Early stop after 2 consecutive non-improving iterations.",
+  "agent_versions_count": 2,
+  "final_score": 0.8667,
+  "eval_split": {
+    "seed": 42,
+    "holdout_frac": 0.25,
+    "no_holdout": false,
+    "tiny_fallback": false,
+    "dev_ids": [
+      "ans-001",
+      "ans-002",
+      "ans-004",
+      "ans-005",
+      "ans-007",
+      "ans-009",
+      "ans-010",
+      "ans-011",
+      "ans-012",
+      "oos-001",
+      "oos-002",
+      "oos-003",
+      "oos-005",
+      "edge-001",
+      "edge-003",
+      "edge-004"
+    ],
+    "holdout_ids": [
+      "ans-003",
+      "ans-006",
+      "ans-008",
+      "oos-004",
+      "edge-002"
+    ],
+    "warnings": []
+  },
+  "holdout_summary": {
+    "v0_overall_score": 0.85,
+    "final_overall_score": 0.85,
+    "dev_holdout_gap": 0.0167
+  },
+  "stage_profile": [
+    {
+      "stage": "intake",
+      "iteration": null,
+      "duration_seconds": 35.466,
+      "llm_calls": 3,
+      "embedding_calls": 0,
+      "total_tokens": 10534,
+      "summary": "extracted 5 must_answer, 2 must_refuse, 5 clarification(s)"
+    },
+    {
+      "stage": "groundability",
+      "iteration": null,
+      "duration_seconds": 23.494,
+      "llm_calls": 8,
+      "embedding_calls": 11,
+      "total_tokens": 11363,
+      "summary": "checked 7 topic(s): supported=4, partial=3, ungrounded=0"
+    },
+    {
+      "stage": "generate",
+      "iteration": null,
+      "duration_seconds": 16.691,
+      "llm_calls": 2,
+      "embedding_calls": 2,
+      "total_tokens": 5363,
+      "summary": "generated 'voltcraft-lab-assistant' (v0), tools=['calculator', 'csv_lookup'], top_k=5"
+    },
+    {
+      "stage": "evalgen",
+      "iteration": null,
+      "duration_seconds": 81.865,
+      "llm_calls": 25,
+      "embedding_calls": 5,
+      "total_tokens": 39520,
+      "summary": "validated 21 evals, dropped 1 (dev=16, holdout=5)"
+    },
+    {
+      "stage": "run_evals",
+      "iteration": 0,
+      "duration_seconds": 62.754,
+      "llm_calls": 28,
+      "embedding_calls": 12,
+      "total_tokens": 77821,
+      "summary": "iter 0: evaluated 16 case(s), reused 0 cached case(s)"
+    },
+    {
+      "stage": "judge",
+      "iteration": 0,
+      "duration_seconds": 27.288,
+      "llm_calls": 6,
+      "embedding_calls": 0,
+      "total_tokens": 3627,
+      "summary": "iter 0: dev score=0.8667 (pass=0.8125)"
+    },
+    {
+      "stage": "optimize",
+      "iteration": 1,
+      "duration_seconds": 0.004,
+      "llm_calls": 0,
+      "embedding_calls": 0,
+      "total_tokens": 0,
+      "summary": "iter 1: proposed retrieval on retrieval.top_k"
+    },
+    {
+      "stage": "run_evals",
+      "iteration": 1,
+      "duration_seconds": 32.369,
+      "llm_calls": 20,
+      "embedding_calls": 0,
+      "total_tokens": 72753,
+      "summary": "iter 1: evaluated 16 case(s), reused 0 cached case(s)"
+    },
+    {
+      "stage": "judge",
+      "iteration": 1,
+      "duration_seconds": 7.075,
+      "llm_calls": 6,
+      "embedding_calls": 0,
+      "total_tokens": 3487,
+      "summary": "iter 1: dev score=0.8667 (pass=0.8750)"
+    },
+    {
+      "stage": "optimize",
+      "iteration": 2,
+      "duration_seconds": 0.005,
+      "llm_calls": 0,
+      "embedding_calls": 0,
+      "total_tokens": 0,
+      "summary": "iter 2: proposed retrieval on retrieval.score_threshold"
+    },
+    {
+      "stage": "run_evals",
+      "iteration": 2,
+      "duration_seconds": 0.003,
+      "llm_calls": 0,
+      "embedding_calls": 0,
+      "total_tokens": 0,
+      "summary": "iter 2: evaluated 0 case(s), reused 16 cached case(s)"
+    },
+    {
+      "stage": "judge",
+      "iteration": 2,
+      "duration_seconds": 0.001,
+      "llm_calls": 0,
+      "embedding_calls": 0,
+      "total_tokens": 0,
+      "summary": "iter 2: dev score=0.8667 (pass=0.8125)"
+    },
+    {
+      "stage": "eval_holdout",
+      "iteration": null,
+      "duration_seconds": 53.252,
+      "llm_calls": 16,
+      "embedding_calls": 4,
+      "total_tokens": 34101,
+      "summary": "holdout v0=0.8500 final=0.8500 (5 cases)"
+    },
+    {
+      "stage": "report",
+      "iteration": null,
+      "duration_seconds": 50.225,
+      "llm_calls": 25,
+      "embedding_calls": 0,
+      "total_tokens": 15786,
+      "summary": "wrote scorecard.md and report.md (score=0.8667)"
+    }
+  ],
+  "call_profile": {
+    "agent:runner": {
+      "count": 80,
+      "total_seconds": 90.105,
+      "mean_seconds": 1.126,
+      "wait_seconds": 378.343,
+      "mean_wait_seconds": 4.729
+    },
+    "embedding:embed_query": {
+      "count": 28,
+      "total_seconds": 19.174,
+      "mean_seconds": 0.685,
+      "wait_seconds": 149.705,
+      "mean_wait_seconds": 5.347
+    },
+    "embedding:embed_texts": {
+      "count": 6,
+      "total_seconds": 10.534,
+      "mean_seconds": 1.756,
+      "wait_seconds": 0.0,
+      "mean_wait_seconds": 0.0
+    },
+    "generator:structured": {
+      "count": 38,
+      "total_seconds": 178.059,
+      "mean_seconds": 4.686,
+      "wait_seconds": 20.896,
+      "mean_wait_seconds": 0.55
+    },
+    "generator:text": {
+      "count": 1,
+      "total_seconds": 6.167,
+      "mean_seconds": 6.167,
+      "wait_seconds": 0.0,
+      "mean_wait_seconds": 0.0
+    },
+    "judge:structured": {
+      "count": 20,
+      "total_seconds": 60.815,
+      "mean_seconds": 3.041,
+      "wait_seconds": 73.529,
+      "mean_wait_seconds": 3.676
+    }
+  }
+}

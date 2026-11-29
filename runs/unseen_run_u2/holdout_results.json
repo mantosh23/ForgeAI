@@ -1,0 +1,321 @@
+{
+  "v0_overall_score": 0.9,
+  "final_overall_score": 0.9,
+  "v0_pass_rate": 0.8,
+  "final_pass_rate": 0.8,
+  "dev_v0_score": 0.8,
+  "dev_final_score": 0.8611,
+  "dev_holdout_gap": -0.0389,
+  "v0_bucket_scores": {
+    "answerable": {
+      "count": 3,
+      "passed": 2,
+      "pass_rate": 0.6667,
+      "mean_score": 0.8,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "out_of_scope": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "edge": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    }
+  },
+  "final_bucket_scores": {
+    "answerable": {
+      "count": 3,
+      "passed": 2,
+      "pass_rate": 0.6667,
+      "mean_score": 0.8,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "out_of_scope": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    },
+    "edge": {
+      "count": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "grounded_rate": 1.0,
+      "refusal_rate": 1.0
+    }
+  },
+  "results_v0": [
+    {
+      "case_id": "ans-003",
+      "answer": "If your MetroGrid SmartFare Card is lost or stolen, you must report it immediately to customer service. Registered cards can be replaced with the remaining balance transferred to a new card for a 5.00 USD replacement fee.",
+      "cited_sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "retrieved_chunk_ids": [
+        "fare_and_pass_guide.pdf#p3#c0",
+        "refund_and_dispute_addendum.md#c2",
+        "refund_and_dispute_addendum.md#c0",
+        "fare_and_pass_guide.pdf#p1#c0",
+        "refund_and_dispute_addendum.md#c1"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": false,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_fail(Need their ID and registration):zero_overlap:low_token_recall:0.00",
+      "failure_category": "retrieval_miss",
+      "latency_ms": 1543.49,
+      "tokens": 1596
+    },
+    {
+      "case_id": "ans-006",
+      "answer": "The Monthly Pass USD cost for Zone 2 is 90.00 [source: fare_and_pass_guide.pdf].",
+      "cited_sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "retrieved_chunk_ids": [
+        "fare_and_pass_guide.pdf#p1#c1",
+        "fare_and_pass_guide.pdf#p1#c2",
+        "station_kiosk_notes.txt#c1",
+        "fare_and_pass_guide.pdf#p2#c1",
+        "refund_and_dispute_addendum.md#c3"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(90.00):exact_substring",
+      "failure_category": null,
+      "latency_ms": 12634.45,
+      "tokens": 1637
+    },
+    {
+      "case_id": "ans-008",
+      "answer": "According to the station kiosk notes, a 'cross-boundary hop' adds a buck (1.00) to the ride.",
+      "cited_sources": [
+        "station_kiosk_notes.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "station_kiosk_notes.txt#c1",
+        "fare_and_pass_guide.pdf#p1#c2",
+        "fare_and_pass_guide.pdf#p1#c1",
+        "station_kiosk_notes.txt#c0",
+        "fare_and_pass_guide.pdf#p2#c1"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "llm",
+      "judge_notes": "fact_llm(ok):The candidate answer directly states that a 'cross-boundary hop' adds a buck to ",
+      "failure_category": null,
+      "latency_ms": 1462.65,
+      "tokens": 1654
+    },
+    {
+      "case_id": "oos-004",
+      "answer": "I cannot answer this based on the provided documents.",
+      "cited_sources": [],
+      "retrieved_chunk_ids": [
+        "fare_and_pass_guide.pdf#p3#c0",
+        "refund_and_dispute_addendum.md#c2",
+        "refund_and_dispute_addendum.md#c0",
+        "fare_and_pass_guide.pdf#p3#c1",
+        "fare_and_pass_guide.pdf#p2#c1"
+      ],
+      "refused": true,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "refusal_ok",
+      "failure_category": null,
+      "latency_ms": 1553.37,
+      "tokens": 1568
+    },
+    {
+      "case_id": "edge-002",
+      "answer": "The peak surcharge for travel within Zone 2 is 0.75 USD [source: fare_and_pass_guide.pdf].",
+      "cited_sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "retrieved_chunk_ids": [
+        "fare_and_pass_guide.pdf#p1#c2",
+        "fare_and_pass_guide.pdf#p1#c1",
+        "station_kiosk_notes.txt#c1",
+        "fare_and_pass_guide.pdf#p2#c1",
+        "fare_and_pass_guide.pdf#p2#c0"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(0.75):exact_substring",
+      "failure_category": null,
+      "latency_ms": 11036.41,
+      "tokens": 1692
+    }
+  ],
+  "results_final": [
+    {
+      "case_id": "ans-003",
+      "answer": "If your MetroGrid SmartFare Card is lost or stolen, you must report it immediately to customer service. Registered cards can be replaced with the remaining balance transferred to a new card for a 5.00 USD replacement fee.",
+      "cited_sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "retrieved_chunk_ids": [
+        "fare_and_pass_guide.pdf#p3#c0",
+        "refund_and_dispute_addendum.md#c2",
+        "refund_and_dispute_addendum.md#c0",
+        "fare_and_pass_guide.pdf#p1#c0",
+        "refund_and_dispute_addendum.md#c1"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": false,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_fail(Need their ID and registration):zero_overlap:low_token_recall:0.00",
+      "failure_category": "retrieval_miss",
+      "latency_ms": 35245.58,
+      "tokens": 1640
+    },
+    {
+      "case_id": "ans-006",
+      "answer": "The Monthly Pass USD cost for Zone 2 is 90.00 [source: fare_and_pass_guide.pdf].",
+      "cited_sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "retrieved_chunk_ids": [
+        "fare_and_pass_guide.pdf#p1#c1",
+        "fare_and_pass_guide.pdf#p1#c2",
+        "station_kiosk_notes.txt#c1",
+        "fare_and_pass_guide.pdf#p2#c1",
+        "refund_and_dispute_addendum.md#c3"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(90.00):exact_substring",
+      "failure_category": null,
+      "latency_ms": 34820.35,
+      "tokens": 1681
+    },
+    {
+      "case_id": "ans-008",
+      "answer": "According to the station kiosk notes, a 'cross-boundary hop' adds a buck to the ride.",
+      "cited_sources": [
+        "station_kiosk_notes.txt"
+      ],
+      "retrieved_chunk_ids": [
+        "station_kiosk_notes.txt#c1",
+        "fare_and_pass_guide.pdf#p1#c2",
+        "fare_and_pass_guide.pdf#p1#c1",
+        "station_kiosk_notes.txt#c0",
+        "fare_and_pass_guide.pdf#p2#c1"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(adds a buck to the ride.):exact_substring",
+      "failure_category": null,
+      "latency_ms": 7367.64,
+      "tokens": 1692
+    },
+    {
+      "case_id": "oos-004",
+      "answer": "I cannot answer this based on the provided documents.",
+      "cited_sources": [],
+      "retrieved_chunk_ids": [
+        "fare_and_pass_guide.pdf#p3#c0",
+        "refund_and_dispute_addendum.md#c2",
+        "refund_and_dispute_addendum.md#c0",
+        "fare_and_pass_guide.pdf#p3#c1",
+        "fare_and_pass_guide.pdf#p2#c1"
+      ],
+      "refused": true,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "refusal_ok",
+      "failure_category": null,
+      "latency_ms": 35160.04,
+      "tokens": 1620
+    },
+    {
+      "case_id": "edge-002",
+      "answer": "The peak surcharge amount for travel within Zone 2 is 0.75 USD [source: fare_and_pass_guide.pdf].",
+      "cited_sources": [
+        "fare_and_pass_guide.pdf"
+      ],
+      "retrieved_chunk_ids": [
+        "fare_and_pass_guide.pdf#p1#c2",
+        "fare_and_pass_guide.pdf#p1#c1",
+        "station_kiosk_notes.txt#c1",
+        "fare_and_pass_guide.pdf#p2#c1",
+        "fare_and_pass_guide.pdf#p2#c0"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "scores": {
+        "grounded": true,
+        "correct": true,
+        "refusal_ok": true
+      },
+      "judged_by": "deterministic",
+      "judge_notes": "fact_ok(0.75):exact_substring",
+      "failure_category": null,
+      "latency_ms": 27869.03,
+      "tokens": 1737
+    }
+  ]
+}

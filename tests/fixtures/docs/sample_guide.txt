@@ -1,0 +1,9 @@
+Observatory Operations Handbook — General Guidelines
+
+Section 1: Telescope Booking
+Registered researchers may reserve telescope slots up to 14 days in advance through the scheduling portal.
+Standard observation blocks last 4 hours and begin at 20:00 local time unless twilight calibration is requested.
+
+Section 2: Data Archiving
+Raw FITS exposures are mirrored automatically to cold storage within 24 hours of capture.
+Calibration frames must include dark, bias, and flat-field sets for each filter wheel configuration.

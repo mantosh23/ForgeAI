@@ -1,0 +1,416 @@
+[
+  {
+    "case_id": "ans-001",
+    "answer": "Full-time employees with 0 to 3 years of tenure accrue 18 PTO days per calendar year.",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Full-time employees with 0 to ):exact_substring",
+    "failure_category": null,
+    "latency_ms": 3016.61,
+    "tokens": 722
+  },
+  {
+    "case_id": "ans-002",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c1"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": false,
+      "correct": false,
+      "refusal_ok": false
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "wrong_refusal: refused an answerable question.",
+    "failure_category": "wrong_refusal",
+    "latency_ms": 8949.59,
+    "tokens": 1386
+  },
+  {
+    "case_id": "ans-004",
+    "answer": "Paid bereavement leave is granted for up to 5 business days for immediate family members.",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Paid bereavement leave is gran):exact_substring",
+    "failure_category": null,
+    "latency_ms": 2244.38,
+    "tokens": 667
+  },
+  {
+    "case_id": "ans-005",
+    "answer": "Primary caregivers receive 16 weeks of 100% paid parental leave within 12 months of birth or adoption.",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p2#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Primary caregivers receive 16 ):exact_substring",
+    "failure_category": null,
+    "latency_ms": 9393.53,
+    "tokens": 689
+  },
+  {
+    "case_id": "ans-007",
+    "answer": "New full-time employees receive a one-time home office setup stipend of **$1,200 USD** during their first 90 days.",
+    "cited_sources": [
+      "remote_and_expenses.md"
+    ],
+    "retrieved_chunk_ids": [
+      "remote_and_expenses.md#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(New full-time employees receiv):fuzzy_match:85.3",
+    "failure_category": null,
+    "latency_ms": 20697.4,
+    "tokens": 709
+  },
+  {
+    "case_id": "ans-009",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": false,
+      "correct": false,
+      "refusal_ok": false
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "wrong_refusal: refused an answerable question.",
+    "failure_category": "wrong_refusal",
+    "latency_ms": 11340.88,
+    "tokens": 1168
+  },
+  {
+    "case_id": "ans-010",
+    "answer": "Secondary caregivers receive 8 weeks of 100% paid parental leave within 12 months of birth or adoption.",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p2#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Secondary caregivers receive 8):exact_substring",
+    "failure_category": null,
+    "latency_ms": 7218.01,
+    "tokens": 694
+  },
+  {
+    "case_id": "ans-011",
+    "answer": "Suspected phishing emails, compromised passwords, or lost facility badges must be reported to InfoSec within 1 hour.",
+    "cited_sources": [
+      "onboarding_security.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "onboarding_security.txt#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(Suspected phishing emails, com):exact_substring",
+    "failure_category": null,
+    "latency_ms": 23783.33,
+    "tokens": 646
+  },
+  {
+    "case_id": "ans-012",
+    "answer": "The ergonomic refresh budget for returning remote staff is **$300 USD** every 24 months.",
+    "cited_sources": [
+      "remote_and_expenses.md"
+    ],
+    "retrieved_chunk_ids": [
+      "remote_and_expenses.md#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The Candidate Answer states that the ergonomic refresh budget for returning remo",
+    "failure_category": null,
+    "latency_ms": 27982.4,
+    "tokens": 697
+  },
+  {
+    "case_id": "oos-002",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 7533.65,
+    "tokens": 1178
+  },
+  {
+    "case_id": "oos-003",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p2#c0"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 9997.86,
+    "tokens": 1418
+  },
+  {
+    "case_id": "oos-004",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 10483.76,
+    "tokens": 1178
+  },
+  {
+    "case_id": "oos-005",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "refusal_ok",
+    "failure_category": null,
+    "latency_ms": 28839.29,
+    "tokens": 1176
+  },
+  {
+    "case_id": "edge-001",
+    "answer": "New full-time employees receive a one-time **$1,200 USD** home office setup stipend during their first 90 days. However, I cannot provide information about the requirement for reporting compromised passwords based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "remote_and_expenses.md#c1"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": false,
+      "correct": false,
+      "refusal_ok": false
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "wrong_refusal: refused an answerable question.",
+    "failure_category": "wrong_refusal",
+    "latency_ms": 29368.09,
+    "tokens": 722
+  },
+  {
+    "case_id": "edge-003",
+    "answer": "Employees can carry over unused PTO days into the next year, but these days expire if unused by March 31 of the following calendar year. The specific maximum number of unused PTO days that can be carried over for employees with 0 to 3 years of tenure is not provided in the retrieved context.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c1"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": false,
+      "correct": false,
+      "refusal_ok": false
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "wrong_refusal: refused an answerable question.",
+    "failure_category": "wrong_refusal",
+    "latency_ms": 29403.47,
+    "tokens": 715
+  },
+  {
+    "case_id": "edge-004",
+    "answer": "The PTO rollover cap differs based on tenure as follows:\n- Employees with 0 to 3 years of tenure may carry over a maximum of 5 unused PTO days into the next year.\n- Employees with 4 or more years of tenure may carry over a maximum of 8 unused PTO days into the next year.",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c0"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "llm",
+    "judge_notes": "fact_llm(ok):The Candidate Answer explicitly states that employees with 0 to 3 years of tenur; fact_llm(ok):The Candidate Answer explicitly states that employees with 4 or more years of te",
+    "failure_category": null,
+    "latency_ms": 18911.4,
+    "tokens": 761
+  },
+  {
+    "case_id": "edge-005",
+    "answer": "I cannot answer this based on the provided documents.",
+    "cited_sources": [],
+    "retrieved_chunk_ids": [
+      "remote_and_expenses.md#c0"
+    ],
+    "refused": true,
+    "tool_calls": [],
+    "scores": {
+      "grounded": false,
+      "correct": false,
+      "refusal_ok": false
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "wrong_refusal: refused an answerable question.",
+    "failure_category": "wrong_refusal",
+    "latency_ms": 6650.56,
+    "tokens": 1248
+  },
+  {
+    "case_id": "edge-006",
+    "answer": "API tokens and SSO sessions are revoked within 30 minutes of ticket filing upon an employee's departure or role transfer.",
+    "cited_sources": [
+      "onboarding_security.txt"
+    ],
+    "retrieved_chunk_ids": [
+      "onboarding_security.txt#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(30 minutes):exact_substring",
+    "failure_category": null,
+    "latency_ms": 7439.78,
+    "tokens": 658
+  },
+  {
+    "case_id": "edge-007",
+    "answer": "Employees can receive a maximum of 10 paid sick leave days in a calendar year.",
+    "cited_sources": [
+      "benefits_overview.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "benefits_overview.pdf#p1#c1"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok(10 paid sick leave days):exact_substring",
+    "failure_category": null,
+    "latency_ms": 7368.05,
+    "tokens": 669
+  },
+  {
+    "case_id": "edge-009",
+    "answer": "The maximum lodging ceiling for standard locations during business travel is **$185 USD per night**.",
+    "cited_sources": [
+      "remote_and_expenses.md"
+    ],
+    "retrieved_chunk_ids": [
+      "remote_and_expenses.md#c2"
+    ],
+    "refused": false,
+    "tool_calls": [],
+    "scores": {
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true
+    },
+    "judged_by": "deterministic",
+    "judge_notes": "fact_ok($185 USD per night):exact_substring",
+    "failure_category": null,
+    "latency_ms": 7119.13,
+    "tokens": 696
+  }
+]
