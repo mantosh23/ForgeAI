@@ -25,6 +25,3 @@ runs/*/uploads/
 
 # Operating system metadata
 .DS_Store
-
-# Demo video deliverable kept locally (upload via GitHub Release / README embed / Drive)
-/ForgeAI_Demo.mp4
