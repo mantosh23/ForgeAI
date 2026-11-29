@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/c7fbd87c-df5e-42b1-9b1a-9d847f01da1f
+
 ---
 title: ForgeAI — Agent That Builds Agents
 emoji: 🛠️
@@ -13,6 +17,8 @@ pinned: false
 Autonomous RAG-agent factory: turns a natural-language brief and a local document folder (`.pdf`, `.txt`, `.md`, `.csv`) into a grounded LangGraph RAG agent, auto-generates validated multi-bucket evaluations, scores with a bias-defended hybrid judge, applies targeted diagnostic optimization patches with rollback safety guards, and writes an honest 10-section run report.
 
 ## Live Demo & Video Walkthrough
+
+<video src="https://github.com/user-attachments/assets/c7fbd87c-df5e-42b1-9b1a-9d847f01da1f" controls width="100%"></video>
 
 - **Live Deployed Web App (Streamlit Community Cloud)**: https://forgeai-7n5wvcgrjub8wwj7gbjrg7.streamlit.app/
 - **End-to-End Walkthrough Video (`3m 35s`, `1080p`)**: [ForgeAI_Demo.mp4](ForgeAI_Demo.mp4) — covers architecture, intake & groundability guard, quote-gated tool selection, eval generation & anti-leakage, critic-optimizer & baselines, live Streamlit Cloud **Build / Results / Chat / Refusal**, `runner.py` & `--export` CLI, 6 verified runs (`artifact_version >= 2`), and honest engineering limitations.
