@@ -5,17 +5,12 @@ Autonomous agentic RAG builder: turns a natural-language brief and a local docum
 ## Live App & Demo Video
 
 - **Live Hosted App (Streamlit Community Cloud):** https://forgeai-7n5wvcgrjub8wwj7gbjrg7.streamlit.app/
-- **End-to-End Walkthrough (`3m 35s`, `1080p`):**
 
 https://github.com/user-attachments/assets/c7fbd87c-df5e-42b1-9b1a-9d847f01da1f
 
 ## Architecture
 
-```text
-intake ─▶ groundability ─▶ generate ─▶ evalgen (dev/holdout) ─▶ run_evals ─▶ judge
-                                                                     ▲         │
-                                              optimize (<=3 iters) ◄─┴─────────┼─► report + export
-```
+![ForgeAI Architecture](docs/architecture.png)
 
 - **Intake & Groundability Guard (`forgeai/stages/intake.py`, `groundability.py`)**: Extracts requirements (with optional `--approve` human checkpoint), verifies brief asks against indexed chunks, promotes unsupported requests to `must_refuse`, and aborts via `AllTopicsUngroundedError` if all topics are ungrounded.
 - **Quote-Gated Tooling (`forgeai/stages/generator.py`, `config.py`)**: Tunes retrieval (`chunk_size`, `chunk_overlap`, `top_k`, `score_threshold`) and attaches tools (`calculator`, `csv_lookup`, `weather`, `current_date`) only when verbatim brief quotes and frozen word-boundary intent lexicons match.
